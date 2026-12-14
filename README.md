@@ -1,2 +1,34 @@
-# engineering-portfolio
-Electrical engineering projects in analog audio, circuit modelling, materials test data and industrial instrumentation. Includes KiCad files, offline demos and reproducible tests.
+# Electrical engineering portfolio
+
+Four projects explore how to check a design against a second source of evidence, from a KiCad netlist to a synthetic sensor sweep.
+
+**[Download all four projects](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)** · [Verification record](VERIFICATION.md) · [Amplifier schematic](bass-head-revb/Bass_Head_RevB_Schematic.pdf)
+
+Extract the ZIP and open `index.html`. The three software demos run locally without package installation.
+
+| Project | Engineering question | Evidence |
+| --- | --- | --- |
+| **[Bass Head RevB](bass-head-revb/)** · KiCad, Python | How much of a five-string bass's low B passes through the switchable high-pass filter? | [Nine schematic sheets](bass-head-revb/Bass_Head_RevB_Schematic.pdf) · [Design report](bass-head-revb/Bass_Head_RevB_Engineering_Report.pdf) · [AC sweep](bass-head-revb/verification/integrated_ac_response.csv) |
+| **[CircuitLedger](circuitledger/)** · JavaScript, C++17 | What do component tolerance and purchasing assumptions change in an electronics design? | [Circuit model](circuitledger/docs/MODEL_NOTES.md) · [Numerical reference](circuitledger/native/reference.cpp) · [RevB parts example](circuitledger/examples/revb.csv) |
+| **[BraidLab](braidlab/)** · JavaScript, SciPy | How do sample geometry, fit window and calibration affect a composite test result? | [Methods](braidlab/docs/METHODS.md) · [Synthetic specimen data](braidlab/dist/examples/) · [Research context](braidlab/docs/RESEARCH_BRIEF.md) |
+| **[LoopCheck](loopcheck/)** · JavaScript, Node.js | Can a transmitter meet both endpoints and still miss a midrange tolerance? | [Paired readings](loopcheck/examples/drift.csv) · [Decision logic](loopcheck/engine.js) · [Tests](loopcheck/tests/) |
+
+## A sensor that passes both endpoints
+
+In the synthetic 0–250 kPa example, a 125 kPa input should produce 12 mA. The rising sweep produces 12.0512 mA, so the error is 0.0512 / 16 × 100 = **+0.320% of span**. The falling sweep reads 11.9792 mA at the same pressure. Both endpoints pass the example ±0.25% rule. Testing in both directions reveals a 0.450% gap at midpoint.
+
+![LoopCheck synthetic error across the reference range](loopcheck/preview.svg)
+
+## Follow the amplifier design
+
+Start with the [calculated response](bass-head-revb/verification/eq_response.png). At 30.87 Hz the filter model predicts −1.51 dB in Deep mode and −5.90 dB in Tight mode. The [netlist check](bass-head-revb/verify_design.py) compares actual schematic connectivity to intended pin assignments. The [parts example](circuitledger/examples/revb.csv) maps each reference to a planning cost in CAD. Import it into CircuitLedger to explore purchasing assumptions.
+
+## Reproduce the checks
+
+Run from the repository root with Node.js 20+, a C++17 compiler (`g++`) and Python 3.10+ with NumPy, SciPy and Matplotlib.
+
+```sh
+python3 verify.py
+```
+
+Add `--kicad` to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.

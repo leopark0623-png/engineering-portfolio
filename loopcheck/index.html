@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoopCheck · 4–20 mA analysis</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="engine.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <div class="brand"><svg viewBox="0 0 36 36" width="32" height="32" fill="none" aria-hidden="true"><path d="M5 17V9a4 4 0 0 1 4-4h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4v-4h7l5-11 4 11 3-6h7" stroke="#62ecd2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>LoopCheck</div>
+    <span class="divider"></span><span class="tooltype">4–20 mA &nbsp; / &nbsp; Transmitter analysis</span>
+    <div class="actions"><button class="quiet" id="method">Method</button><button id="export"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 12v5h14v-5"/></svg>Export CSV</button></div>
+  </div></header>
+  <main class="wrap">
+    <div class="heading">
+      <div><h1>Loop error analysis</h1><p>Compare rising and falling readings against the ideal current.</p></div>
+      <div class="source"><span id="source">Synthetic example</span><select aria-label="Load example" id="example"><option value="drift">Midpoint drift</option><option value="within">Within tolerance</option><option hidden disabled value="custom">Custom input</option></select></div>
+    </div>
+    <noscript>This workbench requires JavaScript.</noscript>
+    <div class="work">
+      <section class="panel settings" aria-label="Inputs">
+        <div class="subhead"><h2>Test setup</h2><button class="link" id="reset">Reset</button></div>
+        <div class="inputs">
+          <label>Lower range<input id="low" type="number" step="any" value="0"></label>
+          <label>Upper range<input id="high" type="number" step="any" value="250"></label>
+          <label>Tolerance ± %<input id="limit" type="number" min="0" max="100" step="any" value="0.25"></label>
+          <label>Allowance ± %<input id="guard" type="number" min="0" max="100" step="any" value="0.015"></label>
+        </div>
+        <p class="hint">Both percentages use the 16 mA span. The example uses a 0–250 kPa range.</p>
+        <div class="subhead lines"><h2>Paired readings</h2><button class="link" id="import">Import CSV</button><input type="file" hidden id="file" accept=".csv,text/csv"></div>
+        <textarea id="data" aria-label="Paired CSV readings" spellcheck="false" wrap="off" rows="6"></textarea>
+        <p class="hint">Edit or paste one pair per reference, from low to high. Changes update the plot.</p>
+      </section>
+      <div id="validation" class="panel" role="alert" hidden></div>
+      <section id="plot" class="panel analysis" aria-label="Current errors">
+        <div class="subhead"><h2>Error by reference</h2><div class="legend"><span>Rising</span><span>Falling</span><span>Limit</span></div></div>
+        <div id="chart"></div>
+        <div class="metrics">
+          <div>Peak error<strong id="peak"></strong></div><div>Hysteresis<strong id="hysteresis"></strong></div>
+          <div>Zero error<strong id="zero"></strong></div><div>Span error<strong id="span"></strong></div>
+        </div>
+        <div id="verdict" role="status" aria-live="polite"></div>
+      </section>
+    </div>
+    <section id="detail" class="panel detail">
+      <div class="subhead"><h2>Point results</h2><span id="total"></span></div>
+      <div class="scroll">
+        <table><thead><tr><th>Reference</th><th>Ideal mA</th><th>Rising mA</th><th>Rising error</th><th>Falling mA</th><th>Falling error</th><th>Gap</th><th>Decision</th></tr></thead>
+        <tbody id="rows"></tbody></table>
+      </div>
+      <div id="note"></div>
+    </section>
+    <footer>Local analysis · No data upload <span>Illustrative decision rule · No calibration certificate</span></footer>
+  </main>
+  <dialog id="info" aria-labelledby="title">
+    <form method="dialog"><button class="link">Close</button></form>
+    <h2 id="title">Calculation method</h2>
+    <p>Enter three or more matched pairs. Sort both directions by reference. Specify the lower and upper values independently to check coverage.</p>
+    <p>Fraction = (reference − low) / (high − low). Ideal current = 4 + 16 × fraction in mA. Signed error = 100 × (observed − ideal) / 16.</p>
+    <p><b>Within</b> means the absolute error plus the allowance fits inside the tolerance. <b>Outside</b> means the absolute error minus the allowance exceeds it. Remaining readings need <b>review</b>. The worst decision determines the pair and run status.</p>
+    <p>Hysteresis is the largest paired gap. Zero and span errors use averages of both sweeps at each endpoint. Nonlinearity is the largest deviation of the mean from the line through the mean endpoints. All are reported in percent of the 16 mA span.</p>
+    <p>The allowance is user supplied. This tool does not estimate uncertainty, apply adjustments or communicate with hardware.</p>
+  </dialog>
+</body></html>

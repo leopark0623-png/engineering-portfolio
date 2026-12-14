@@ -1,0 +1,158 @@
+Reference,Value,Footprint,Description,Sheet,Symbol
+J101,6.35 mm TS / insulated,,,2,AudioJack2_SwitchT
+D101,PESD12VL1BA-Q,Diode_SMD:D_SOD-323,Bidirectional 12 V ESD suppressor; system compliance untested,2,D_TVS
+R101,6.81k,Resistor_SMD:R_1206_3216Metric,Pulse-rated 0.25 W; RF input series resistor,2,R
+C101,47p C0G,,Film or C0G as specified; rating per value,2,C
+C102,100n / 100V film,,Film or C0G as specified; rating per value,2,C
+R102,750k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,2,R
+R103,1.00M,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,2,R
+R104,332k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,2,R
+SW101,PAD 0 / -12 dB,,,2,SW_DPDT_x2
+U101,OPA1656ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,2,OPA1656ID
+R105,6.81k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,2,R
+RV101,50k linear / GAIN,,Panel pot; wiper strapped to output-side terminal; verify CW orientation,2,R_Potentiometer
+C103,22p C0G,,Film or C0G as specified; rating per value,2,C
+C104,220n film / 2%,,Film or C0G as specified; rating per value,2,C
+C105,220n film / 2%,,Film or C0G as specified; rating per value,2,C
+R106,20.5k / 1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,2,R
+R107,41.2k / 1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,2,R
+R108,33.2k / 1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,2,R
+SW102,HPF 25 / 40 Hz,,,2,SW_DPDT_x2
+R109,66.5k / 1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,2,R
+RV201,10k linear / BASS,,"10k linear, center detent; lug 3 = clockwise = boost; lug 1 = counterclockwise = cut. Confirm purchased part lug numbering.",3,R_Potentiometer
+U102,OPA1656ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,3,OPA1656ID
+R201,35.7k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; bass pole with C201 = 44.581 Hz,3,R
+C201,100n / 1% / 50V,,"1% film, 50 V; bass filter capacitor",3,C
+R202,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; dry input summing resistor,3,R
+R203,4.64k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; EQ coefficient k = R204/R203 = 2.155172,3,R
+R204,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; summer feedback; match R202,3,R
+U103,OPA1656ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,3,OPA1656ID
+C202,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",3,C
+C203,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",3,C
+C204,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",3,C
+C205,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",3,C
+RV301,10k linear / MID,,"10k linear, center detent; lug 3 = clockwise = boost; lug 1 = counterclockwise = cut. Confirm purchased part lug numbering.",4,R_Potentiometer
+U105,OPA1656ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,4,OPA1656ID
+R301,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; dry summing input,4,R
+R302,4.64k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; k = 10k/4.64k,4,R
+R303,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; summer feedback,4,R
+R304,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; KHN input,4,R
+R305,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; KHN low-pass feedback,4,R
+R306,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; KHN local feedback,4,R
+R307,20.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; BP/3 divider; Q = 1 nominal,4,R
+R308,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; BP/3 divider,4,R
+U104,OPA1656ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,4,OPA1656ID
+R309,1.07k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; series stop resistor for sweep gang 1,4,R
+C301,100n / 1% / 50V,,1% film; integrator 1; match C302,4,C
+R310,10.0M / 1%,Resistor_SMD:R_0805_2012Metric,Local DC leakage path; 0.159 Hz integrator leakage corner,4,R
+R311,1.07k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; series stop resistor for sweep gang 2,4,R
+C302,100n / 1% / 50V,,1% film; integrator 2; match C301,4,C
+R312,10.0M / 1%,Resistor_SMD:R_0805_2012Metric,Local DC leakage path; 0.159 Hz integrator leakage corner,4,R
+RV302,2 x 10k linear / FREQ,,Dual-gang linear pot; each wiper tied to CCW end. CW gives high frequency. Prefer <=2% gang tracking; nominal resistance tolerance shifts dial frequency.,4,R_Potentiometer_Dual
+C303,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",4,C
+C304,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",4,C
+C305,100n / 50V,,"X7R, 50 V, local U105 positive rail bypass",4,C
+C306,100n / 50V,,"X7R, 50 V, local U105 negative rail bypass",4,C
+RV401,10k linear / TREBLE,,"10k linear, center detent; lug 3 = clockwise = boost; lug 1 = counterclockwise = cut. Confirm purchased part lug numbering.",5,R_Potentiometer
+U106,OPA1656ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,5,OPA1656ID
+C401,1.00n / 1% / 50V,,"1% C0G, 50 V; treble filter capacitor",5,C
+R401,22.6k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; high-pass pole with C401 = 7042.254 Hz,5,R
+R402,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; dry summing input,5,R
+R403,4.64k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; k = 10k/4.64k,5,R
+R404,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; summer feedback,5,R
+U107,OPA1656ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,5,OPA1656ID
+R405,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; final unity inverter input,5,R
+R406,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,0.1% metal film; final unity inverter feedback,5,R
+C402,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",5,C
+C403,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",5,C
+C404,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",5,C
+C405,100n / 50V,,"X7R, 50 V, local rail bypass within a few mm of IC pin",5,C
+R501,8.66k / 0.1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,6,R
+R502,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,6,R
+C501,100n,,Film or C0G as specified; rating per value,6,C
+R503,8.66k / 0.1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,6,R
+R504,10.0k / 0.1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,6,R
+C502,100n,,Film or C0G as specified; rating per value,6,C
+U501,LM393BID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,"B version comparator, 30 V total supply",6,LM393
+U502,LM393BID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,"B version comparator, 30 V total supply",6,LM393
+U503,LM393BID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,"B version comparator, 30 V total supply",6,LM393
+U504,LM393BID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,"B version comparator, 30 V total supply",6,LM393
+R505,10.0k / 0.25W,Resistor_SMD:R_1206_3216Metric,1% metal film; 0.25 W,6,R
+D501,RED / PEAK,,Approximately 2.8 mA when a comparator sinks toward -15 V,6,LED
+R506,100k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,6,R
+C510,100n @ U101,,Film or C0G as specified; rating per value,6,C
+C511,100n @ U101,,Film or C0G as specified; rating per value,6,C
+C512,100n @ U501,,Film or C0G as specified; rating per value,6,C
+C513,100n @ U501,,Film or C0G as specified; rating per value,6,C
+C514,100n @ U502,,Film or C0G as specified; rating per value,6,C
+C515,100n @ U502,,Film or C0G as specified; rating per value,6,C
+C516,100n @ U503,,Film or C0G as specified; rating per value,6,C
+C517,100n @ U503,,Film or C0G as specified; rating per value,6,C
+C518,100n @ U504,,Film or C0G as specified; rating per value,6,C
+C519,100n @ U504,,Film or C0G as specified; rating per value,6,C
+R601,10.0k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,7,R
+RV601,10k audio,,"Panel MASTER; pin1 CW, pin2 wiper, pin3 CCW; verify physical lug numbering",7,R_Potentiometer
+U108,OPA1656ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,,7,OPA1656ID
+C601,4.7u / 63V film,,Film or C0G as specified; rating per value,7,C
+R602,47.0R / 0.1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,7,R
+C602,4.7u / 63V film,,Film or C0G as specified; rating per value,7,C
+R603,47.0R / 0.1%,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,7,R
+SW601,DI PRE / POST,,Gold-contact SPDT ON-ON; pin2 common; pin1 PRE_HPF; pin3 EQ_OUT,7,SW_SPDT
+R604,10.0k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,7,R
+R605,10.0k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,7,R
+C603,10u / 63V film,,Film or C0G as specified; rating per value,7,C
+R606,6.81k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,7,R
+T601,JT-DB-EPC / 12:1,,Jensen 12:1 nominal DI; pin1 marker viewed from top; custom footprint must be checked against bottom-view drawing,7,JT_DB_EPC
+J601,DI OUT / XLR3 male,,"Panel XLR male; pin1 chassis, pin2 hot, pin3 cold, G shell to chassis; pinG is not pin4",7,XLR3_Ground
+K601,G6K-2P-Y DC5,Relay_THT:Relay_DPDT_Omron_G6K-2P-Y,"5V signal relay, 237 ohm / 21.1mA nominal coil; not a loudspeaker relay",7,G6K_2P_Y_5V_Split
+D601,1N4148W,Diode_SMD:D_SOD-123,"Coil flyback: cathode to +5V_STBY, anode to RELAY_LOW",7,D
+R607,1.00M,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,7,R
+R608,1.00M,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,7,R
+C604,100n,,Film or C0G as specified; rating per value,7,C
+C605,100n,,Film or C0G as specified; rating per value,7,C
+M701,NC500MP 04xx,,"Hypex power amplifier with SMPS; factory buffered gain; one module, four connector views",8,NC500MP_04xx
+F701,T250mA / 125VDC,,Auxiliary branch fuse;125VDC or greater; qualify breaking capacity and inrush against available fault current,8,Fuse
+F702,T250mA / 125VDC,,Auxiliary branch fuse;125VDC or greater; qualify breaking capacity and inrush against available fault current,8,Fuse
+U702,L7815ACV,,TO220:1IN2GND3OUT; tabGND; separate heatsink,8,L7815
+U703,L7915ACV,,TO220:1GND2IN3OUT; tab negative input; separate insulated heatsink,8,L7915
+C701,47u / 35V Al,,Film or C0G as specified; rating per value,8,C_Polarized
+C702,330n / 50V,,Film or C0G as specified; rating per value,8,C
+C703,47u / 35V Al,,Film or C0G as specified; rating per value,8,C_Polarized
+C704,100n / 50V,,Film or C0G as specified; rating per value,8,C
+C705,47u / 25V Al,,Film or C0G as specified; rating per value,8,C_Polarized
+C706,100n / 50V,,Film or C0G as specified; rating per value,8,C
+C707,47u / 25V Al,,Film or C0G as specified; rating per value,8,C_Polarized
+C708,100n / 50V,,Film or C0G as specified; rating per value,8,C
+R701,2.7k / 0.25W,Resistor_SMD:R_1206_3216Metric,1% metal film; 0.25 W,8,R
+R702,2.7k / 0.25W,Resistor_SMD:R_1206_3216Metric,1% metal film; 0.25 W,8,R
+D701,1N4004,,Rail reverse polarity or regulator reverse discharge protection,8,D
+D702,1N4004,,Rail reverse polarity or regulator reverse discharge protection,8,D
+D703,1N4004,,Rail reverse polarity or regulator reverse discharge protection,8,D
+D704,1N4004,,Rail reverse polarity or regulator reverse discharge protection,8,D
+J701,NL4MPXX,,Panel speakON;1+/1- in use;25Arms contacts; verify manufacturer harness,8,SPEAKON_PANEL
+J702,Approved entry assembly,,Approved switched/fused mains entry assembly outputs L/N/PE; final fuse/inrush/mechanical integration to be qualified,8,APPROVED_MAINS_ENTRY
+NT701,Audio bond at module,,Single planned AGND/chassis bond at module reference; existing conductive module mounting implements this bond rather than a second strap,8,NetTie_2
+NT702,Permanent PE stud,,Mechanical protective-earth bolt/strap to enclosure; not a PCB net tie; never switched or fused; qualified mains assembly,8,NetTie_2
+R801,1.00k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+R802,100k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+R803,10.0k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+U801,SN74HC14D,,,9,74HC14
+R804,100k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+C801,22u / 16V low leak,,Low-leakage aluminum electrolytic; RC nominal2.2s; timing not precision,9,C_Polarized
+D801,BAT54,,,9,D_Schottky
+R805,1.00k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+R806,4.70k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+R807,100k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+Q803,2N7002,Package_TO_SOT_SMD:SOT-23,Immediate gate clamp on power-good failure,9,2N7002
+R808,1.00k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+R809,100R,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+SW801,MUTE / RUN,,"DPDT maintained toggle; both upper throws are MUTE, other throws unconnected",9,SW_DPDT_x2
+Q801,2N7002,Package_TO_SOT_SMD:SOT-23,Default-muted module interface; gate high pulls PA_MUTE low,9,2N7002
+R810,1.00k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+Q802,2N7002,Package_TO_SOT_SMD:SOT-23,"Low-side coil driver for K601 5V signal relay, about21mA",9,2N7002
+C802,100n / 25V,,Film or C0G as specified; rating per value,9,C
+C803,10u / 16V,,Film or C0G as specified; rating per value,9,C_Polarized
+R811,1.50k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+D802,POWER CLIP amber,,Direct module clip pulse indication; not a limiter,9,LED
+R812,1.50k,Resistor_SMD:R_0805_2012Metric,1% metal film; 0.25 W,9,R
+D803,DC FAULT red,,Latched module DC error indication; about2mA open-collector load,9,LED

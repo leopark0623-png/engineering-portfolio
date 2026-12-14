@@ -1,0 +1,135 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Verification record · CircuitLedger</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#19243a;font:17px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:#111d32;color:#fff;padding:20px 5%;display:flex;gap:24px;align-items:center;flex-wrap:wrap}header strong{font-size:21px}header a{color:#cddcfc;text-decoration:none;font-size:15px}header a:hover{text-decoration:underline}.wrap{max-width:1000px;margin:36px auto;padding:0 24px}main{background:white;border:1px solid #dde4ee;border-radius:16px;padding:40px 48px;box-shadow:0 10px 30px #10233d08}h1{font-size:34px;line-height:1.2;letter-spacing:-.03em;margin-top:0}h2{font-size:24px;line-height:1.35;margin-top:38px;border-bottom:1px solid #e6ebf2;padding-bottom:10px}h3{font-size:19px;margin-top:26px}p{margin:14px 0}a{color:#215bd7;overflow-wrap:anywhere}table{display:block;overflow:auto;width:100%;border-collapse:collapse;font-size:15px;margin:22px 0}th,td{padding:12px 14px;border:1px solid #dce3ed;text-align:left;min-width:130px}th{background:#f3f6fb}pre{background:#101d33;color:#e2edff;padding:20px;border-radius:10px;overflow:auto;line-height:1.65;font-size:14px}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}p code,li code{background:#eff4fc;padding:2px 5px;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}blockquote{border-left:4px solid #2e64eb;padding:1px 18px;margin:24px 0;background:#f6f9fe}li{margin:7px 0}footer{padding:22px 0;color:#57677c;font-size:14px}@media(max-width:600px){body{font-size:16px}.wrap{margin:20px auto;padding:0 12px}main{padding:24px 20px}h1{font-size:28px}header{gap:14px}}@media print{header,footer{display:none}body{background:white}main{padding:0;border:0;box-shadow:none}.wrap{max-width:none;margin:0;padding:0}h2,h3{break-after:avoid}pre{white-space:pre-wrap;color:black;background:#eee}table{font-size:12px}}</style></head><body><header><strong>CircuitLedger</strong><a href="../index.html">Open workspace</a><a href="./index.html">Project overview</a><a href="./model.html">Model & equations</a><a href="./validation.html">Verification record</a></header><div class="wrap"><main><h1>CircuitLedger release verification</h1>
+<p>Verification date: <strong>9 December 2026</strong>. Version: <strong>1.0.0</strong>.</p>
+<p>This record distinguishes calculation checks, browser observations and tests that could not be completed. A numerical match does not establish physical hardware performance or business demand.</p>
+<h2>Automated result</h2>
+<p>The final complete Node test run reported:</p>
+<ul>
+<li><strong>48 named tests passed; 0 failed; 0 skipped.</strong></li>
+<li><strong>12 CSV interoperability tests.</strong></li>
+<li><strong>33 calculation, validation and export tests.</strong></li>
+<li><strong>3 native-reference tests</strong>, including <strong>30 circuit scenarios and 30 economics scenarios</strong> compared against a separately compiled C++17 implementation.</li>
+</ul>
+<p>The 60 native scenario comparisons occur inside the named test suite; they are not an additional 60 named tests. Compilation used <code>g++</code> with C++17, optimization and warning flags. Native numerical agreement uses a relative/absolute tolerance of <code>2e-10 × max(1, |reference|)</code>.</p>
+<p>Commands:</p>
+<pre><code class="language-bash">npm test
+npm run verify:native
+</code></pre>
+<p><code>npm run test:unit</code> runs the JavaScript-only cases when a C++ compiler is unavailable. The app does not require the native compiler to run in a browser.</p>
+<h2>What the tests establish</h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Concrete checks</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Circuit equations</td>
+<td>Independent conductance derivation, loaded divider, loaded RC pole, separate external source impedance, response at the pole, step endpoint and resistor-tolerance corners.</td>
+</tr>
+<tr>
+<td>Tolerance experiment</td>
+<td>Fixed-seed reproducibility, exact-corner bounds, histogram sample conservation, zero tolerance, one sample, and requested-headroom versus raw-reference compliance.</td>
+</tr>
+<tr>
+<td>Production economics</td>
+<td>All attempted assemblies are charged, saleable units are whole counts, contribution includes selling costs, fixed cost recovery, positive/negative contribution, zero/one good unit.</td>
+</tr>
+<tr>
+<td>Procurement</td>
+<td>MOQ as a minimum, whole component rounding, leftover inventory, consumed cost versus purchased cash, and fractional material quantities.</td>
+</tr>
+<tr>
+<td>Numerical robustness</td>
+<td>Finite inputs, bounded totals, no silent blank-to-zero coercion, null for undefined unit quantities, and integer-boundary regression cases.</td>
+</tr>
+<tr>
+<td>File handling</td>
+<td>Quoted CSV commas/newlines/quotes, UTF-8 marker, header aliases, missing-price rejection, size/row limits, schema-consistent text bounds, round-trip costed BOM, and spreadsheet formula neutralization.</td>
+</tr>
+<tr>
+<td>C++ reference</td>
+<td>60 comparisons plus malformed-input rejection and valid JSON/null output for zero-good-unit conditions.</td>
+</tr>
+</tbody></table>
+<h3>Real defects found and corrected</h3>
+<ul>
+<li><code>100 × 0.07</code> originally rounded a component requirement up to 8 because of binary floating-point noise. It now produces 7.</li>
+<li><code>375 × 18.4%</code> now produces 69 whole saleable units rather than 68.</li>
+<li><code>0.28 / 0.02</code> now yields 14 break-even units rather than 15.</li>
+<li>A small modeled ADC load no longer appears to improve external source-driving capability: loaded RC resistance and external ADC-driving resistance are separately represented.</li>
+<li>Valid CSV text field bounds now match the project schema, preserving round-trip behavior.</li>
+<li>The browser view now describes zero-good-unit cost as undefined rather than implying that no production cost was incurred.</li>
+</ul>
+<h2>Desktop browser checks completed</h2>
+<p>Using the actual application in the managed Chrome preview:</p>
+<ol>
+<li>The overview, Circuit Lab, BOM/Production, Compare and Report pages rendered and navigated.</li>
+<li>A baseline snapshot was named and saved through the displayed prompt.</li>
+<li>Raising the maximum input from 16.8 V to 24 V changed worst-case output from approximately 2.972 V to 4.245 V and produced a failed ADC limit check.</li>
+<li>A 2,000-sample tolerance experiment ran and reported zero compliance for that deliberately over-range scenario.</li>
+<li>E24 alternatives were generated, and applying a displayed candidate changed the resistor inputs and restored modeled headroom compliance.</li>
+<li>The comparison table retained the original snapshot independently of current inputs.</li>
+<li>Setting production yield to zero displayed undefined per-unit results without Infinity or NaN.</li>
+<li>Reloading the page retained the edited scenario and saved snapshot.</li>
+<li>Loading the baseline restored its circuit and production inputs.</li>
+<li>The report displayed assumptions, formulas, model limitations and references.</li>
+<li>Project JSON and editable BOM CSV downloads completed. Their returned files were read, with the expected project wrapper and BOM column structure present.</li>
+</ol>
+<p>Application JavaScript syntax checks passed for the app, calculation layer and SVG visual helpers. Browser extension metadata errors were observed from the automation environment; they were not application-source errors.</p>
+<h2>Verification limits</h2>
+<ul>
+<li><strong>End-to-end file chooser import was not verified.</strong> The cloud browser/tool timed out during the test and reset its JavaScript session. The importer/parser and validation behavior are covered by automated tests, but a completed interactive import is not claimed.</li>
+<li><strong>The narrow mobile viewport was not visually verified.</strong> A local responsive-preview navigation failed in the browser environment. Responsive CSS is implemented; no workaround around browser access policy was attempted.</li>
+<li><strong>Browser PDF output was not captured.</strong> The print action and dedicated print CSS are implemented. PDF pagination and a saved browser PDF have not been certified by this release record.</li>
+<li>No actual hardware was built or measured. No SPICE run was executed in this environment. No supplier API, customer transaction, paid account or real revenue was tested.</li>
+<li>C++ and JavaScript implement the same intended model. Their agreement helps find implementation discrepancies; shared modeling assumptions can still be wrong for a specific physical device.</li>
+</ul>
+<h2>Reproducing the default scenario</h2>
+<p>All values below are calculated from the shipped <strong>illustrative</strong> inputs:</p>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th align="right">Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nominal output</td>
+<td align="right">2.088045937 V</td>
+</tr>
+<tr>
+<td>Worst-high output at maximum input</td>
+<td align="right">2.971631168 V</td>
+</tr>
+<tr>
+<td>Nominal filter cutoff</td>
+<td align="right">194.609246 Hz</td>
+</tr>
+<tr>
+<td>Modeled saleable units</td>
+<td align="right">475</td>
+</tr>
+<tr>
+<td>Production cost per saleable unit</td>
+<td align="right">CAD 24.072632</td>
+</tr>
+<tr>
+<td>Contribution per saleable unit</td>
+<td align="right">CAD 51.527368</td>
+</tr>
+<tr>
+<td>Constant-unit-cost break-even</td>
+<td align="right">179 saleable units</td>
+</tr>
+<tr>
+<td>Upfront scenario cash</td>
+<td align="right">CAD 20,634.50</td>
+</tr>
+<tr>
+<td>Batch result, all saleable units sold</td>
+<td align="right">CAD 15,275.50</td>
+</tr>
+</tbody></table>
+<p>These figures demonstrate reproducibility, not product-market viability or expected earnings.</p>
+</main><footer>Engineering software project · December 2026 · Assumptions and verification are documented explicitly.</footer></div></body></html>

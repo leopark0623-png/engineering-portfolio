@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project overview · CircuitLedger</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#19243a;font:17px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:#111d32;color:#fff;padding:20px 5%;display:flex;gap:24px;align-items:center;flex-wrap:wrap}header strong{font-size:21px}header a{color:#cddcfc;text-decoration:none;font-size:15px}header a:hover{text-decoration:underline}.wrap{max-width:1000px;margin:36px auto;padding:0 24px}main{background:white;border:1px solid #dde4ee;border-radius:16px;padding:40px 48px;box-shadow:0 10px 30px #10233d08}h1{font-size:34px;line-height:1.2;letter-spacing:-.03em;margin-top:0}h2{font-size:24px;line-height:1.35;margin-top:38px;border-bottom:1px solid #e6ebf2;padding-bottom:10px}h3{font-size:19px;margin-top:26px}p{margin:14px 0}a{color:#215bd7;overflow-wrap:anywhere}table{display:block;overflow:auto;width:100%;border-collapse:collapse;font-size:15px;margin:22px 0}th,td{padding:12px 14px;border:1px solid #dce3ed;text-align:left;min-width:130px}th{background:#f3f6fb}pre{background:#101d33;color:#e2edff;padding:20px;border-radius:10px;overflow:auto;line-height:1.65;font-size:14px}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}p code,li code{background:#eff4fc;padding:2px 5px;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}blockquote{border-left:4px solid #2e64eb;padding:1px 18px;margin:24px 0;background:#f6f9fe}li{margin:7px 0}footer{padding:22px 0;color:#57677c;font-size:14px}@media(max-width:600px){body{font-size:16px}.wrap{margin:20px auto;padding:0 12px}main{padding:24px 20px}h1{font-size:28px}header{gap:14px}}@media print{header,footer{display:none}body{background:white}main{padding:0;border:0;box-shadow:none}.wrap{max-width:none;margin:0;padding:0}h2,h3{break-after:avoid}pre{white-space:pre-wrap;color:black;background:#eee}table{font-size:12px}}</style></head><body><header><strong>CircuitLedger</strong><a href="../index.html">Open workspace</a><a href="./index.html">Project overview</a><a href="./model.html">Model & equations</a><a href="./validation.html">Verification record</a></header><div class="wrap"><main><h1>CircuitLedger</h1>
+<p><strong>An electronics feasibility workbench: analog input decisions, component tolerance, and production economics in one reviewable project.</strong></p>
+<p>CircuitLedger combines a bounded circuit model, an interactive planning application and reproducible numerical verification. Calculations use documented assumptions and illustrative inputs; physical hardware validation and commercial deployment are outside this release.</p>
+<h2>The problem</h2>
+<p>An early electronics builder needs to answer two related questions: will a proposed voltage-sensing input stay inside the intended ADC range, and what happens to manufacturing cost and cash requirements under different build assumptions?</p>
+<p>This application lets the builder change a passive input circuit, inspect worst-case resistor tolerance and a seeded Monte Carlo sample, enter a costed BOM, compare snapshots, and export a report. Circuit parameters and prices are explicit assumptions. Component choices do not silently fetch prices or update the BOM: the user must enter a real quotation when available.</p>
+<h2>Implemented workflow</h2>
+<ul>
+<li><strong>Overview:</strong> modeled circuit checks, production metrics, cost composition, and decision-oriented findings.</li>
+<li><strong>Circuit Lab:</strong> a loaded resistor-divider/RC-filter model, frequency and step responses, ideal ADC input resolution, separate source-impedance checks, reproducible tolerance sampling, and constrained E24 suggestions.</li>
+<li><strong>BOM &amp; Production:</strong> editable component costs, assembly/testing labor, yield, MOQ procurement, inventory value, upfront cash, contribution, break-even and lower sell-through scenarios.</li>
+<li><strong>Compare:</strong> browser-local project snapshots with electrical and financial comparisons.</li>
+<li><strong>Report &amp; Method:</strong> model assumptions, formulas, interpretation, editable JSON, costed BOM CSV, procurement CSV and a browser-printable report.</li>
+</ul>
+<p>All example amounts are <strong>illustrative CAD inputs</strong>. Every saleable unit is assumed sold in the main financial result. The separate sell-through stress view explores lower sales without pretending to predict demand. This is a feasibility prototype, not a validated EDA or accounting product.</p>
+<h2>Run locally</h2>
+<p>Use Node.js 20 or newer for tests. The app itself has no runtime package dependencies and uses standard browser ES modules.</p>
+<pre><code class="language-bash">npm test
+npm run verify:native
+npm run serve
+</code></pre>
+<p>Open <code>http://localhost:8080</code>. The serve command requires Python 3. A static HTTP server is needed; opening the HTML directly as a <code>file:</code> URL is not the supported workflow. The complete <code>npm test</code> suite and <code>verify:native</code> require a C++17 compiler (<code>g++</code>). Use <code>npm run test:unit</code> for the JavaScript-only tests. No package installation is required to run the app or tests. Regenerating the optional documentation/source bundle with <code>npm run build:materials</code> requires <code>npm install</code> for the pinned Markdown renderer and Python 3.</p>
+<h2>Architecture</h2>
+<pre><code class="language-text">dist/index.html / styles.css       application shell and responsive presentation
+dist/app.js                       views, user actions and browser-local state
+dist/core/engine.js                validated, deterministic engineering/cost model
+dist/core/defaults.js              explicitly illustrative project presets
+dist/core/bom-io.js                bounded CSV import/export with validation
+native/                           independent C++17 numerical reference
+tests/                            analytical, invalid-input and edge-case checks
+scripts/verify-native.mjs          C++/JavaScript comparison workflow
+docs/                             model notes and verification record
+</code></pre>
+<p>The browser calculation engine is <strong>JavaScript</strong>. The C++ program is a separately compiled reference used for cross-language verification; it is not secretly running in the browser or compiled to WebAssembly. Neither implementation is a substitute for a physical measurement or an independent device-model simulation.</p>
+<h2>Model boundaries that matter</h2>
+<p>The electrical model is an ideal source, source resistance, upper divider resistor, and an output shunted by a lower resistor, a fixed load resistance and a capacitor. It includes static loading and one-pole response. ADC sampling acquisition, nonlinear input protection, noise, parasitics, temperature drift and real component ratings require additional modeling and testing.</p>
+<p>The Monte Carlo distribution samples independent, uniform resistor tolerances with a known seed. A modeled compliance fraction is not factory yield. Production yield is a separate user-entered economic assumption.</p>
+<p>MOQ is a minimum purchase quantity, not a reel/pack multiple. Unconsumed components are tracked separately from the material consumed in production. Break-even holds unit contribution constant. Taxes, financing, depreciation, actual market demand and many operational costs are outside this release.</p>
+<h2>Data and privacy</h2>
+<p>Project calculations and local saves happen in the browser. This app has no analytics, payment integration, supplier API, remote project database or custom account system. Clearing browser storage removes locally saved work. Export JSON for a portable backup. Hosting authentication and access are managed by the deployment platform separately from the application.</p>
+<p>CSV import accepts a header followed by up to 200 rows. Required columns are <code>name</code>, <code>quantity</code> and <code>unitCost</code>; optional columns include <code>category</code>, <code>moq</code>, <code>leadDays</code> and <code>note</code>. Costs must be explicit numbers in CAD. A missing price is rejected instead of treated as free. CSV export neutralizes formula-prefixed text for spreadsheet safety.</p>
+<h2>Documentation</h2>
+<ul>
+<li><a href="model.html">Model and equations</a></li>
+<li><a href="validation.html">Release validation</a></li>
+</ul>
+<h2>Primary references</h2>
+<ul>
+<li><a href="https://www.analog.com/en/resources/technical-articles/analysis-of-adc-system-distortion-caused-by-source-resistance.html">Analog Devices: ADC source resistance, loading and acquisition</a></li>
+<li><a href="https://www.analog.com/en/resources/technical-articles/how-to-model-statistical-tolerance-analysis.html">Analog Devices: statistical tolerance analysis and worst-case analysis</a></li>
+<li><a href="https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/">U.S. SBA: break-even point calculator</a></li>
+</ul>
+<p>References inform the equations and stated limitations. They do not certify, endorse or validate this implementation.</p>
+</main><footer>Engineering software project · December 2026 · Assumptions and verification are documented explicitly.</footer></div></body></html>

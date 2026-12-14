@@ -1,0 +1,158 @@
+name,category,quantity,unitCost,moq,leadDays,note
+J101 6.35 mm TS / insulated,Connectors & wiring,1,8.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D101 PESD12VL1BA-Q,Other semiconductors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R101 6.81k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C101 47p C0G,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C102 100n / 100V film,Capacitors,1,3.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R102 750k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R103 1.00M,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R104 332k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+SW101 PAD 0 / -12 dB,Switches,1,9.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U101 OPA1656ID,Op amps,1,5.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R105 6.81k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+RV101 50k linear / GAIN,Potentiometers,1,7.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C103 22p C0G,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C104 220n film / 2%,Capacitors,1,3.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C105 220n film / 2%,Capacitors,1,3.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R106 20.5k / 1%,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R107 41.2k / 1%,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R108 33.2k / 1%,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+SW102 HPF 25 / 40 Hz,Switches,1,9.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R109 66.5k / 1%,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+RV201 10k linear / BASS,Potentiometers,1,11.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U102 OPA1656ID,Op amps,1,5.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R201 35.7k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C201 100n / 1% / 50V,Capacitors,1,1.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R202 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R203 4.64k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R204 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U103 OPA1656ID,Op amps,1,5.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C202 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C203 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C204 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C205 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+RV301 10k linear / MID,Potentiometers,1,11.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U105 OPA1656ID,Op amps,1,5.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R301 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R302 4.64k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R303 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R304 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R305 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R306 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R307 20.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R308 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U104 OPA1656ID,Op amps,1,5.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R309 1.07k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C301 100n / 1% / 50V,Capacitors,1,1.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R310 10.0M / 1%,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R311 1.07k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C302 100n / 1% / 50V,Capacitors,1,1.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R312 10.0M / 1%,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+RV302 2 x 10k linear / FREQ,Potentiometers,1,16.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C303 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C304 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C305 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C306 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+RV401 10k linear / TREBLE,Potentiometers,1,11.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U106 OPA1656ID,Op amps,1,5.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C401 1.00n / 1% / 50V,Capacitors,1,1.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R401 22.6k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R402 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R403 4.64k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R404 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U107 OPA1656ID,Op amps,1,5.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R405 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R406 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C402 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C403 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C404 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C405 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R501 8.66k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R502 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C501 100n,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R503 8.66k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R504 10.0k / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C502 100n,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U501 LM393BID,Other semiconductors,1,1.60,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U502 LM393BID,Other semiconductors,1,1.60,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U503 LM393BID,Other semiconductors,1,1.60,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U504 LM393BID,Other semiconductors,1,1.60,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R505 10.0k / 0.25W,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D501 RED / PEAK,Other semiconductors,1,0.60,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R506 100k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C510 100n @ U101,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C511 100n @ U101,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C512 100n @ U501,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C513 100n @ U501,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C514 100n @ U502,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C515 100n @ U502,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C516 100n @ U503,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C517 100n @ U503,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C518 100n @ U504,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C519 100n @ U504,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R601 10.0k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+RV601 10k audio,Potentiometers,1,7.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U108 OPA1656ID,Op amps,1,5.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C601 4.7u / 63V film,Capacitors,1,3.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R602 47.0R / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C602 4.7u / 63V film,Capacitors,1,3.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R603 47.0R / 0.1%,Resistors,1,0.42,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+SW601 DI PRE / POST,Switches,1,6.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R604 10.0k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R605 10.0k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C603 10u / 63V film,Capacitors,1,3.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R606 6.81k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+T601 JT-DB-EPC / 12:1,DI transformer,1,78.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+J601 DI OUT / XLR3 male,Connectors & wiring,1,12.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+K601 G6K-2P-Y DC5,Relay,1,9.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D601 1N4148W,Other semiconductors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R607 1.00M,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R608 1.00M,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C604 100n,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C605 100n,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+M701 NC500MP 04xx,Power amplifier module,1,699.73,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+F701 T250mA / 125VDC,Fuses,1,2.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+F702 T250mA / 125VDC,Fuses,1,2.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U702 L7815ACV,Other semiconductors,1,1.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U703 L7915ACV,Other semiconductors,1,1.80,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C701 47u / 35V Al,Capacitors,1,1.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C702 330n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C703 47u / 35V Al,Capacitors,1,1.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C704 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C705 47u / 25V Al,Capacitors,1,1.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C706 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C707 47u / 25V Al,Capacitors,1,1.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C708 100n / 50V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R701 2.7k / 0.25W,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R702 2.7k / 0.25W,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D701 1N4004,Other semiconductors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D702 1N4004,Other semiconductors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D703 1N4004,Other semiconductors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D704 1N4004,Other semiconductors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+J701 NL4MPXX,Connectors & wiring,1,13.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+J702 Approved entry assembly,Connectors & wiring,1,20.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+NT701 Audio bond at module,Grounding hardware,1,3.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+NT702 Permanent PE stud,Grounding hardware,1,3.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R801 1.00k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R802 100k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R803 10.0k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+U801 SN74HC14D,Other semiconductors,1,1.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R804 100k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C801 22u / 16V low leak,Capacitors,1,1.50,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D801 BAT54,Other semiconductors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R805 1.00k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R806 4.70k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R807 100k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+Q803 2N7002,Other semiconductors,1,0.35,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R808 1.00k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R809 100R,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+SW801 MUTE / RUN,Switches,1,9.00,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+Q801 2N7002,Other semiconductors,1,0.35,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R810 1.00k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+Q802 2N7002,Other semiconductors,1,0.35,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C802 100n / 25V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+C803 10u / 16V,Capacitors,1,0.40,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R811 1.50k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D802 POWER CLIP amber,Other semiconductors,1,0.60,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+R812 1.50k,Resistors,1,0.20,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.
+D803 DC FAULT red,Other semiconductors,1,0.60,1,0,Illustrative CAD allowance. MOQ and lead time are placeholders.

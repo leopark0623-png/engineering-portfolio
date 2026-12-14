@@ -1,0 +1,473 @@
+{
+  "synthetic": true,
+  "specimens": [
+    {
+      "file": "tensile-35-0-r1.csv",
+      "config": {
+        "id": "tensile-35-0-r1",
+        "mode": "tensile",
+        "group": "35 deg / 0 cycles",
+        "angle": 35,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20266652
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-35-0-r2.csv",
+      "config": {
+        "id": "tensile-35-0-r2",
+        "mode": "tensile",
+        "group": "35 deg / 0 cycles",
+        "angle": 35,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20267643
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-35-0-r3.csv",
+      "config": {
+        "id": "tensile-35-0-r3",
+        "mode": "tensile",
+        "group": "35 deg / 0 cycles",
+        "angle": 35,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20268634
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-35-10-r1.csv",
+      "config": {
+        "id": "tensile-35-10-r1",
+        "mode": "tensile",
+        "group": "35 deg / 10 cycles",
+        "angle": 35,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20266882
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-35-10-r2.csv",
+      "config": {
+        "id": "tensile-35-10-r2",
+        "mode": "tensile",
+        "group": "35 deg / 10 cycles",
+        "angle": 35,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20267873
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-35-10-r3.csv",
+      "config": {
+        "id": "tensile-35-10-r3",
+        "mode": "tensile",
+        "group": "35 deg / 10 cycles",
+        "angle": 35,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20268864
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-45-0-r1.csv",
+      "config": {
+        "id": "tensile-45-0-r1",
+        "mode": "tensile",
+        "group": "45 deg / 0 cycles",
+        "angle": 45,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20267922
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-45-0-r2.csv",
+      "config": {
+        "id": "tensile-45-0-r2",
+        "mode": "tensile",
+        "group": "45 deg / 0 cycles",
+        "angle": 45,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20268913
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-45-0-r3.csv",
+      "config": {
+        "id": "tensile-45-0-r3",
+        "mode": "tensile",
+        "group": "45 deg / 0 cycles",
+        "angle": 45,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20269904
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-45-10-r1.csv",
+      "config": {
+        "id": "tensile-45-10-r1",
+        "mode": "tensile",
+        "group": "45 deg / 10 cycles",
+        "angle": 45,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20268152
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-45-10-r2.csv",
+      "config": {
+        "id": "tensile-45-10-r2",
+        "mode": "tensile",
+        "group": "45 deg / 10 cycles",
+        "angle": 45,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20269143
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-45-10-r3.csv",
+      "config": {
+        "id": "tensile-45-10-r3",
+        "mode": "tensile",
+        "group": "45 deg / 10 cycles",
+        "angle": 45,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20270134
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-55-0-r1.csv",
+      "config": {
+        "id": "tensile-55-0-r1",
+        "mode": "tensile",
+        "group": "55 deg / 0 cycles",
+        "angle": 55,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20269192
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-55-0-r2.csv",
+      "config": {
+        "id": "tensile-55-0-r2",
+        "mode": "tensile",
+        "group": "55 deg / 0 cycles",
+        "angle": 55,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20270183
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-55-0-r3.csv",
+      "config": {
+        "id": "tensile-55-0-r3",
+        "mode": "tensile",
+        "group": "55 deg / 0 cycles",
+        "angle": 55,
+        "exposure": 0,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20271174
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-55-10-r1.csv",
+      "config": {
+        "id": "tensile-55-10-r1",
+        "mode": "tensile",
+        "group": "55 deg / 10 cycles",
+        "angle": 55,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20269422
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-55-10-r2.csv",
+      "config": {
+        "id": "tensile-55-10-r2",
+        "mode": "tensile",
+        "group": "55 deg / 10 cycles",
+        "angle": 55,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20270413
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    },
+    {
+      "file": "tensile-55-10-r3.csv",
+      "config": {
+        "id": "tensile-55-10-r3",
+        "mode": "tensile",
+        "group": "55 deg / 10 cycles",
+        "angle": 55,
+        "exposure": 10,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20271404
+        },
+        "columns": {
+          "x": "strain_pct",
+          "y": "load_N"
+        },
+        "xUnit": "percent",
+        "yUnit": "N",
+        "area_mm2": 12,
+        "gauge_mm": 50,
+        "fitMin": 0.05,
+        "fitMax": 0.25
+      }
+    }
+  ]
+}

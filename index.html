@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electrical engineering portfolio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#112f32;background:#f4f7f5}main{max-width:1180px;margin:auto;padding:5vw 4vw 48px}h1,h2,p{margin:0}h1{font-size:clamp(32px,4vw,54px);letter-spacing:-.05em;line-height:1.1}h2{font-size:26px;letter-spacing:-.04em}header{padding-bottom:30px}header p{padding-top:12px;color:#466261}article{display:grid;grid-template-columns:43fr 57fr;align-items:center;gap:26px;padding:32px 0;border-top:1px solid #b7cfca}img{display:block;width:100%;height:auto;border:1px solid #dde7e3;border-radius:10px;background:white}small{font-size:12px;font-weight:700;letter-spacing:.12em;color:#097564}article p{margin:8px 0 18px;color:#3e5a5c}nav{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}a{color:#076655;font-size:14px;font-weight:650;text-underline-offset:4px}nav a:first-child{background:#133e3e;border-radius:7px;color:white;padding:10px 14px;text-decoration:none}a:hover{opacity:.8}section{padding:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:40px;border-top:1px solid #b7cfca}section article{display:block;border:0;padding:8px 0}footer{color:#526664;font-size:13px;padding-top:18px;border-top:1px solid #b7cfca}@media(max-width:720px){article,section{grid-template-columns:1fr;gap:24px}header{padding:22px 0}article{padding:22px 0}}
+</style></head>
+<body><main>
+<header><h1>Electrical engineering portfolio</h1><p>Analog audio, circuit economics, materials testing and industrial instrumentation.</p></header>
+<article><div><small>01 &nbsp; ANALOG DESIGN</small><h2>Bass Head RevB</h2><p>Nine KiCad sheets connect an instrument input to a three-band EQ and a power module. Compare two high-pass settings at the 30.87 Hz low B of a five-string bass.</p>
+<nav><a href="bass-head-revb/Bass_Head_RevB_Schematic.pdf">Open schematic</a><a href="bass-head-revb/Bass_Head_RevB_Engineering_Report.pdf">Design report</a><a href="bass-head-revb/BOM.csv">Parts list</a></nav></div>
+<a href="bass-head-revb/verification/eq_response.png"><img src="bass-head-revb/verification/eq_response.png" alt="Calculated frequency response of the RevB equalizer and filter"></a></article>
+<article><div><small>02 &nbsp; INDUSTRIAL INSTRUMENTATION</small><h2>LoopCheck</h2><p>Inspect a 4–20 mA transmitter whose endpoints pass while the rising sweep exceeds its tolerance at midrange. Adjust the allowance to see which readings require review.</p>
+<nav><a href="loopcheck/index.html">Open LoopCheck</a><a href="loopcheck/examples/drift.csv" download>Sample CSV</a></nav></div>
+<a href="loopcheck/index.html"><img src="loopcheck/preview.svg" alt="Rising error peaks at 0.32 percent of span at midpoint"></a></article>
+<section>
+<article><small>03 &nbsp; ELECTRONICS</small><h2>CircuitLedger</h2><p>Check divider tolerances or examine material costs. Import the 157-row RevB example under BOM &amp; Production to reproduce the CAD 1,077 parts scenario.</p>
+<nav><a href="circuitledger/dist/CircuitLedger_Offline.html">Open CircuitLedger</a><a href="circuitledger/examples/revb.csv" download>RevB sample CSV</a></nav></article>
+<article><small>04 &nbsp; TEST DATA</small><h2>BraidLab</h2><p>Compare composite tensile, creep and thermal data in an independent research prototype. Try the synthetic specimens and change the fit interval to examine its effect.</p>
+<nav><a href="braidlab/dist/BraidLab_Offline.html">Open BraidLab</a><a href="braidlab/dist/review-report/report.html">Sample report</a></nav></article>
+</section>
+<footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
+</main></body></html>

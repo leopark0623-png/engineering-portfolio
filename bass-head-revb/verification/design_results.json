@@ -1,0 +1,55 @@
+{
+  "connectivity": {
+    "checked_pins": 473,
+    "virtual_power_flags": 5,
+    "component_count": 157,
+    "mismatches": [],
+    "uncovered_exported_pins": [],
+    "erc_errors": 0,
+    "erc_warnings": 0
+  },
+  "exported_netlist_AC": {
+    "engine": "complex modified nodal analysis of exported KiCad passives and ideal opamps",
+    "cases": [
+      {
+        "case": "flat",
+        "max_complex_relative_error": 1.5624206586929732e-07,
+        "frequencies": 150
+      },
+      {
+        "case": "all_boost",
+        "max_complex_relative_error": 2.1663538181335467e-07,
+        "frequencies": 150
+      },
+      {
+        "case": "all_cut",
+        "max_complex_relative_error": 1.4648104009490136e-06,
+        "frequencies": 150
+      },
+      {
+        "case": "active_gain",
+        "max_complex_relative_error": 1.7169208056393414e-09,
+        "frequencies": 150
+      }
+    ],
+    "spice_decks_generated_not_executed": true
+  },
+  "calculated_values": {
+    "input_passive_ohm": 1006810.0,
+    "input_active_ohm": 1006059.2492492492,
+    "active_pad_relative_db": -12.060843575657781,
+    "gain_max_db": 18.425553547289468,
+    "peak_warning_Vpk": 8.038585209003216,
+    "master_max_gain": 0.4975124378109453,
+    "pa_nominal_voltage_gain": 18.836490894898002,
+    "pa_500W_input_Vrms": 2.3741874109953724,
+    "eq_500W_required_Vpk_at_full_master": 6.755540945005547,
+    "speaker_500W_voltage_Vrms": 44.721359549995796,
+    "speaker_500W_current_Arms": 11.180339887498949,
+    "master_coupling_fc_Hz": 0.7197643600939366,
+    "regulator_design_load_mA": 150,
+    "regulator_max_pass_loss_W": 0.8999999999999999,
+    "regulator_min_preload_mA": 5.555555555555555,
+    "relay_nominal_mA": 21.09704641350211
+  }
+}

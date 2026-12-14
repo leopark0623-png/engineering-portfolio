@@ -1,0 +1,144 @@
+{
+  "synthetic": true,
+  "description": "Deterministic demonstration data. Not experimental or reconstructed from publications.",
+  "specimens": [
+    {
+      "file": "thermal-35-0-r1.csv",
+      "config": {
+        "id": "thermal-35-0-r1",
+        "mode": "thermal",
+        "group": "35 deg",
+        "angle": 35,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20266652
+        },
+        "columns": {
+          "x": "temperature_C",
+          "y": "strain_microstrain"
+        },
+        "strainUnit": "microstrain",
+        "fitMin": 20,
+        "fitMax": 100
+      }
+    },
+    {
+      "file": "thermal-35-0-r2.csv",
+      "config": {
+        "id": "thermal-35-0-r2",
+        "mode": "thermal",
+        "group": "35 deg",
+        "angle": 35,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20267643
+        },
+        "columns": {
+          "x": "temperature_C",
+          "y": "strain_microstrain"
+        },
+        "strainUnit": "microstrain",
+        "fitMin": 20,
+        "fitMax": 100
+      }
+    },
+    {
+      "file": "thermal-45-0-r1.csv",
+      "config": {
+        "id": "thermal-45-0-r1",
+        "mode": "thermal",
+        "group": "45 deg",
+        "angle": 45,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20267922
+        },
+        "columns": {
+          "x": "temperature_C",
+          "y": "strain_microstrain"
+        },
+        "strainUnit": "microstrain",
+        "fitMin": 20,
+        "fitMax": 100
+      }
+    },
+    {
+      "file": "thermal-45-0-r2.csv",
+      "config": {
+        "id": "thermal-45-0-r2",
+        "mode": "thermal",
+        "group": "45 deg",
+        "angle": 45,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20268913
+        },
+        "columns": {
+          "x": "temperature_C",
+          "y": "strain_microstrain"
+        },
+        "strainUnit": "microstrain",
+        "fitMin": 20,
+        "fitMax": 100
+      }
+    },
+    {
+      "file": "thermal-55-0-r1.csv",
+      "config": {
+        "id": "thermal-55-0-r1",
+        "mode": "thermal",
+        "group": "55 deg",
+        "angle": 55,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20269192
+        },
+        "columns": {
+          "x": "temperature_C",
+          "y": "strain_microstrain"
+        },
+        "strainUnit": "microstrain",
+        "fitMin": 20,
+        "fitMax": 100
+      }
+    },
+    {
+      "file": "thermal-55-0-r2.csv",
+      "config": {
+        "id": "thermal-55-0-r2",
+        "mode": "thermal",
+        "group": "55 deg",
+        "angle": 55,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20270183
+        },
+        "columns": {
+          "x": "temperature_C",
+          "y": "strain_microstrain"
+        },
+        "strainUnit": "microstrain",
+        "fitMin": 20,
+        "fitMax": 100
+      }
+    }
+  ]
+}

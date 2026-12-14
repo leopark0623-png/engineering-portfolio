@@ -1,0 +1,406 @@
+{
+  "status": "component-level linear model; not measured hardware",
+  "k": 2.1551724137931036,
+  "nominal_endpoint_db": 9.980461923349845,
+  "bass_lp_pole_hz": 44.581216552351634,
+  "bass_max_setting_midpoint_hz": 79.18874561708661,
+  "treble_hp_pole_hz": 7042.254119110412,
+  "treble_max_setting_midpoint_hz": 3964.607008915796,
+  "mid_range_hz": [
+    143.77140297370852,
+    1487.4293746906108
+  ],
+  "mna_max_relative_error": 2.8364455977742075e-07,
+  "finite_generic_model_max_audio_db_error": 0.004514069622264888,
+  "generic_single_pole_model_largest_pole_real_rad_per_sec": -280.11210518682367,
+  "low_b_hpf_db_wide": -1.5125269076798449,
+  "low_b_hpf_db_tight": -5.89954199713914,
+  "all_boost_worst_21_sweeps": {
+    "sweep": 1.0,
+    "max_db": 12.713107298155176,
+    "freq_hz": 126.37320375538101
+  },
+  "case_validation": [
+    {
+      "kind": "bass",
+      "a": 0,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 2.8228716123579994e-07,
+      "max_finite_audio_db_error": 7.794558168312624e-05
+    },
+    {
+      "kind": "bass",
+      "a": 0.25,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 6.670312957696428e-16,
+      "max_finite_audio_db_error": 4.584324256647062e-05
+    },
+    {
+      "kind": "bass",
+      "a": 0.5,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 5.551288537676349e-16,
+      "max_finite_audio_db_error": 1.7331116895154987e-05
+    },
+    {
+      "kind": "bass",
+      "a": 0.75,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 6.676560960649539e-16,
+      "max_finite_audio_db_error": 2.8487960057891476e-05
+    },
+    {
+      "kind": "bass",
+      "a": 1,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 2.822872412083515e-07,
+      "max_finite_audio_db_error": 6.04749197171614e-05
+    },
+    {
+      "kind": "mid",
+      "a": 0,
+      "sweep": 0,
+      "max_nodal_relative_error": 2.836444790874326e-07,
+      "max_finite_audio_db_error": 0.0025267192148552553
+    },
+    {
+      "kind": "mid",
+      "a": 0,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 2.8328933197007756e-07,
+      "max_finite_audio_db_error": 0.0005087519394057355
+    },
+    {
+      "kind": "mid",
+      "a": 0,
+      "sweep": 1,
+      "max_nodal_relative_error": 2.8328304894549044e-07,
+      "max_finite_audio_db_error": 0.0003002452470123151
+    },
+    {
+      "kind": "mid",
+      "a": 0.25,
+      "sweep": 0,
+      "max_nodal_relative_error": 1.1241438488574993e-15,
+      "max_finite_audio_db_error": 0.000749865126967994
+    },
+    {
+      "kind": "mid",
+      "a": 0.25,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 1.1102893564632522e-15,
+      "max_finite_audio_db_error": 0.00018144729223071657
+    },
+    {
+      "kind": "mid",
+      "a": 0.25,
+      "sweep": 1,
+      "max_nodal_relative_error": 9.392521312371917e-16,
+      "max_finite_audio_db_error": 0.00012060618267267006
+    },
+    {
+      "kind": "mid",
+      "a": 0.5,
+      "sweep": 0,
+      "max_nodal_relative_error": 6.675545673168683e-16,
+      "max_finite_audio_db_error": 0.0010259406198483642
+    },
+    {
+      "kind": "mid",
+      "a": 0.5,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 6.893969434854443e-16,
+      "max_finite_audio_db_error": 0.00015431529734697032
+    },
+    {
+      "kind": "mid",
+      "a": 0.5,
+      "sweep": 1,
+      "max_nodal_relative_error": 6.66137232961907e-16,
+      "max_finite_audio_db_error": 6.864411193309413e-05
+    },
+    {
+      "kind": "mid",
+      "a": 0.75,
+      "sweep": 0,
+      "max_nodal_relative_error": 1.0021274658227942e-15,
+      "max_finite_audio_db_error": 0.0027854791465266454
+    },
+    {
+      "kind": "mid",
+      "a": 0.75,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 9.58723339181688e-16,
+      "max_finite_audio_db_error": 0.00047898663309312375
+    },
+    {
+      "kind": "mid",
+      "a": 0.75,
+      "sweep": 1,
+      "max_nodal_relative_error": 9.992041103794585e-16,
+      "max_finite_audio_db_error": 0.00024712897044800244
+    },
+    {
+      "kind": "mid",
+      "a": 1,
+      "sweep": 0,
+      "max_nodal_relative_error": 2.8364455977742075e-07,
+      "max_finite_audio_db_error": 0.004514069622264888
+    },
+    {
+      "kind": "mid",
+      "a": 1,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 2.832894126268806e-07,
+      "max_finite_audio_db_error": 0.0008043865184466092
+    },
+    {
+      "kind": "mid",
+      "a": 1,
+      "sweep": 1,
+      "max_nodal_relative_error": 2.8328312966487973e-07,
+      "max_finite_audio_db_error": 0.00042589747115985045
+    },
+    {
+      "kind": "treble",
+      "a": 0,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 2.83214048862307e-07,
+      "max_finite_audio_db_error": 0.00043259142223561753
+    },
+    {
+      "kind": "treble",
+      "a": 0.25,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 6.670318895395433e-16,
+      "max_finite_audio_db_error": 0.0010301397242251653
+    },
+    {
+      "kind": "treble",
+      "a": 0.5,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 4.49549765017677e-16,
+      "max_finite_audio_db_error": 0.0011806141275489722
+    },
+    {
+      "kind": "treble",
+      "a": 0.75,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 7.771575995557885e-16,
+      "max_finite_audio_db_error": 0.0011564675351154463
+    },
+    {
+      "kind": "treble",
+      "a": 1,
+      "sweep": 0.5,
+      "max_nodal_relative_error": 2.8321412910092456e-07,
+      "max_finite_audio_db_error": 0.0015136356501432857
+    }
+  ],
+  "all_boost_envelope": [
+    {
+      "sweep": 0.0,
+      "max_db": 11.510366535460372,
+      "freq_hz": 1614.0054455275542
+    },
+    {
+      "sweep": 0.05,
+      "max_db": 10.802029804700876,
+      "freq_hz": 1057.1947448719066
+    },
+    {
+      "sweep": 0.1,
+      "max_db": 10.54750267718196,
+      "freq_hz": 784.8379516969072
+    },
+    {
+      "sweep": 0.15000000000000002,
+      "max_db": 10.46258312720635,
+      "freq_hz": 624.3167625734479
+    },
+    {
+      "sweep": 0.2,
+      "max_db": 10.458408762423275,
+      "freq_hz": 516.3034126713384
+    },
+    {
+      "sweep": 0.25,
+      "max_db": 10.500473391600352,
+      "freq_hz": 440.07834192748
+    },
+    {
+      "sweep": 0.30000000000000004,
+      "max_db": 10.573127210020035,
+      "freq_hz": 381.640974093777
+    },
+    {
+      "sweep": 0.35000000000000003,
+      "max_db": 10.668284824063235,
+      "freq_hz": 338.18550993621864
+    },
+    {
+      "sweep": 0.4,
+      "max_db": 10.780860150673167,
+      "freq_hz": 302.2769250576266
+    },
+    {
+      "sweep": 0.45,
+      "max_db": 10.907589811966664,
+      "freq_hz": 272.52415119623475
+    },
+    {
+      "sweep": 0.5,
+      "max_db": 11.045909665314355,
+      "freq_hz": 247.8306384333515
+    },
+    {
+      "sweep": 0.55,
+      "max_db": 11.19376121178587,
+      "freq_hz": 227.32908068719894
+    },
+    {
+      "sweep": 0.6000000000000001,
+      "max_db": 11.349453022062065,
+      "freq_hz": 209.42570961017995
+    },
+    {
+      "sweep": 0.65,
+      "max_db": 11.51138067075328,
+      "freq_hz": 193.76708045198347
+    },
+    {
+      "sweep": 0.7000000000000001,
+      "max_db": 11.678053757383955,
+      "freq_hz": 180.05492111918372
+    },
+    {
+      "sweep": 0.75,
+      "max_db": 11.848166056960563,
+      "freq_hz": 168.76407200576818
+    },
+    {
+      "sweep": 0.8,
+      "max_db": 12.020618657075396,
+      "freq_hz": 158.18124727130038
+    },
+    {
+      "sweep": 0.8500000000000001,
+      "max_db": 12.19422591329595,
+      "freq_hz": 148.90353073159162
+    },
+    {
+      "sweep": 0.9,
+      "max_db": 12.368041669195822,
+      "freq_hz": 140.16997492949247
+    },
+    {
+      "sweep": 0.9500000000000001,
+      "max_db": 12.541274582559044,
+      "freq_hz": 133.0929329534495
+    },
+    {
+      "sweep": 1.0,
+      "max_db": 12.713107298155176,
+      "freq_hz": 126.37320375538101
+    }
+  ],
+  "internal_headroom_maxima": {
+    "PRE_HPF": {
+      "gain": 1.0000117826558077,
+      "db": 0.00010234224505846262,
+      "frequency_hz": 357.3367259163662,
+      "sweep": 0.0
+    },
+    "BASS_OUT": {
+      "gain": 2.2913316662117427,
+      "db": 7.201759141974458,
+      "frequency_hz": 36.86619631595236,
+      "sweep": 0.0
+    },
+    "M_WB": {
+      "gain": 2.2913316662117427,
+      "db": 7.201759141974458,
+      "frequency_hz": 36.86619631595236,
+      "sweep": 0.0
+    },
+    "M_HP": {
+      "gain": 1.404968198610675,
+      "db": 2.9533298823421577,
+      "frequency_hz": 173.2454881664464,
+      "sweep": 1.0
+    },
+    "M_BP": {
+      "gain": 1.3626154549618852,
+      "db": 2.68746620911734,
+      "frequency_hz": 128.3676003530389,
+      "sweep": 1.0
+    },
+    "M_LP": {
+      "gain": 2.3653677560882165,
+      "db": 7.477973447128497,
+      "frequency_hz": 38.58596104033964,
+      "sweep": 1.0
+    },
+    "MID_OUT": {
+      "gain": 4.315501532799534,
+      "db": 12.700625504014624,
+      "frequency_hz": 126.16969341554817,
+      "sweep": 1.0
+    },
+    "T_WB": {
+      "gain": 4.315501532799534,
+      "db": 12.700625504014624,
+      "frequency_hz": 126.16969341554817,
+      "sweep": 1.0
+    },
+    "T_F": {
+      "gain": 0.9985183750676375,
+      "db": -0.012878773761374963,
+      "frequency_hz": 100000.0,
+      "sweep": 0.0
+    },
+    "EQ_OUT": {
+      "gain": 4.321707867775177,
+      "db": 12.713108135251899,
+      "frequency_hz": 126.34413248113965,
+      "sweep": 1.0
+    }
+  },
+  "actual_mid_peaks_with_leakage": [
+    {
+      "sweep": 0,
+      "nominal_hz": 1487.4293746906108,
+      "actual_peak_hz": 1487.4898148167892,
+      "boost_db": 9.979192469286865,
+      "cut_db": -9.979192469286865
+    },
+    {
+      "sweep": 0.25,
+      "nominal_hz": 445.81216552351634,
+      "actual_peak_hz": 445.87258381020195,
+      "boost_db": 9.976228049762831,
+      "cut_db": -9.976228049762831
+    },
+    {
+      "sweep": 0.5,
+      "nominal_hz": 262.1992472683614,
+      "actual_peak_hz": 262.25966351647037,
+      "boost_db": 9.973265861637994,
+      "cut_db": -9.973265861637994
+    },
+    {
+      "sweep": 0.75,
+      "nominal_hz": 185.71171889369353,
+      "actual_peak_hz": 185.77213240222883,
+      "boost_db": 9.970305902453301,
+      "cut_db": -9.970305902453301
+    },
+    {
+      "sweep": 1,
+      "nominal_hz": 143.77140297370852,
+      "actual_peak_hz": 143.83181350121052,
+      "boost_db": 9.967348169753286,
+      "cut_db": -9.967348169753286
+    }
+  ]
+}

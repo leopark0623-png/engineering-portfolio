@@ -1,0 +1,76 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T18:37:26",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05",
+            "violations": []
+        },
+        {
+            "path": "/Input sensitivity / gain / infrasonic filter/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05/4725fe4f-c037-58ea-8c7f-a1bc16f7bf1f",
+            "violations": []
+        },
+        {
+            "path": "/Bass shelf - reciprocal boost and cut/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05/02620b12-f2f9-5f61-85e9-3c64409b4c1e",
+            "violations": []
+        },
+        {
+            "path": "/Sweepable mid - state-variable filter/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05/78e06fd1-1a8e-514a-ba3d-23f85d7fc391",
+            "violations": []
+        },
+        {
+            "path": "/Treble shelf and signal polarity restoration/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05/a873a384-2cc5-57f5-9668-88edf6885ab5",
+            "violations": []
+        },
+        {
+            "path": "/Headroom warning / analog bypass capacitors/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05/a22cc724-f601-570f-9663-43f6f46b5d78",
+            "violations": []
+        },
+        {
+            "path": "/Master / power input / isolated DI/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05/3fac8c3f-323e-5f4a-88a0-c92a66744c1b",
+            "violations": []
+        },
+        {
+            "path": "/Power module and +/-15 V analog rails/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05/bf14e00b-2b08-5024-a18b-2787be6f1496",
+            "violations": []
+        },
+        {
+            "path": "/Power sequencing, manual mute and status/",
+            "uuid_path": "/63c2a505-875c-51d4-9fc6-8102680bca05/c2f2bf37-58bc-5b72-b482-d1aec6b10e00",
+            "violations": []
+        }
+    ],
+    "source": "Bass_Head_RevB.kicad_sch"
+}

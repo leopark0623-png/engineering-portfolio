@@ -1,0 +1,144 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Model & equations · CircuitLedger</title><style>*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#19243a;font:17px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:#111d32;color:#fff;padding:20px 5%;display:flex;gap:24px;align-items:center;flex-wrap:wrap}header strong{font-size:21px}header a{color:#cddcfc;text-decoration:none;font-size:15px}header a:hover{text-decoration:underline}.wrap{max-width:1000px;margin:36px auto;padding:0 24px}main{background:white;border:1px solid #dde4ee;border-radius:16px;padding:40px 48px;box-shadow:0 10px 30px #10233d08}h1{font-size:34px;line-height:1.2;letter-spacing:-.03em;margin-top:0}h2{font-size:24px;line-height:1.35;margin-top:38px;border-bottom:1px solid #e6ebf2;padding-bottom:10px}h3{font-size:19px;margin-top:26px}p{margin:14px 0}a{color:#215bd7;overflow-wrap:anywhere}table{display:block;overflow:auto;width:100%;border-collapse:collapse;font-size:15px;margin:22px 0}th,td{padding:12px 14px;border:1px solid #dce3ed;text-align:left;min-width:130px}th{background:#f3f6fb}pre{background:#101d33;color:#e2edff;padding:20px;border-radius:10px;overflow:auto;line-height:1.65;font-size:14px}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}p code,li code{background:#eff4fc;padding:2px 5px;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}blockquote{border-left:4px solid #2e64eb;padding:1px 18px;margin:24px 0;background:#f6f9fe}li{margin:7px 0}footer{padding:22px 0;color:#57677c;font-size:14px}@media(max-width:600px){body{font-size:16px}.wrap{margin:20px auto;padding:0 12px}main{padding:24px 20px}h1{font-size:28px}header{gap:14px}}@media print{header,footer{display:none}body{background:white}main{padding:0;border:0;box-shadow:none}.wrap{max-width:none;margin:0;padding:0}h2,h3{break-after:avoid}pre{white-space:pre-wrap;color:black;background:#eee}table{font-size:12px}}</style></head><body><header><strong>CircuitLedger</strong><a href="../index.html">Open workspace</a><a href="./index.html">Project overview</a><a href="./model.html">Model & equations</a><a href="./validation.html">Verification record</a></header><div class="wrap"><main><h1>CircuitLedger model notes</h1>
+<p>Version: 1.0 design notes<br>Created: 9 December 2026<br>Status: software model; not a measured hardware characterization</p>
+<h2>Purpose and scope</h2>
+<p>CircuitLedger asks two connected questions about a small electronics product:</p>
+<ol>
+<li>Does a proposed passive voltage-sensing input meet the numerical constraints entered by the designer?</li>
+<li>Under a stated bill of materials and production plan, what do its estimated unit economics and procurement cash look like?</li>
+</ol>
+<p>The circuit and financial models deliberately have narrow, inspectable definitions. Their outputs are calculations from the entered assumptions. They do not establish product safety, customer demand, manufacturing yield, supplier availability, certification, or business viability.</p>
+<p>Built-in projects use illustrative component prices in CAD. They are examples for exploring the tool, not supplier quotations. A calculation is only as current and complete as its inputs.</p>
+<h2>1. Circuit topology</h2>
+<p>The supported topology is a positive voltage source with source resistance <code>Rs</code>, an upper resistor <code>Rt</code>, and an output node connected to a lower resistor <code>Rb</code>, static ADC load resistance <code>RL</code>, and shunt capacitor <code>C</code>. All three output components return to the same ground. The capacitor is ideal and the circuit is linear. A true ADC is usually more complex than the static resistance used here.</p>
+<p>Define:</p>
+<pre><code class="language-text">Rseries = Rs + Rt
+Rparallel = (1 / Rb + 1 / RL)^(-1)
+K = Rparallel / (Rseries + Rparallel)
+Vout = Vin × K
+</code></pre>
+<p><code>K</code> is the loaded DC divider ratio. <code>VoutNominal</code> uses the nominal input voltage. <code>VoutMax</code> uses the maximum input voltage. Both use nominal component values.</p>
+<p>The loading model matters: a finite ADC input resistance is in parallel with the lower divider resistor, changing the divider ratio. Analog Devices explains both the divider&#39;s Thevenin source impedance and the gain error caused by finite ADC input impedance. [1]</p>
+<h3>Source impedance and filter pole are different quantities</h3>
+<p>The resistance of the external source seen looking backward from the ADC input is:</p>
+<pre><code class="language-text">Rsource = (1 / (Rs + Rt) + 1 / Rb)^(-1)
+</code></pre>
+<p>The resistance seen by the shunt capacitor when the independent voltage source is set to zero also includes the modeled static ADC load:</p>
+<pre><code class="language-text">Rth = (1 / (Rs + Rt) + 1 / Rb + 1 / RL)^(-1)
+</code></pre>
+<p>The source-impedance design check should use <code>Rsource</code>. The RC time constant uses <code>Rth</code>. A small <code>RL</code> must not be interpreted as improving the external driving source simply because it reduces the filter&#39;s loaded pole resistance.</p>
+<p>The maximum allowed source impedance is an input supplied by the designer. The default is an illustrative starting value, not a universal ADC specification. For example, Microchip AN2538 discusses a 10 kΩ guideline for its described ADC; the same document directs readers to the relevant device data sheet. [2]</p>
+<h3>Ideal one-pole response</h3>
+<p>With capacitance in farads:</p>
+<pre><code class="language-text">tau = Rth × C
+fc = 1 / (2π × tau)
+H(f) = K / (1 + j × f/fc)
+|H(f)| = K / sqrt(1 + (f/fc)^2)
+Normalized filter attenuation = -10 × log10(1 + (f/fc)^2) dB
+</code></pre>
+<p>The normalized attenuation describes the additional low-pass loss relative to DC. Absolute input-to-output gain also includes the divider gain. These two quantities should not be confused when reading a plot.</p>
+<p>For a zero-initial-condition step from 0 to <code>VinNominal</code>:</p>
+<pre><code class="language-text">Vout(t) = VinNominal × K × (1 - exp(-t/tau))
+</code></pre>
+<p>This is the ideal continuous-time response of this network. It is not the ADC&#39;s complete acquisition response, a sampled waveform, an aliasing analysis, or a measured settling result.</p>
+<h3>ADC resolution estimate</h3>
+<p>For an ideal unipolar <code>N</code>-bit ADC with reference voltage <code>Vref</code>:</p>
+<pre><code class="language-text">Ideal output LSB = Vref / 2^N
+Input-referred LSB = Vref / (2^N × K)
+</code></pre>
+<p>This quantization increment is a resolution calculation. It does not imply that the complete measurement has that accuracy. Reference error, gain/offset error, nonlinearity, noise, drift and acquisition effects can dominate it.</p>
+<h3>Resistor dissipation</h3>
+<p>At maximum input voltage and nominal component values:</p>
+<pre><code class="language-text">Iseries = VinMax / (Rs + Rt + Rparallel)
+Ptop = Iseries^2 × Rt
+Pbottom = VoutMax^2 / Rb
+</code></pre>
+<p>These are ideal DC dissipation estimates, not a verified component-rating check. A real design still needs an actual part&#39;s voltage rating, pulse rating, temperature derating and layout review. A display in milliwatts is not proof that an arbitrary package is suitable.</p>
+<h2>2. Tolerance methods</h2>
+<h3>Worst-case divider limits</h3>
+<p>The application explores the specified upper and lower resistor tolerances at their limit values. For this positive passive divider, increasing the upper resistor reduces output and increasing the lower resistor raises output, with the fixed source and static load included. Evaluating corner combinations therefore provides the modeled DC extrema.</p>
+<p>The ADC headroom check uses the worst-high output relative to the entered ADC reference, with the requested headroom percentage. Reference tolerance, resistor temperature coefficient, ADC offset and source-voltage uncertainty beyond <code>VinMax</code> are not included unless represented by changed inputs.</p>
+<p>Capacitance tolerance changes the ideal time constant and cutoff frequency. It does not change the DC voltage of an ideal capacitor at steady state. A DC-output tolerance histogram should therefore not acquire extra spread merely from changing capacitor tolerance.</p>
+<h3>Seeded Monte Carlo</h3>
+<p>The tolerance simulation samples independent uniform resistor deviations within the entered bounds, using a reproducible pseudorandom sequence. The histogram summarizes the resulting modeled DC outputs at maximum input voltage. Identical inputs, sample count and seed should reproduce identical results.</p>
+<p>Reported percentiles describe this assumed simulation population. They are not confidence bounds on field performance. <code>withinLimitPct</code> is the fraction at or below the <strong>requested headroom threshold</strong>, <code>Vref × (1 - requested headroom fraction)</code>. The separate <code>withinAdcReferencePct</code> compares samples with the raw ADC reference. These are simulated constraint-pass fractions, <strong>not measured production yield</strong>. Real component distributions and correlations may differ from uniform, independent sampling.</p>
+<p>Worst-case and Monte Carlo methods answer different questions. Analog Devices demonstrates both approaches and shows how distribution choice changes the resulting spread; it also notes the practical importance of selecting the correct parameter extremes. [3] CircuitLedger uses a smaller purpose-built model, not the LTspice engine or an imported device model.</p>
+<h3>E24 candidate search</h3>
+<p>The candidate search examines E24 values from 100 Ω through 91 MΩ and checks the modeled headroom and worst-case external source-impedance limits. It is a constrained enumeration, not an artificial-intelligence design service. Candidates are ranked primarily by utilization of the permitted ADC input range, with a smaller penalty for divider current. Its results are feasible candidates within the enumerated range and assumptions; they are not a global optimum over all components, circuit topologies or manufacturing conditions. Signal bandwidth and component power ratings are not optimization constraints.</p>
+<p>A candidate still needs consideration of input current, useful signal attenuation, resistor ratings and the actual ADC&#39;s behavior. A design passing the modeled voltage and source-impedance constraints is not automatically ready for a PCB.</p>
+<h2>3. What the ADC model omits</h2>
+<p>SAR converters charge an internal sampling capacitor during a finite acquisition interval. Texas Instruments describes settling as a function of the amplifier bandwidth, external filter, internal sampling circuit and ADC timing. [4] CircuitLedger does not currently solve that switched network.</p>
+<p>The current implementation does not simulate:</p>
+<ul>
+<li>Sample-and-hold kickback, sampling timing, mux channel history or charge injection.</li>
+<li>ADC input-clamp behavior, absolute-maximum ratings, power-off backfeeding or negative-input protection.</li>
+<li>Op-amp stability, input common-mode range or amplifier output settling.</li>
+<li>Thermal noise, quantization-noise spectra, effective number of bits, distortion or aliasing.</li>
+<li>Real capacitor leakage, dielectric absorption, bias dependence, ESR or ESL.</li>
+<li>Resistor temperature drift, tracking or voltage coefficients.</li>
+<li>EMC, ESD, creepage, clearance, isolation or layout parasitics.</li>
+</ul>
+<p>A useful next validation step is to choose an actual ADC and compare selected cases with its manufacturer model, then measure a low-voltage prototype. Neither has been claimed as completed in this release.</p>
+<h2>4. Economics and procurement definitions</h2>
+<p><code>batchSize</code> is the number of attempted assemblies. <code>yieldPct</code> is a user-entered production assumption. It is independent of the circuit Monte Carlo result. The planned saleable quantity is the integer part of <code>batchSize × yieldPct / 100</code>. Every saleable unit is assumed sold at the entered price; this is a scenario assumption, not a demand forecast.</p>
+<p>The model separates three concepts:</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Consumed production cost</td>
+<td>Components, assembly/test labor and the stated production contingency allocated to the attempted batch.</td>
+</tr>
+<tr>
+<td>Contribution</td>
+<td>Revenue remaining after modeled variable production, channel and shipping costs.</td>
+</tr>
+<tr>
+<td>Procurement cash</td>
+<td>Cash needed to buy the component quantities required by the batch and any minimum order quantity.</td>
+</tr>
+</tbody></table>
+<p>For each BOM row, required quantity is rounded upward to a whole component count. The minimum order quantity is a lower bound: <code>purchased = max(required, MOQ)</code>. It is <strong>not</strong> interpreted as an order multiple. Extra components remain modeled inventory rather than being silently treated as consumed manufacturing cost.</p>
+<p>The implemented production convention is:</p>
+<pre><code class="language-text">BOM per attempt = sum(quantity per assembly × unit component cost)
+Labor per attempt = (assembly minutes + test minutes) / 60 × hourly labor rate
+Production contingency per attempt = (BOM per attempt + labor per attempt) × contingency fraction
+Production cost = attempted assemblies × (BOM + labor + contingency per attempt)
+Unit production cost = production cost / saleable units
+Contribution per saleable unit = selling price × (1 - channel fee fraction)
+                                - shipping per unit - unit production cost
+Fixed cost = NRE + tooling
+Batch result = saleable units × contribution per unit - fixed cost
+</code></pre>
+<p>Unit production cost allocates the batch&#39;s production cost across its saleable units. Thus the yield assumption increases cost per good unit when attempts are scrapped. Shipping and percentage channel fees reduce contribution separately. Any contingency is a user-entered cost allowance, not a statistically calibrated risk estimate.</p>
+<p>Upfront cash includes purchased components, labor for the attempted batch, the production contingency and fixed cost. It excludes channel fees and shipping, which this convention treats as costs incurred on sale. It is not a full cash-flow schedule. Procurement cash minus consumed component cost is the modeled excess inventory value; where a BOM quantity is fractional, this also includes the rounding reserve from buying whole components. The displayed count of excess components is purchased quantity minus rounded required quantity.</p>
+<p>The model rejects aggregate financial totals above CAD 1 trillion as a practical scale limit. This keeps supported scenarios within a range with useful cent-level floating-point resolution; it is not an accounting-grade decimal ledger. Near-integer quantity results receive an epsilon-scale normalization before required quantities are rounded upward or good/sold units downward, so binary representation of a decimal such as <code>100 × 0.07</code> does not spuriously require an eighth component. This normalization does not round genuinely fractional component requirements to whole units.</p>
+<p>Break-even quantity uses fixed cost divided by positive contribution per saleable unit, rounded upward. This is the single-product fixed-cost/contribution formula also presented by the U.S. Small Business Administration. [5] CircuitLedger applies it to the entered project fixed costs, rather than adopting the SBA calculator&#39;s monthly planning convention. If contribution is zero or negative, there is no finite positive-contribution break-even result under this model. If the entered batch produces no whole saleable units, unit economics are undefined and break-even is unavailable. The result does not predict the time needed to make those sales.</p>
+<p>The profit curve&#39;s horizontal axis is <strong>saleable units</strong>, not attempted assemblies. It holds the currently calculated contribution per saleable unit constant. Batch-specific rounding, capacity, quantity discounts and changes in yield can make other batch sizes differ from this simple estimate. Use a new production scenario to recompute those effects for another attempted batch size.</p>
+<p>Sensitivity charts deliberately change one entered assumption at a time. Their low and high cases are deterministic alternatives, not a probability interval. They do not establish a likely outcome.</p>
+<h3>Sell-through stress cases</h3>
+<p>The <code>salesStress</code> output holds the attempted production batch and its full production/fixed costs constant, then considers selling 25%, 50%, 75% or 100% of the planned good units. The number sold is rounded down to a whole unit. Revenue, shipping and channel fees depend on the number sold; the full attempted batch&#39;s production and fixed costs remain charged.</p>
+<p>The resulting <code>batchResult</code> answers a cost-recovery question: how much of this modeled batch expenditure has selling that fraction covered? It is not accounting net profit. In particular, unsold finished goods are reported as a count but are not carried as an accounting asset or credited against the batch result. Procurement surplus from MOQ is a separate raw-material inventory concept. No probability is attached to any sell-through percentage.</p>
+<h3>Economic exclusions</h3>
+<p>The base model has no separate tax treatment, financing costs, depreciation, recurring salary/rent overhead, product returns, warranty reserve, certification expense, inventory holding cost, distributor payment delays or foreign-exchange movement. Include an appropriate estimate in a supported cost input when suitable, or extend the model explicitly. Do not describe the displayed batch result as audited net profit.</p>
+<h2>5. Data and reproducibility</h2>
+<p>Project data stays in the current browser&#39;s local storage unless the user exports or shares it. Local storage is not an account-backed database: browser clearing, private mode or a different browser can remove or hide projects. Exported JSON is the portable project record. Exported CSV is intended for spreadsheet review. The site does not fetch live supplier stock, prices, exchange rates or market demand.</p>
+<h3>Costed BOM CSV import</h3>
+<p>The implemented CSV importer accepts a header and up to 200 component rows. Required fields are <code>name</code>, <code>quantity</code> per attempted assembly, and <code>unitCost</code> in CAD. Optional fields are <code>category</code>, <code>moq</code>, <code>leadDays</code> and <code>note</code>; common header synonyms such as <code>part</code>, <code>qty</code> and <code>unit price</code> are recognized. The downloadable template gives the canonical layout.</p>
+<p>Quoted fields can contain commas, quotation marks and line breaks. Blank required costs, malformed rows, duplicate recognized columns, invalid numeric values and exceeded input limits are rejected. Numeric cells must not include currency symbols or thousands separators. An omitted MOQ defaults to 1 and omitted lead days to 0; those are import defaults, not verified supplier terms. Unknown columns do not become calculation inputs. A source or provenance column can be mapped into the note field.</p>
+<p>The importer reads text and never evaluates spreadsheet formulas. Text beginning with a spreadsheet formula prefix is neutralized when exported to CSV. Names and notes remain user-supplied descriptions, not verified vendor information. The complete imported project is also validated before it is accepted into application state.</p>
+<p>Reference C++ calculations are a separate verification implementation. The browser uses its JavaScript calculation modules. Cross-language parity helps detect implementation disagreement; it is not independent physical validation, and shared assumptions can still be wrong. See the executed tests and current validation report for the checks actually completed.</p>
+<h2>6. Sources</h2>
+<p>The engineering sources below are primary manufacturer publications; the business reference is from the U.S. Small Business Administration. They support the stated background and limitations, not a claim that these organizations endorse or validate CircuitLedger.</p>
+<ol>
+<li>Analog Devices, <a href="https://www.analog.com/en/resources/technical-articles/analysis-of-adc-system-distortion-caused-by-source-resistance.html">Analysis of ADC System Distortion Caused by Source Resistance</a>, 25 March 2003. Source impedance, static loading, acquisition and distortion considerations.</li>
+<li>Microchip, <a href="https://onlinedocs.microchip.com/oxy/GUID-F670183D-C025-46C7-B7F5-9BAD389BF43F-en-US-3/GUID-085B188C-E869-4105-8411-EB13F0E66D65.html">AN2538, section 1.8: Analog Input Circuitry</a>. Example device-family input-impedance guidance; use the actual device data sheet.</li>
+<li>Analog Devices, <a href="https://www.analog.com/en/resources/technical-articles/how-to-model-statistical-tolerance-analysis.html">How to Model Statistical Tolerance Analysis for Complex Circuits Using LTspice</a>, 1 August 2021. Worst-case and distribution-based tolerance analysis.</li>
+<li>Texas Instruments, <a href="https://www.ti.com/document-viewer/lit/html/SBAA531/GUID-C628EB31-82F2-49EE-9BCE-BC451204DC7F">SBAA531, section 2.1: Sample and Hold</a>, November 2021. SAR acquisition and settling model.</li>
+<li>U.S. Small Business Administration, <a href="https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/">Break-even point calculator</a>. Single-product break-even formula: fixed cost divided by selling price less variable unit cost. CircuitLedger uses its own explicitly defined project-cost period and exclusions.</li>
+</ol>
+<p>Sources reviewed 9 December 2026. The equations above define this application&#39;s ideal model and should be read alongside the source code and tests.</p>
+</main><footer>Engineering software project · December 2026 · Assumptions and verification are documented explicitly.</footer></div></body></html>

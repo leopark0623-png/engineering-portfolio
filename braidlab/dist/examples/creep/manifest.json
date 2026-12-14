@@ -1,0 +1,156 @@
+{
+  "synthetic": true,
+  "description": "Deterministic demonstration data. Not experimental or reconstructed from publications.",
+  "specimens": [
+    {
+      "file": "creep-35-0-r1.csv",
+      "config": {
+        "id": "creep-35-0-r1",
+        "mode": "creep",
+        "group": "35 deg",
+        "angle": 35,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20266650
+        },
+        "columns": {
+          "x": "time_s",
+          "y": "strain_microstrain"
+        },
+        "timeUnit": "s",
+        "strainUnit": "microstrain",
+        "stress_MPa": 30,
+        "fitMin": 4,
+        "fitMax": 24
+      }
+    },
+    {
+      "file": "creep-35-0-r2.csv",
+      "config": {
+        "id": "creep-35-0-r2",
+        "mode": "creep",
+        "group": "35 deg",
+        "angle": 35,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20267641
+        },
+        "columns": {
+          "x": "time_s",
+          "y": "strain_microstrain"
+        },
+        "timeUnit": "s",
+        "strainUnit": "microstrain",
+        "stress_MPa": 30,
+        "fitMin": 4,
+        "fitMax": 24
+      }
+    },
+    {
+      "file": "creep-45-0-r1.csv",
+      "config": {
+        "id": "creep-45-0-r1",
+        "mode": "creep",
+        "group": "45 deg",
+        "angle": 45,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20267920
+        },
+        "columns": {
+          "x": "time_s",
+          "y": "strain_microstrain"
+        },
+        "timeUnit": "s",
+        "strainUnit": "microstrain",
+        "stress_MPa": 30,
+        "fitMin": 4,
+        "fitMax": 24
+      }
+    },
+    {
+      "file": "creep-45-0-r2.csv",
+      "config": {
+        "id": "creep-45-0-r2",
+        "mode": "creep",
+        "group": "45 deg",
+        "angle": 45,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20268911
+        },
+        "columns": {
+          "x": "time_s",
+          "y": "strain_microstrain"
+        },
+        "timeUnit": "s",
+        "strainUnit": "microstrain",
+        "stress_MPa": 30,
+        "fitMin": 4,
+        "fitMax": 24
+      }
+    },
+    {
+      "file": "creep-55-0-r1.csv",
+      "config": {
+        "id": "creep-55-0-r1",
+        "mode": "creep",
+        "group": "55 deg",
+        "angle": 55,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20269190
+        },
+        "columns": {
+          "x": "time_s",
+          "y": "strain_microstrain"
+        },
+        "timeUnit": "s",
+        "strainUnit": "microstrain",
+        "stress_MPa": 30,
+        "fitMin": 4,
+        "fitMax": 24
+      }
+    },
+    {
+      "file": "creep-55-0-r2.csv",
+      "config": {
+        "id": "creep-55-0-r2",
+        "mode": "creep",
+        "group": "55 deg",
+        "angle": 55,
+        "exposure": null,
+        "provenance": {
+          "kind": "synthetic",
+          "description": "Deterministic software demonstration; not a measurement or a reconstruction of any publication.",
+          "generatorVersion": "1.0.0",
+          "seed": 20270181
+        },
+        "columns": {
+          "x": "time_s",
+          "y": "strain_microstrain"
+        },
+        "timeUnit": "s",
+        "strainUnit": "microstrain",
+        "stress_MPa": 30,
+        "fitMin": 4,
+        "fitMax": 24
+      }
+    }
+  ]
+}

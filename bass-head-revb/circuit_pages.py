@@ -1,0 +1,81 @@
+"""Circuit sheets authored for Bass Head 500 Rev B."""
+def input_page(B):
+    s=B.Sheet('01_Input_HPF','Input sensitivity / gain / infrasonic filter','2')
+    s.text('INPUT: approximately 1 Mohm in both PAD positions',15,32,1.7,True)
+    # A generic switched TS jack; pin names in the local symbol remain literal.
+    jack=s.part('Connector_Audio','AudioJack2_SwitchT','J101','6.35 mm TS / insulated',32,63)
+    s.terminals(jack,{'T':'JACK_TIP','S':'AGND','TN':'AGND'})
+    d=s.part('Device','D_TVS','D101','PESD12VL1BA-Q',53,104,angle=90,footprint='Diode_SMD:D_SOD-323',desc='Bidirectional 12 V ESD suppressor; system compliance untested')
+    s.terminals(d,{'1':'JACK_TIP','2':'AGND'})
+    s.R('R101','6.81k',78,63,'JACK_TIP','INPUT_RF',desc='Pulse-rated 0.25 W; RF input series resistor',footprint='Resistor_SMD:R_1206_3216Metric')
+    s.C('C101','47p C0G',107,100,'INPUT_RF','AGND',angle=0)
+    s.C('C102','100n / 100V film',137,63,'INPUT_RF','PAD_IN')
+    s.R('R102','750k',205,63,'PAD_IN','INPUT_HI')
+    s.R('R103','1.00M',256,108,'INPUT_HI','AGND',angle=0)
+    s.R('R104','332k',203,108,'INPUT_HI','PAD_SHUNT',angle=0)
+    sw=s.part('Switch','SW_DPDT_x2','SW101','PAD 0 / -12 dB',202,39,unit=1)
+    s.terminals(sw,{'2':'PAD_IN','1':'INPUT_HI','3':None})
+    sw=s.part('Switch','SW_DPDT_x2','SW101','PAD 0 / -12 dB',204,138,unit=2)
+    s.terminals(sw,{'5':'PAD_SHUNT','4':None,'6':'AGND'})
+    s.amp('U101',1,335,63,'INPUT_HI','GAIN_FB','GAIN_OUT')
+    s.R('R105','6.81k',294,109,'GAIN_FB','AGND',angle=0)
+    pot=s.part('Device','R_Potentiometer','RV101','50k linear / GAIN',349,107,footprint='',desc='Panel pot; wiper strapped to output-side terminal; verify CW orientation')
+    s.terminals(pot,{'1':'GAIN_OUT','2':'GAIN_OUT','3':'GAIN_FB'})
+    s.C('C103','22p C0G',349,142,'GAIN_FB','GAIN_OUT')
+    s.text('SW101 upper throws: PASSIVE (bypass 750k; 332k open). Lower throws: ACTIVE (-12.06 dB).',15,158,1.3)
+    s.text('0 to +18.43 dB gain. 47 pF stays before the high-value PAD. Change switches while muted.',15,165,1.3)
+    s.text('SECOND-ORDER HPF: 24.89 Hz / 40.29 Hz',15,179,1.7,True)
+    s.C('C104','220n film / 2%',49,214,'GAIN_OUT','HP_A')
+    s.C('C105','220n film / 2%',112,214,'HP_A','HP_B')
+    s.buffer('U101',2,211,214,'HP_B','PRE_HPF')
+    s.R('R106','20.5k / 1%',142,187,'HP_A','PRE_HPF')
+    s.R('R107','41.2k / 1%',150,250,'HP_B','AGND')
+    s.R('R108','33.2k / 1%',307,205,'HP_A','HP_SW_A')
+    sw=s.part('Switch','SW_DPDT_x2','SW102','HPF 25 / 40 Hz',359,205,unit=1)
+    s.terminals(sw,{'2':'HP_SW_A','1':None,'3':'PRE_HPF'})
+    s.R('R109','66.5k / 1%',307,245,'HP_B','HP_SW_B')
+    sw=s.part('Switch','SW_DPDT_x2','SW102','HPF 25 / 40 Hz',359,245,unit=2)
+    s.terminals(sw,{'5':'HP_SW_B','4':None,'6':'AGND'})
+    s.text('SW102 lower throws add parallel resistors for 40 Hz. Permanent resistors retain DC feedback.',15,271,1.2)
+    # The power unit is placed on the dedicated monitor/decoupling sheet.
+
+def clip_page(B):
+    s=B.Sheet('05_Headroom','Headroom warning / analog bypass capacitors','6')
+    s.text('Four monitored nodes; red PEAK warns at about +/-8.04 V peak. This is an indicator, not a limiter.',15,33,1.4)
+    s.R('R501','8.66k / 0.1%',48,53,'+15V','REF_POS',angle=90)
+    s.R('R502','10.0k / 0.1%',111,53,'REF_POS','AGND',angle=90)
+    s.C('C501','100n',159,53,'REF_POS','AGND')
+    s.R('R503','8.66k / 0.1%',227,53,'-15V','REF_NEG')
+    s.R('R504','10.0k / 0.1%',290,53,'REF_NEG','AGND')
+    s.C('C502','100n',354,53,'REF_NEG','AGND')
+    for i,(ref,signal,x,y) in enumerate([('U501','GAIN_OUT',71,98),('U502','BASS_OUT',260,98),('U503','MID_OUT',71,162),('U504','EQ_OUT',260,162)]):
+        s.text(signal+' window',x-50,y-24,1.5,True)
+        a=s.part('Comparator','LM393',ref,'LM393BID',x,y,unit=1,footprint='Package_SO:SOIC-8_3.9x4.9mm_P1.27mm',desc='B version comparator, 30 V total supply')
+        s.terminals(a,{'3':'REF_POS','2':signal,'1':'PEAK_N'})
+        a=s.part('Comparator','LM393',ref,'LM393BID',x+72,y,unit=2,footprint='Package_SO:SOIC-8_3.9x4.9mm_P1.27mm')
+        s.terminals(a,{'5':signal,'6':'REF_NEG','7':'PEAK_N'})
+        p=s.part('Comparator','LM393',ref,'LM393BID',x+34,y+24,unit=3,show_value=False)
+        s.terminals(p,{'8':'+15V','4':'-15V'})
+    s.R('R505','10.0k / 0.25W',53,210,'+15V','PEAK_ANODE',footprint='Resistor_SMD:R_1206_3216Metric')
+    led=s.part('Device','LED','D501','RED / PEAK',116,210,angle=180,desc='Approximately 2.8 mA when a comparator sinks toward -15 V')
+    s.terminals(led,{'2':'PEAK_ANODE','1':'PEAK_N'})
+    s.R('R506','100k',182,210,'+15V','PEAK_N')
+    s.text('Open collectors return to -15 V. Do not connect PEAK_N to 5 V logic.',15,226,1.2)
+    s.text('Peak detector follows the analog rails; threshold is not a precision amplitude standard.',15,233,1.2)
+    s.power('U101',258,212)
+    # Decoupling at every comparator and U101. Other opamps are decoupled on their sheets.
+    for i,ref in enumerate(['U101','U501','U502','U503','U504']):
+        x=30+i*75
+        s.C('C'+str(510+i*2),'100n @ '+ref,x,258,'+15V','AGND')
+        s.C('C'+str(511+i*2),'100n @ '+ref,x+33,258,'-15V','AGND')
+    s.text('Place each 100 nF capacitor immediately at its associated IC supply pin; small loop to quiet AGND.',15,276,1.15)
+
+def build_pages(B):
+    input_page(B)
+    from eq_pages import build_eq
+    build_eq(B)
+    clip_page(B)
+    from di_pages import build_di
+    build_di(B)
+    from power_pages import build_power
+    build_power(B)

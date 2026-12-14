@@ -1,0 +1,2392 @@
+[
+  {
+    "reference": "J101",
+    "pin": "T",
+    "net": "JACK_TIP"
+  },
+  {
+    "reference": "J101",
+    "pin": "S",
+    "net": "AGND"
+  },
+  {
+    "reference": "J101",
+    "pin": "TN",
+    "net": "AGND"
+  },
+  {
+    "reference": "D101",
+    "pin": "1",
+    "net": "JACK_TIP"
+  },
+  {
+    "reference": "D101",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "R101",
+    "pin": "1",
+    "net": "JACK_TIP"
+  },
+  {
+    "reference": "R101",
+    "pin": "2",
+    "net": "INPUT_RF"
+  },
+  {
+    "reference": "C101",
+    "pin": "1",
+    "net": "INPUT_RF"
+  },
+  {
+    "reference": "C101",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C102",
+    "pin": "1",
+    "net": "INPUT_RF"
+  },
+  {
+    "reference": "C102",
+    "pin": "2",
+    "net": "PAD_IN"
+  },
+  {
+    "reference": "R102",
+    "pin": "1",
+    "net": "PAD_IN"
+  },
+  {
+    "reference": "R102",
+    "pin": "2",
+    "net": "INPUT_HI"
+  },
+  {
+    "reference": "R103",
+    "pin": "1",
+    "net": "INPUT_HI"
+  },
+  {
+    "reference": "R103",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "R104",
+    "pin": "1",
+    "net": "INPUT_HI"
+  },
+  {
+    "reference": "R104",
+    "pin": "2",
+    "net": "PAD_SHUNT"
+  },
+  {
+    "reference": "SW101",
+    "pin": "2",
+    "net": "PAD_IN"
+  },
+  {
+    "reference": "SW101",
+    "pin": "1",
+    "net": "INPUT_HI"
+  },
+  {
+    "reference": "SW101",
+    "pin": "3",
+    "net": "NC"
+  },
+  {
+    "reference": "SW101",
+    "pin": "5",
+    "net": "PAD_SHUNT"
+  },
+  {
+    "reference": "SW101",
+    "pin": "4",
+    "net": "NC"
+  },
+  {
+    "reference": "SW101",
+    "pin": "6",
+    "net": "AGND"
+  },
+  {
+    "reference": "U101",
+    "pin": "3",
+    "net": "INPUT_HI"
+  },
+  {
+    "reference": "U101",
+    "pin": "2",
+    "net": "GAIN_FB"
+  },
+  {
+    "reference": "U101",
+    "pin": "1",
+    "net": "GAIN_OUT"
+  },
+  {
+    "reference": "R105",
+    "pin": "1",
+    "net": "GAIN_FB"
+  },
+  {
+    "reference": "R105",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "RV101",
+    "pin": "1",
+    "net": "GAIN_OUT"
+  },
+  {
+    "reference": "RV101",
+    "pin": "2",
+    "net": "GAIN_OUT"
+  },
+  {
+    "reference": "RV101",
+    "pin": "3",
+    "net": "GAIN_FB"
+  },
+  {
+    "reference": "C103",
+    "pin": "1",
+    "net": "GAIN_FB"
+  },
+  {
+    "reference": "C103",
+    "pin": "2",
+    "net": "GAIN_OUT"
+  },
+  {
+    "reference": "C104",
+    "pin": "1",
+    "net": "GAIN_OUT"
+  },
+  {
+    "reference": "C104",
+    "pin": "2",
+    "net": "HP_A"
+  },
+  {
+    "reference": "C105",
+    "pin": "1",
+    "net": "HP_A"
+  },
+  {
+    "reference": "C105",
+    "pin": "2",
+    "net": "HP_B"
+  },
+  {
+    "reference": "U101",
+    "pin": "5",
+    "net": "HP_B"
+  },
+  {
+    "reference": "U101",
+    "pin": "6",
+    "net": "PRE_HPF"
+  },
+  {
+    "reference": "U101",
+    "pin": "7",
+    "net": "PRE_HPF"
+  },
+  {
+    "reference": "R106",
+    "pin": "1",
+    "net": "HP_A"
+  },
+  {
+    "reference": "R106",
+    "pin": "2",
+    "net": "PRE_HPF"
+  },
+  {
+    "reference": "R107",
+    "pin": "1",
+    "net": "HP_B"
+  },
+  {
+    "reference": "R107",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "R108",
+    "pin": "1",
+    "net": "HP_A"
+  },
+  {
+    "reference": "R108",
+    "pin": "2",
+    "net": "HP_SW_A"
+  },
+  {
+    "reference": "SW102",
+    "pin": "2",
+    "net": "HP_SW_A"
+  },
+  {
+    "reference": "SW102",
+    "pin": "1",
+    "net": "NC"
+  },
+  {
+    "reference": "SW102",
+    "pin": "3",
+    "net": "PRE_HPF"
+  },
+  {
+    "reference": "R109",
+    "pin": "1",
+    "net": "HP_B"
+  },
+  {
+    "reference": "R109",
+    "pin": "2",
+    "net": "HP_SW_B"
+  },
+  {
+    "reference": "SW102",
+    "pin": "5",
+    "net": "HP_SW_B"
+  },
+  {
+    "reference": "SW102",
+    "pin": "4",
+    "net": "NC"
+  },
+  {
+    "reference": "SW102",
+    "pin": "6",
+    "net": "AGND"
+  },
+  {
+    "reference": "RV201",
+    "pin": "1",
+    "net": "BASS_OUT"
+  },
+  {
+    "reference": "RV201",
+    "pin": "2",
+    "net": "B_W"
+  },
+  {
+    "reference": "RV201",
+    "pin": "3",
+    "net": "PRE_HPF"
+  },
+  {
+    "reference": "U102",
+    "pin": "3",
+    "net": "B_W"
+  },
+  {
+    "reference": "U102",
+    "pin": "2",
+    "net": "B_WB"
+  },
+  {
+    "reference": "U102",
+    "pin": "1",
+    "net": "B_WB"
+  },
+  {
+    "reference": "R201",
+    "pin": "1",
+    "net": "B_WB"
+  },
+  {
+    "reference": "R201",
+    "pin": "2",
+    "net": "B_RC"
+  },
+  {
+    "reference": "C201",
+    "pin": "1",
+    "net": "B_RC"
+  },
+  {
+    "reference": "C201",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "U102",
+    "pin": "5",
+    "net": "B_RC"
+  },
+  {
+    "reference": "U102",
+    "pin": "6",
+    "net": "B_F"
+  },
+  {
+    "reference": "U102",
+    "pin": "7",
+    "net": "B_F"
+  },
+  {
+    "reference": "R202",
+    "pin": "1",
+    "net": "PRE_HPF"
+  },
+  {
+    "reference": "R202",
+    "pin": "2",
+    "net": "B_SUM"
+  },
+  {
+    "reference": "R203",
+    "pin": "1",
+    "net": "B_F"
+  },
+  {
+    "reference": "R203",
+    "pin": "2",
+    "net": "B_SUM"
+  },
+  {
+    "reference": "R204",
+    "pin": "1",
+    "net": "BASS_OUT"
+  },
+  {
+    "reference": "R204",
+    "pin": "2",
+    "net": "B_SUM"
+  },
+  {
+    "reference": "U103",
+    "pin": "3",
+    "net": "AGND"
+  },
+  {
+    "reference": "U103",
+    "pin": "2",
+    "net": "B_SUM"
+  },
+  {
+    "reference": "U103",
+    "pin": "1",
+    "net": "BASS_OUT"
+  },
+  {
+    "reference": "U102",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U102",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "C202",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C202",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C203",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C203",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "U103",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U103",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "C204",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C204",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C205",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C205",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "RV301",
+    "pin": "1",
+    "net": "MID_OUT"
+  },
+  {
+    "reference": "RV301",
+    "pin": "2",
+    "net": "M_W"
+  },
+  {
+    "reference": "RV301",
+    "pin": "3",
+    "net": "BASS_OUT"
+  },
+  {
+    "reference": "U103",
+    "pin": "5",
+    "net": "M_W"
+  },
+  {
+    "reference": "U103",
+    "pin": "6",
+    "net": "M_WB"
+  },
+  {
+    "reference": "U103",
+    "pin": "7",
+    "net": "M_WB"
+  },
+  {
+    "reference": "U105",
+    "pin": "5",
+    "net": "AGND"
+  },
+  {
+    "reference": "U105",
+    "pin": "6",
+    "net": "M_SUM"
+  },
+  {
+    "reference": "U105",
+    "pin": "7",
+    "net": "MID_OUT"
+  },
+  {
+    "reference": "R301",
+    "pin": "1",
+    "net": "BASS_OUT"
+  },
+  {
+    "reference": "R301",
+    "pin": "2",
+    "net": "M_SUM"
+  },
+  {
+    "reference": "R302",
+    "pin": "1",
+    "net": "M_BP"
+  },
+  {
+    "reference": "R302",
+    "pin": "2",
+    "net": "M_SUM"
+  },
+  {
+    "reference": "R303",
+    "pin": "1",
+    "net": "MID_OUT"
+  },
+  {
+    "reference": "R303",
+    "pin": "2",
+    "net": "M_SUM"
+  },
+  {
+    "reference": "R304",
+    "pin": "1",
+    "net": "M_WB"
+  },
+  {
+    "reference": "R304",
+    "pin": "2",
+    "net": "M_N"
+  },
+  {
+    "reference": "R305",
+    "pin": "1",
+    "net": "M_LP"
+  },
+  {
+    "reference": "R305",
+    "pin": "2",
+    "net": "M_N"
+  },
+  {
+    "reference": "R306",
+    "pin": "1",
+    "net": "M_HP"
+  },
+  {
+    "reference": "R306",
+    "pin": "2",
+    "net": "M_N"
+  },
+  {
+    "reference": "R307",
+    "pin": "1",
+    "net": "M_BP"
+  },
+  {
+    "reference": "R307",
+    "pin": "2",
+    "net": "M_P"
+  },
+  {
+    "reference": "R308",
+    "pin": "1",
+    "net": "M_P"
+  },
+  {
+    "reference": "R308",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "U104",
+    "pin": "3",
+    "net": "M_P"
+  },
+  {
+    "reference": "U104",
+    "pin": "2",
+    "net": "M_N"
+  },
+  {
+    "reference": "U104",
+    "pin": "1",
+    "net": "M_HP"
+  },
+  {
+    "reference": "R309",
+    "pin": "1",
+    "net": "M_HP"
+  },
+  {
+    "reference": "R309",
+    "pin": "2",
+    "net": "M_F1"
+  },
+  {
+    "reference": "U104",
+    "pin": "5",
+    "net": "AGND"
+  },
+  {
+    "reference": "U104",
+    "pin": "6",
+    "net": "M_I1"
+  },
+  {
+    "reference": "U104",
+    "pin": "7",
+    "net": "M_BP"
+  },
+  {
+    "reference": "C301",
+    "pin": "1",
+    "net": "M_BP"
+  },
+  {
+    "reference": "C301",
+    "pin": "2",
+    "net": "M_I1"
+  },
+  {
+    "reference": "R310",
+    "pin": "1",
+    "net": "M_BP"
+  },
+  {
+    "reference": "R310",
+    "pin": "2",
+    "net": "M_I1"
+  },
+  {
+    "reference": "R311",
+    "pin": "1",
+    "net": "M_BP"
+  },
+  {
+    "reference": "R311",
+    "pin": "2",
+    "net": "M_F2"
+  },
+  {
+    "reference": "U105",
+    "pin": "3",
+    "net": "AGND"
+  },
+  {
+    "reference": "U105",
+    "pin": "2",
+    "net": "M_I2"
+  },
+  {
+    "reference": "U105",
+    "pin": "1",
+    "net": "M_LP"
+  },
+  {
+    "reference": "C302",
+    "pin": "1",
+    "net": "M_LP"
+  },
+  {
+    "reference": "C302",
+    "pin": "2",
+    "net": "M_I2"
+  },
+  {
+    "reference": "R312",
+    "pin": "1",
+    "net": "M_LP"
+  },
+  {
+    "reference": "R312",
+    "pin": "2",
+    "net": "M_I2"
+  },
+  {
+    "reference": "RV302",
+    "pin": "1",
+    "net": "M_I1"
+  },
+  {
+    "reference": "RV302",
+    "pin": "2",
+    "net": "M_I1"
+  },
+  {
+    "reference": "RV302",
+    "pin": "3",
+    "net": "M_F1"
+  },
+  {
+    "reference": "RV302",
+    "pin": "4",
+    "net": "M_I2"
+  },
+  {
+    "reference": "RV302",
+    "pin": "5",
+    "net": "M_I2"
+  },
+  {
+    "reference": "RV302",
+    "pin": "6",
+    "net": "M_F2"
+  },
+  {
+    "reference": "U104",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U104",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "C303",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C303",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C304",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C304",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "U105",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U105",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "C305",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C305",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C306",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C306",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "RV401",
+    "pin": "1",
+    "net": "T_INV"
+  },
+  {
+    "reference": "RV401",
+    "pin": "2",
+    "net": "T_W"
+  },
+  {
+    "reference": "RV401",
+    "pin": "3",
+    "net": "MID_OUT"
+  },
+  {
+    "reference": "U106",
+    "pin": "3",
+    "net": "T_W"
+  },
+  {
+    "reference": "U106",
+    "pin": "2",
+    "net": "T_WB"
+  },
+  {
+    "reference": "U106",
+    "pin": "1",
+    "net": "T_WB"
+  },
+  {
+    "reference": "C401",
+    "pin": "1",
+    "net": "T_WB"
+  },
+  {
+    "reference": "C401",
+    "pin": "2",
+    "net": "T_RC"
+  },
+  {
+    "reference": "R401",
+    "pin": "1",
+    "net": "T_RC"
+  },
+  {
+    "reference": "R401",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "U106",
+    "pin": "5",
+    "net": "T_RC"
+  },
+  {
+    "reference": "U106",
+    "pin": "6",
+    "net": "T_F"
+  },
+  {
+    "reference": "U106",
+    "pin": "7",
+    "net": "T_F"
+  },
+  {
+    "reference": "R402",
+    "pin": "1",
+    "net": "MID_OUT"
+  },
+  {
+    "reference": "R402",
+    "pin": "2",
+    "net": "T_SUM"
+  },
+  {
+    "reference": "R403",
+    "pin": "1",
+    "net": "T_F"
+  },
+  {
+    "reference": "R403",
+    "pin": "2",
+    "net": "T_SUM"
+  },
+  {
+    "reference": "R404",
+    "pin": "1",
+    "net": "T_INV"
+  },
+  {
+    "reference": "R404",
+    "pin": "2",
+    "net": "T_SUM"
+  },
+  {
+    "reference": "U107",
+    "pin": "3",
+    "net": "AGND"
+  },
+  {
+    "reference": "U107",
+    "pin": "2",
+    "net": "T_SUM"
+  },
+  {
+    "reference": "U107",
+    "pin": "1",
+    "net": "T_INV"
+  },
+  {
+    "reference": "R405",
+    "pin": "1",
+    "net": "T_INV"
+  },
+  {
+    "reference": "R405",
+    "pin": "2",
+    "net": "E_SUM"
+  },
+  {
+    "reference": "R406",
+    "pin": "1",
+    "net": "EQ_OUT"
+  },
+  {
+    "reference": "R406",
+    "pin": "2",
+    "net": "E_SUM"
+  },
+  {
+    "reference": "U107",
+    "pin": "5",
+    "net": "AGND"
+  },
+  {
+    "reference": "U107",
+    "pin": "6",
+    "net": "E_SUM"
+  },
+  {
+    "reference": "U107",
+    "pin": "7",
+    "net": "EQ_OUT"
+  },
+  {
+    "reference": "U106",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U106",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "C402",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C402",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C403",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C403",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "U107",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U107",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "C404",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C404",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C405",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C405",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "R501",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "R501",
+    "pin": "2",
+    "net": "REF_POS"
+  },
+  {
+    "reference": "R502",
+    "pin": "1",
+    "net": "REF_POS"
+  },
+  {
+    "reference": "R502",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C501",
+    "pin": "1",
+    "net": "REF_POS"
+  },
+  {
+    "reference": "C501",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "R503",
+    "pin": "1",
+    "net": "-15V"
+  },
+  {
+    "reference": "R503",
+    "pin": "2",
+    "net": "REF_NEG"
+  },
+  {
+    "reference": "R504",
+    "pin": "1",
+    "net": "REF_NEG"
+  },
+  {
+    "reference": "R504",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C502",
+    "pin": "1",
+    "net": "REF_NEG"
+  },
+  {
+    "reference": "C502",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "U501",
+    "pin": "3",
+    "net": "REF_POS"
+  },
+  {
+    "reference": "U501",
+    "pin": "2",
+    "net": "GAIN_OUT"
+  },
+  {
+    "reference": "U501",
+    "pin": "1",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U501",
+    "pin": "5",
+    "net": "GAIN_OUT"
+  },
+  {
+    "reference": "U501",
+    "pin": "6",
+    "net": "REF_NEG"
+  },
+  {
+    "reference": "U501",
+    "pin": "7",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U501",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U501",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "U502",
+    "pin": "3",
+    "net": "REF_POS"
+  },
+  {
+    "reference": "U502",
+    "pin": "2",
+    "net": "BASS_OUT"
+  },
+  {
+    "reference": "U502",
+    "pin": "1",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U502",
+    "pin": "5",
+    "net": "BASS_OUT"
+  },
+  {
+    "reference": "U502",
+    "pin": "6",
+    "net": "REF_NEG"
+  },
+  {
+    "reference": "U502",
+    "pin": "7",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U502",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U502",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "U503",
+    "pin": "3",
+    "net": "REF_POS"
+  },
+  {
+    "reference": "U503",
+    "pin": "2",
+    "net": "MID_OUT"
+  },
+  {
+    "reference": "U503",
+    "pin": "1",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U503",
+    "pin": "5",
+    "net": "MID_OUT"
+  },
+  {
+    "reference": "U503",
+    "pin": "6",
+    "net": "REF_NEG"
+  },
+  {
+    "reference": "U503",
+    "pin": "7",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U503",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U503",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "U504",
+    "pin": "3",
+    "net": "REF_POS"
+  },
+  {
+    "reference": "U504",
+    "pin": "2",
+    "net": "EQ_OUT"
+  },
+  {
+    "reference": "U504",
+    "pin": "1",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U504",
+    "pin": "5",
+    "net": "EQ_OUT"
+  },
+  {
+    "reference": "U504",
+    "pin": "6",
+    "net": "REF_NEG"
+  },
+  {
+    "reference": "U504",
+    "pin": "7",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U504",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U504",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "R505",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "R505",
+    "pin": "2",
+    "net": "PEAK_ANODE"
+  },
+  {
+    "reference": "D501",
+    "pin": "2",
+    "net": "PEAK_ANODE"
+  },
+  {
+    "reference": "D501",
+    "pin": "1",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "R506",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "R506",
+    "pin": "2",
+    "net": "PEAK_N"
+  },
+  {
+    "reference": "U101",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U101",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "C510",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C510",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C511",
+    "pin": "1",
+    "net": "-15V"
+  },
+  {
+    "reference": "C511",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C512",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C512",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C513",
+    "pin": "1",
+    "net": "-15V"
+  },
+  {
+    "reference": "C513",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C514",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C514",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C515",
+    "pin": "1",
+    "net": "-15V"
+  },
+  {
+    "reference": "C515",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C516",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C516",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C517",
+    "pin": "1",
+    "net": "-15V"
+  },
+  {
+    "reference": "C517",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C518",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C518",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C519",
+    "pin": "1",
+    "net": "-15V"
+  },
+  {
+    "reference": "C519",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "R601",
+    "pin": "1",
+    "net": "EQ_OUT"
+  },
+  {
+    "reference": "R601",
+    "pin": "2",
+    "net": "MASTER_CW"
+  },
+  {
+    "reference": "RV601",
+    "pin": "1",
+    "net": "MASTER_CW"
+  },
+  {
+    "reference": "RV601",
+    "pin": "2",
+    "net": "MASTER_WIPER"
+  },
+  {
+    "reference": "RV601",
+    "pin": "3",
+    "net": "AGND"
+  },
+  {
+    "reference": "U108",
+    "pin": "3",
+    "net": "MASTER_BUFFER_INPUT"
+  },
+  {
+    "reference": "U108",
+    "pin": "2",
+    "net": "MASTER_DRV"
+  },
+  {
+    "reference": "U108",
+    "pin": "1",
+    "net": "MASTER_DRV"
+  },
+  {
+    "reference": "C601",
+    "pin": "1",
+    "net": "MASTER_DRV"
+  },
+  {
+    "reference": "C601",
+    "pin": "2",
+    "net": "PA_AC_PLUS"
+  },
+  {
+    "reference": "R602",
+    "pin": "1",
+    "net": "PA_AC_PLUS"
+  },
+  {
+    "reference": "R602",
+    "pin": "2",
+    "net": "PA_IN+"
+  },
+  {
+    "reference": "C602",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C602",
+    "pin": "2",
+    "net": "PA_AC_MINUS"
+  },
+  {
+    "reference": "R603",
+    "pin": "1",
+    "net": "PA_AC_MINUS"
+  },
+  {
+    "reference": "R603",
+    "pin": "2",
+    "net": "PA_IN-"
+  },
+  {
+    "reference": "SW601",
+    "pin": "1",
+    "net": "PRE_HPF"
+  },
+  {
+    "reference": "SW601",
+    "pin": "2",
+    "net": "DI_SELECT"
+  },
+  {
+    "reference": "SW601",
+    "pin": "3",
+    "net": "EQ_OUT"
+  },
+  {
+    "reference": "R604",
+    "pin": "1",
+    "net": "DI_SELECT"
+  },
+  {
+    "reference": "R604",
+    "pin": "2",
+    "net": "DI_HALF"
+  },
+  {
+    "reference": "R605",
+    "pin": "1",
+    "net": "DI_HALF"
+  },
+  {
+    "reference": "R605",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "U108",
+    "pin": "5",
+    "net": "DI_BUFFER_INPUT"
+  },
+  {
+    "reference": "U108",
+    "pin": "6",
+    "net": "DI_DRV"
+  },
+  {
+    "reference": "U108",
+    "pin": "7",
+    "net": "DI_DRV"
+  },
+  {
+    "reference": "C603",
+    "pin": "1",
+    "net": "DI_DRV"
+  },
+  {
+    "reference": "C603",
+    "pin": "2",
+    "net": "DI_AC"
+  },
+  {
+    "reference": "R606",
+    "pin": "1",
+    "net": "DI_AC"
+  },
+  {
+    "reference": "R606",
+    "pin": "2",
+    "net": "DI_PRIMARY"
+  },
+  {
+    "reference": "T601",
+    "pin": "5",
+    "net": "DI_PRIMARY"
+  },
+  {
+    "reference": "T601",
+    "pin": "8",
+    "net": "AGND"
+  },
+  {
+    "reference": "T601",
+    "pin": "1",
+    "net": "DI_HOT"
+  },
+  {
+    "reference": "T601",
+    "pin": "4",
+    "net": "DI_COLD"
+  },
+  {
+    "reference": "T601",
+    "pin": "7",
+    "net": "AGND"
+  },
+  {
+    "reference": "T601",
+    "pin": "6",
+    "net": "AGND"
+  },
+  {
+    "reference": "T601",
+    "pin": "3",
+    "net": "CHASSIS"
+  },
+  {
+    "reference": "T601",
+    "pin": "2",
+    "net": "NC"
+  },
+  {
+    "reference": "J601",
+    "pin": "1",
+    "net": "CHASSIS"
+  },
+  {
+    "reference": "J601",
+    "pin": "2",
+    "net": "DI_HOT"
+  },
+  {
+    "reference": "J601",
+    "pin": "3",
+    "net": "DI_COLD"
+  },
+  {
+    "reference": "J601",
+    "pin": "G",
+    "net": "CHASSIS"
+  },
+  {
+    "reference": "K601",
+    "pin": "3",
+    "net": "MASTER_BUFFER_INPUT"
+  },
+  {
+    "reference": "K601",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "K601",
+    "pin": "4",
+    "net": "MASTER_WIPER"
+  },
+  {
+    "reference": "K601",
+    "pin": "6",
+    "net": "DI_BUFFER_INPUT"
+  },
+  {
+    "reference": "K601",
+    "pin": "7",
+    "net": "AGND"
+  },
+  {
+    "reference": "K601",
+    "pin": "5",
+    "net": "DI_HALF"
+  },
+  {
+    "reference": "K601",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "K601",
+    "pin": "8",
+    "net": "RELAY_LOW"
+  },
+  {
+    "reference": "D601",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "D601",
+    "pin": "2",
+    "net": "RELAY_LOW"
+  },
+  {
+    "reference": "R607",
+    "pin": "1",
+    "net": "MASTER_BUFFER_INPUT"
+  },
+  {
+    "reference": "R607",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "R608",
+    "pin": "1",
+    "net": "DI_BUFFER_INPUT"
+  },
+  {
+    "reference": "R608",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "U108",
+    "pin": "8",
+    "net": "+15V"
+  },
+  {
+    "reference": "U108",
+    "pin": "4",
+    "net": "-15V"
+  },
+  {
+    "reference": "C604",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C604",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C605",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C605",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.1",
+    "net": "PA_IN-"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.2",
+    "net": "PA_IN+"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.3",
+    "net": "AGND"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.4",
+    "net": "PA_MUTE"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.5",
+    "net": "PA_CLIP"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.8",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.6",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.7",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.9",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.10",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.11",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.12",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.13",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.14",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.15",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J4.16",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.1",
+    "net": "+20V_AUX"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.2",
+    "net": "-20V_AUX"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.3",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.4",
+    "net": "AGND"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.7",
+    "net": "PA_DCERR_N"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.8",
+    "net": "PA_PG_N"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.9",
+    "net": "PA_ENABLE"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.5",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.6",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J6.10",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J5.1",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J5.2",
+    "net": "NC"
+  },
+  {
+    "reference": "M701",
+    "pin": "J5.3",
+    "net": "SPK-"
+  },
+  {
+    "reference": "M701",
+    "pin": "J5.4",
+    "net": "SPK+"
+  },
+  {
+    "reference": "M701",
+    "pin": "J3.1",
+    "net": "AC_N"
+  },
+  {
+    "reference": "M701",
+    "pin": "J3.2",
+    "net": "AC_L"
+  },
+  {
+    "reference": "F701",
+    "pin": "1",
+    "net": "+20V_AUX"
+  },
+  {
+    "reference": "F701",
+    "pin": "2",
+    "net": "+20V_F"
+  },
+  {
+    "reference": "F702",
+    "pin": "1",
+    "net": "-20V_AUX"
+  },
+  {
+    "reference": "F702",
+    "pin": "2",
+    "net": "-20V_F"
+  },
+  {
+    "reference": "U702",
+    "pin": "1",
+    "net": "+20V_F"
+  },
+  {
+    "reference": "U702",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "U702",
+    "pin": "3",
+    "net": "+15V"
+  },
+  {
+    "reference": "U703",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "U703",
+    "pin": "2",
+    "net": "-20V_F"
+  },
+  {
+    "reference": "U703",
+    "pin": "3",
+    "net": "-15V"
+  },
+  {
+    "reference": "C701",
+    "pin": "1",
+    "net": "+20V_F"
+  },
+  {
+    "reference": "C701",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C702",
+    "pin": "1",
+    "net": "+20V_F"
+  },
+  {
+    "reference": "C702",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C703",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C703",
+    "pin": "2",
+    "net": "-20V_F"
+  },
+  {
+    "reference": "C704",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C704",
+    "pin": "2",
+    "net": "-20V_F"
+  },
+  {
+    "reference": "C705",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C705",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C706",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "C706",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C707",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C707",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "C708",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "C708",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "R701",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "R701",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "R702",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "R702",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "D701",
+    "pin": "1",
+    "net": "+20V_F"
+  },
+  {
+    "reference": "D701",
+    "pin": "2",
+    "net": "+15V"
+  },
+  {
+    "reference": "D702",
+    "pin": "1",
+    "net": "-15V"
+  },
+  {
+    "reference": "D702",
+    "pin": "2",
+    "net": "-20V_F"
+  },
+  {
+    "reference": "D703",
+    "pin": "1",
+    "net": "+15V"
+  },
+  {
+    "reference": "D703",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "D704",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "D704",
+    "pin": "2",
+    "net": "-15V"
+  },
+  {
+    "reference": "J701",
+    "pin": "1+",
+    "net": "SPK+"
+  },
+  {
+    "reference": "J701",
+    "pin": "1-",
+    "net": "SPK-"
+  },
+  {
+    "reference": "J701",
+    "pin": "2+",
+    "net": "NC"
+  },
+  {
+    "reference": "J701",
+    "pin": "2-",
+    "net": "NC"
+  },
+  {
+    "reference": "J702",
+    "pin": "L",
+    "net": "AC_L"
+  },
+  {
+    "reference": "J702",
+    "pin": "N",
+    "net": "AC_N"
+  },
+  {
+    "reference": "J702",
+    "pin": "PE",
+    "net": "PE"
+  },
+  {
+    "reference": "NT701",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "NT701",
+    "pin": "2",
+    "net": "CHASSIS"
+  },
+  {
+    "reference": "NT702",
+    "pin": "1",
+    "net": "PE"
+  },
+  {
+    "reference": "NT702",
+    "pin": "2",
+    "net": "CHASSIS"
+  },
+  {
+    "reference": "#FLG701",
+    "pin": "1",
+    "net": "AC_L"
+  },
+  {
+    "reference": "#FLG702",
+    "pin": "1",
+    "net": "AC_N"
+  },
+  {
+    "reference": "#FLG703",
+    "pin": "1",
+    "net": "+20V_F"
+  },
+  {
+    "reference": "#FLG704",
+    "pin": "1",
+    "net": "-20V_F"
+  },
+  {
+    "reference": "#FLG705",
+    "pin": "1",
+    "net": "AGND"
+  },
+  {
+    "reference": "R801",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "R801",
+    "pin": "2",
+    "net": "PA_ENABLE"
+  },
+  {
+    "reference": "R802",
+    "pin": "1",
+    "net": "PA_ENABLE"
+  },
+  {
+    "reference": "R802",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "R803",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "R803",
+    "pin": "2",
+    "net": "PA_PG_N"
+  },
+  {
+    "reference": "U801",
+    "pin": "1",
+    "net": "PA_PG_N"
+  },
+  {
+    "reference": "U801",
+    "pin": "2",
+    "net": "PG_OK"
+  },
+  {
+    "reference": "R804",
+    "pin": "1",
+    "net": "PG_OK"
+  },
+  {
+    "reference": "R804",
+    "pin": "2",
+    "net": "MUTE_DELAY"
+  },
+  {
+    "reference": "C801",
+    "pin": "1",
+    "net": "MUTE_DELAY"
+  },
+  {
+    "reference": "C801",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "D801",
+    "pin": "1",
+    "net": "DELAY_RESET"
+  },
+  {
+    "reference": "D801",
+    "pin": "2",
+    "net": "MUTE_DELAY"
+  },
+  {
+    "reference": "R805",
+    "pin": "1",
+    "net": "DELAY_RESET"
+  },
+  {
+    "reference": "R805",
+    "pin": "2",
+    "net": "PG_OK"
+  },
+  {
+    "reference": "U801",
+    "pin": "3",
+    "net": "MUTE_DELAY"
+  },
+  {
+    "reference": "U801",
+    "pin": "4",
+    "net": "DELAY_INV"
+  },
+  {
+    "reference": "U801",
+    "pin": "5",
+    "net": "DELAY_INV"
+  },
+  {
+    "reference": "U801",
+    "pin": "6",
+    "net": "RUN_DELAY"
+  },
+  {
+    "reference": "R806",
+    "pin": "1",
+    "net": "RUN_DELAY"
+  },
+  {
+    "reference": "R806",
+    "pin": "2",
+    "net": "RUN_GATE"
+  },
+  {
+    "reference": "R807",
+    "pin": "1",
+    "net": "RUN_GATE"
+  },
+  {
+    "reference": "R807",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "Q803",
+    "pin": "1",
+    "net": "PA_PG_N"
+  },
+  {
+    "reference": "Q803",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "Q803",
+    "pin": "3",
+    "net": "RUN_GATE"
+  },
+  {
+    "reference": "R808",
+    "pin": "1",
+    "net": "MUTE_DELAY"
+  },
+  {
+    "reference": "R808",
+    "pin": "2",
+    "net": "SW_DELAY"
+  },
+  {
+    "reference": "R809",
+    "pin": "1",
+    "net": "RUN_GATE"
+  },
+  {
+    "reference": "R809",
+    "pin": "2",
+    "net": "SW_GATE"
+  },
+  {
+    "reference": "SW801",
+    "pin": "1",
+    "net": "SW_DELAY"
+  },
+  {
+    "reference": "SW801",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "SW801",
+    "pin": "3",
+    "net": "NC"
+  },
+  {
+    "reference": "SW801",
+    "pin": "4",
+    "net": "SW_GATE"
+  },
+  {
+    "reference": "SW801",
+    "pin": "5",
+    "net": "AGND"
+  },
+  {
+    "reference": "SW801",
+    "pin": "6",
+    "net": "NC"
+  },
+  {
+    "reference": "Q801",
+    "pin": "1",
+    "net": "RUN_GATE"
+  },
+  {
+    "reference": "Q801",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "Q801",
+    "pin": "3",
+    "net": "PA_MUTE"
+  },
+  {
+    "reference": "R810",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "R810",
+    "pin": "2",
+    "net": "PA_MUTE"
+  },
+  {
+    "reference": "Q802",
+    "pin": "1",
+    "net": "RUN_GATE"
+  },
+  {
+    "reference": "Q802",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "Q802",
+    "pin": "3",
+    "net": "RELAY_LOW"
+  },
+  {
+    "reference": "U801",
+    "pin": "14",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "U801",
+    "pin": "7",
+    "net": "AGND"
+  },
+  {
+    "reference": "C802",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "C802",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "C803",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "C803",
+    "pin": "2",
+    "net": "AGND"
+  },
+  {
+    "reference": "U801",
+    "pin": "9",
+    "net": "AGND"
+  },
+  {
+    "reference": "U801",
+    "pin": "8",
+    "net": "NC"
+  },
+  {
+    "reference": "U801",
+    "pin": "11",
+    "net": "AGND"
+  },
+  {
+    "reference": "U801",
+    "pin": "10",
+    "net": "NC"
+  },
+  {
+    "reference": "U801",
+    "pin": "13",
+    "net": "AGND"
+  },
+  {
+    "reference": "U801",
+    "pin": "12",
+    "net": "NC"
+  },
+  {
+    "reference": "R811",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "R811",
+    "pin": "2",
+    "net": "CLIP_LED_A"
+  },
+  {
+    "reference": "D802",
+    "pin": "1",
+    "net": "PA_CLIP"
+  },
+  {
+    "reference": "D802",
+    "pin": "2",
+    "net": "CLIP_LED_A"
+  },
+  {
+    "reference": "R812",
+    "pin": "1",
+    "net": "+5V_STBY"
+  },
+  {
+    "reference": "R812",
+    "pin": "2",
+    "net": "FAULT_LED_A"
+  },
+  {
+    "reference": "D803",
+    "pin": "1",
+    "net": "PA_DCERR_N"
+  },
+  {
+    "reference": "D803",
+    "pin": "2",
+    "net": "FAULT_LED_A"
+  }
+]

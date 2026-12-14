@@ -1,0 +1,1157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A reproducible local-processing workbench for braided composite tensile, thermal expansion and creep experiments.">
+<title>BraidLab — Composite Research Workbench</title>
+<style>:root{--bg:#f3f6f8;--ink:#162833;--muted:#647680;--line:#dce5ea;--teal:#087f82;--teal-dark:#00686c;--navy:#112e3b;--sidebar:#102b38;--white:#fff;--amber:#98600e;--orange:#c3843e;--blue:#5288be;--purple:#8b79ad}*{box-sizing:border-box}body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;color:var(--ink);background:var(--bg)}button,input,select{font:inherit}button,a,input,select{outline-offset:4px}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}a{color:var(--teal)}.app{display:flex;min-height:100vh}.sidebar{width:248px;flex-shrink:0;background:var(--sidebar);color:#d8e7eb;padding:32px 20px;position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column}.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:#f6ffff;font-size:26px;font-weight:650;letter-spacing:-1px}.brand svg{color:#5dd4cb}.brand-sub{display:block;font-size:10px;letter-spacing:1.8px;font-weight:500;color:#9db7c1;margin-top:5px}.workspace-label{font-size:11px;letter-spacing:1.5px;color:#91acb7;margin:44px 12px 16px}.nav-item{border:0;display:flex;align-items:center;gap:11px;text-align:left;width:100%;padding:13px 12px;background:transparent;color:#b9ced5;border-radius:7px;font-size:14px;margin:5px 0}.nav-item:hover{background:#1d3c49}.nav-item.active{background:#214652;color:#fff}.nav-icon{font-size:20px;width:21px;color:#72d7cf}.nav-count{margin-left:auto;font-size:12px;background:#315361;padding:3px 6px;border-radius:4px}.specimen-heading{display:flex;justify-content:space-between;align-items:center;margin:36px 12px 14px;font-size:11px;letter-spacing:1.4px;color:#91acb7}.text-button{border:0;background:transparent;color:inherit;font-size:13px;padding:4px;letter-spacing:0}.text-button:hover{text-decoration:underline}.specimen-list{overflow:auto;min-height:60px;max-height:44vh}.specimen-card{display:flex;gap:9px;align-items:center;width:100%;text-align:left;padding:11px;border:1px solid transparent;border-radius:6px;background:transparent;color:#c1d4dc;margin:2px 0}.specimen-card.selected{border-color:#3e747d;background:#1b3c49;color:#fff}.specimen-card strong{font-size:13px;display:block;font-weight:550}.specimen-card small{font-size:11px;display:block;color:#a1bbc5;margin-top:4px}.swatch{display:inline-block;width:8px;height:8px;border-radius:50%;flex-shrink:0}.sidebar-bottom{margin-top:auto;padding:25px 12px 0;font-size:12px;color:#a1bdc7}.sidebar-bottom strong{display:block;font-size:13px;font-weight:550;color:#d3e9ee}.sidebar-bottom p{line-height:1.7;margin:8px 0}.sidebar-bottom small{display:block;color:#7899a7;font-size:11px;margin-top:15px}.local-icon{font-size:27px;color:#79cdc9;margin-bottom:8px}main{margin-left:248px;min-width:0;width:calc(100% - 248px)}.topbar{height:77px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:0 38px;background:var(--white);gap:20px}.breadcrumb{font-size:13px;color:var(--muted)}.breadcrumb span{margin:0 12px;color:#a4b4bc}.breadcrumb strong{font-weight:500;color:var(--ink)}.header-actions{display:flex;gap:9px}.button{border:1px solid var(--line);border-radius:6px;padding:11px 16px;font-size:14px;font-weight:550;line-height:1.3;transition:background .15s}.button.primary{background:var(--teal);color:white;border-color:var(--teal)}.button.primary:hover{background:var(--teal-dark)}.button.secondary{background:white;color:var(--ink)}.button.secondary:hover{background:#edf5f6;border-color:#b5d0d5}.button.small{font-size:13px;padding:9px 13px}.button.full{width:100%;margin-top:10px}.main-content{max-width:1700px;margin:auto;padding:32px 38px}.page-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:3px 0 25px}.eyebrow{font-size:11px;font-weight:650;letter-spacing:1.7px;color:var(--teal)}h1{font-size:32px;line-height:1.2;letter-spacing:-1px;font-weight:600;margin:9px 0 11px}p{line-height:1.6}.page-heading p{color:var(--muted);font-size:14px;margin:0}.notice{display:flex;gap:12px;align-items:center;padding:11px 15px;border:1px solid #e4d6b9;background:#fff9ec;border-radius:6px;font-size:13px;color:#6c582e;margin-bottom:22px}.pill{font-size:10px;font-weight:650;letter-spacing:.6px;border-radius:4px;background:#edf3f4;padding:5px 7px;white-space:nowrap;color:#516b75}.pill.amber{color:#82541a;background:#f4e4c4}.hidden{display:none!important}.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:24px}.metric-card{background:white;padding:20px 21px;border:1px solid var(--line);border-radius:8px}.metric-label{font-size:13px;color:var(--muted);margin-bottom:12px}.metric-value{font-size:29px;letter-spacing:-.8px;font-weight:600}.metric-unit{font-size:14px;margin-left:7px;font-weight:400;color:var(--muted);letter-spacing:0}.metric-detail{font-size:11px;color:var(--muted);margin-top:9px}.metric-card:first-child{border-top:3px solid var(--teal);padding-top:18px}.analysis-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);gap:22px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:8px;overflow:hidden}.panel-header{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;gap:15px}h2{font-size:16px;font-weight:600;margin:0;letter-spacing:-.2px}.panel-header p{font-size:12px;color:var(--muted);margin:6px 0 0}.segmented{display:flex;background:#f1f5f6;padding:3px;border-radius:6px;border:1px solid #e6edef}.segmented button{background:transparent;border:0;color:var(--muted);font-size:12px;padding:6px 11px;border-radius:4px}.segmented button.selected{background:white;color:var(--ink);box-shadow:0 1px 3px #16283316}.plot{min-height:360px;position:relative;padding:0 12px 0 2px}.plot svg{display:block;width:100%;height:auto;min-height:300px}.plot-tooltip{position:absolute;background:var(--navy);color:white;border-radius:5px;padding:9px 12px;font-size:12px;pointer-events:none;box-shadow:0 3px 15px #102b3822;z-index:1;white-space:pre-line}.chart-footer{padding:14px 24px 22px;display:flex;gap:15px;flex-wrap:wrap;justify-content:space-between}.legend{display:flex;flex-wrap:wrap;gap:9px 16px;font-size:11px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:6px}.muted{font-size:11px;color:var(--muted);line-height:1.5}.settings-panel .panel-header{padding-bottom:15px}form{padding:0 22px 22px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:11px 0}label{font-size:12px;font-weight:500;color:#4c6570;display:block;min-width:0}input,select{display:block;width:100%;padding:9px 10px;border:1px solid #cddce2;border-radius:5px;margin-top:6px;color:#263e49;background:white;font-size:13px;min-width:0}input:focus,select:focus{border-color:var(--teal)}select{padding-right:25px;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='10' height='6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m1 1 4 4 4-4' stroke='%2359707b' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 9px center}.form-divider{border-top:1px solid var(--line);padding-top:16px;margin-top:20px;font-size:10px;letter-spacing:1.2px;font-weight:600;color:var(--muted)}.help{font-size:11px;color:var(--muted);line-height:1.6;margin:9px 0}.calibration{font-size:12px;color:#47606b;border-top:1px solid var(--line);padding-top:13px;margin-top:17px}.calibration summary{cursor:pointer}.import-panel{margin-top:23px;padding:23px 25px;display:flex;justify-content:space-between;align-items:center;gap:20px;background:#f9fcfc;border-style:dashed;border-color:#adced1}.import-panel p{font-size:13px;color:var(--muted);margin:7px 0}.import-panel.dragover{background:#e2f4f2;border-color:var(--teal)}.summary-panel,.statistics-panel,.quality-panel{margin-top:24px}.table-scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:12px;text-align:left}th{background:#f5f8f9;color:#647b85;font-size:10px;letter-spacing:.6px;text-transform:uppercase;font-weight:550;padding:12px 18px;border-bottom:1px solid var(--line)}td{padding:13px 18px;border-bottom:1px solid #edf1f3}tbody tr:last-child td{border-bottom:0}tbody tr.clickable{cursor:pointer}tbody tr.clickable:hover{background:#f4faf9}tbody tr.row-selected{background:#edf8f6}td.numeric{font-variant-numeric:tabular-nums}.status-ok{color:#087f70}.status-warn{color:#a37429}.status-error{color:#b64d47}.statistics-grid{display:grid;grid-template-columns:1.15fr 1fr;padding:0 24px 10px;gap:30px}.metric-picker{min-width:180px;font-size:10px;text-transform:uppercase;letter-spacing:.6px}.metric-picker select{font-size:12px;text-transform:none;letter-spacing:0}.comparison-list{margin-top:10px;max-height:330px;overflow:auto}.comparison-item{padding:11px 0;border-bottom:1px solid #edf1f3;display:flex;justify-content:space-between;gap:12px}.comparison-item strong{font-size:11px;font-weight:550}.comparison-item p{margin:4px 0 0;font-size:11px;color:var(--muted)}.comparison-values{text-align:right;flex-shrink:0}.stat-note{font-size:11px;color:var(--muted);padding:10px 24px 18px;margin:0;line-height:1.7}.quality-row{display:grid;grid-template-columns:180px 1fr;gap:20px;border-top:1px solid #edf1f3;padding:14px 24px;font-size:12px;line-height:1.6}.quality-row strong{font-weight:550}.quality-row p{margin:0;color:var(--muted)}.quality-row code{font-size:10px;word-break:break-all}.page-footer{display:flex;justify-content:space-between;gap:20px;margin:28px 0 3px;font-size:10px;color:#7c909a}.empty-state{padding:65px 20px;text-align:center;color:var(--muted);font-size:14px}.empty-state strong{display:block;font-weight:550;color:var(--ink);margin-bottom:10px}dialog{border:1px solid var(--line);border-radius:12px;padding:0;max-width:780px;width:calc(100% - 40px);max-height:85vh;color:var(--ink)}dialog::backdrop{background:#0e263399;backdrop-filter:blur(3px)}.dialog-header{padding:26px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}.dialog-header h2{font-size:23px;margin-top:10px}.dialog-body{padding:5px 28px 25px;font-size:14px}.dialog-body h3{margin-top:26px;font-size:16px}.dialog-body p{line-height:1.9;color:#4d6570}.toast-error{border-color:#efc3bd;background:#fff1ee;color:#943c32}#group-plot svg{width:100%;display:block}button.remove-specimen{border:0;background:none;color:#83969f;padding:3px 6px;font-size:17px}button.remove-specimen:hover{color:#b64d47}.settings-panel input:disabled{background:#f3f6f8}#plot svg text,#group-plot svg text{font-family:inherit}a.brand:focus-visible{outline:2px solid #55c9be}input[type=file]{display:none}@media(min-width:1550px){.plot{min-height:430px}}@media(max-width:1200px){.sidebar{width:215px;padding:26px 14px}main{margin-left:215px;width:calc(100% - 215px)}.main-content{padding:26px 24px}.topbar{padding:0 24px}.analysis-grid{grid-template-columns:minmax(0,1fr) 300px;gap:16px}.panel-header{padding:20px}.metric-grid{gap:10px}.metric-card{padding:17px}.metric-value{font-size:25px}.statistics-grid{gap:20px}.page-footer{font-size:9px}}@media(max-width:1000px){.analysis-grid{grid-template-columns:1fr}.settings-panel form{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.settings-panel .form-divider,.settings-panel .help,.settings-panel details,.settings-panel .button{grid-column:1/-1}.statistics-grid{grid-template-columns:1fr}.page-heading{align-items:flex-start}.header-actions{gap:5px}.breadcrumb{display:none}.topbar{justify-content:flex-end}}@media(max-width:700px){.sidebar{position:relative;width:100%;padding:18px}.app{display:block}.brand{font-size:23px}.workspace-label,.specimen-heading,.specimen-list,.sidebar-bottom{display:none}.sidebar nav{display:flex;gap:5px;margin-top:18px}.nav-item{padding:9px;font-size:11px;gap:6px}.nav-count{display:none}.nav-icon{font-size:17px;width:auto}main{margin:0;width:100%}.topbar{padding:12px 16px;height:auto;justify-content:center}.main-content{padding:23px 16px}.page-heading{flex-direction:column;gap:16px}h1{font-size:28px}.metric-grid{grid-template-columns:1fr 1fr}.metric-value{font-size:25px}.metric-detail{font-size:10px}.notice{align-items:flex-start;font-size:11px;line-height:1.6}.panel-header{padding:18px;align-items:flex-start}.panel-header p{font-size:11px}.chart-footer{padding:8px 18px 20px}.settings-panel form{display:block}.import-panel{flex-direction:column;align-items:flex-start}.statistics-panel .panel-header{flex-direction:column}.metric-picker{width:100%}.quality-row{grid-template-columns:1fr;gap:5px;padding:14px 18px}.page-footer{flex-direction:column;gap:8px}.plot{min-height:280px}.plot svg{min-height:250px}th,td{padding:11px 13px}}
+
+/* v1.1 workflow and metrology */
+label,input,select,.button{font-size:14px}.panel-header p,.help,.muted,.stat-note{font-size:12px}.nav-item{font-size:14px}.specimen-card strong{font-size:14px}.brand-sub{font-size:11px}.sidebar-bottom{padding-top:16px}.sidebar-bottom p{font-size:12px}.preset-box{margin:0 0 16px;background:#f5fafa;padding:12px;border-radius:6px}.preset-box .form-row{gap:8px}.import-actions{display:flex;gap:10px;flex-shrink:0}.diagnostics-panel{margin-top:24px}.diagnostics-body{padding:0 24px 23px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.diagnostic-value{font-size:24px;font-weight:600;margin:8px 0}.diagnostic-label{font-size:13px;color:var(--muted)}.diagnostic-detail{font-size:12px;color:var(--muted);line-height:1.7}.diagnostic-wide{grid-column:1/-1;font-size:12px;color:var(--muted);line-height:1.8}.retention-panel{margin-top:24px}.retention-controls{display:flex;gap:14px}.retention-controls label{min-width:150px}.retention-bar{display:inline-block;width:80px;background:#e2efed;border-radius:3px;height:6px;vertical-align:middle;margin-right:9px;overflow:hidden}.retention-bar i{height:100%;display:block;background:var(--teal)}textarea{width:100%;display:block;font:13px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;border:1px solid #cadbe0;border-radius:6px;padding:14px;margin-top:8px;resize:vertical;color:var(--ink);background:#f8fbfc}#paste-status{font-size:13px;line-height:1.8}#calibration-output{font-size:14px;margin-top:18px;line-height:1.8}#pending-notice{background:#eff7ff;border-color:#bfd6ec;color:#355975}.header-actions{flex-wrap:wrap}#statistics-review{color:#966321}.source-preview{font-size:12px;line-height:1.7;padding:12px;background:#f1f7f8;border-radius:5px}.quality-row p{font-size:12px}.page-footer{font-size:12px}.method-link{font-size:13px}@media(max-width:1000px){.diagnostics-body{grid-template-columns:1fr 1fr}.retention-controls{width:100%}.retention-panel .panel-header{align-items:flex-start;flex-direction:column}}@media(max-width:700px){.diagnostics-body{grid-template-columns:1fr}.import-actions{flex-wrap:wrap}.retention-controls{flex-wrap:wrap}.retention-controls label{width:100%}.button.small{font-size:12px}.topbar{padding:12px}.header-actions{justify-content:center}.plot{overflow:hidden}.page-footer{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <a class="brand" href="#" aria-label="BraidLab home"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><path d="M5 4L25 30M13 4L33 30M1 16L12 30M29 4L9 30M21 4L1 30M33 10L18 30" stroke="currentColor" stroke-width="2.8"/></svg><span>BraidLab<span class="brand-sub">RESEARCH WORKBENCH</span></span></a>
+  <div class="workspace-label">ANALYSIS WORKSPACE</div>
+  <nav aria-label="Experiment type" id="modes">
+    <button class="nav-item active" data-mode="tensile"><span class="nav-icon">↗</span>Tensile response<span class="nav-count" id="count-tensile">0</span></button>
+    <button class="nav-item" data-mode="thermal"><span class="nav-icon">≋</span>Thermal expansion<span class="nav-count" id="count-thermal">0</span></button>
+    <button class="nav-item" data-mode="creep"><span class="nav-icon">◷</span>Creep behavior<span class="nav-count" id="count-creep">0</span></button>
+  </nav>
+  <div class="specimen-heading"><span>SPECIMENS</span><button id="clear-mode" class="text-button" title="Remove specimens in this experiment">Clear</button></div>
+  <div class="specimen-list" id="specimen-list"></div>
+  <div class="sidebar-bottom"><div class="local-icon">⌁</div><strong>Data stays in your browser</strong><p>No specimen data is uploaded. Export a project to keep your work.</p><button id="methods-button" class="text-button">Methods & research context</button><small>Independent prototype · v1.1</small></div>
+</aside>
+<main>
+<header class="topbar"><div class="breadcrumb">Materials research <span>/</span> <strong id="breadcrumb-mode">Tensile response</strong></div><div class="header-actions"><button id="undo-action" class="button small secondary" disabled>Undo</button><button id="import-project" class="button small secondary">Open project</button><button id="save-project" class="button small secondary">Save project</button><button id="export-report" class="button small primary">Export report</button></div></header>
+<div class="main-content">
+<section class="page-heading"><div><div class="eyebrow">FROM INSTRUMENT TO INSIGHT</div><h1 id="page-title">Understand every specimen.</h1><p id="page-description">Turn load and strain measurements into traceable material properties.</p></div><button id="load-demo" class="button secondary">Load synthetic study</button></section>
+<div class="notice demo-notice" id="demo-notice"><span class="pill amber">SYNTHETIC DATA</span><span>Demonstration curves only. These are not Professor Ead’s experimental results.</span></div>
+<div class="notice hidden" id="message" role="status"></div>
+<div class="notice hidden" id="pending-notice">Setup edits are pending. Charts and exports reflect the last applied settings.</div><section class="metric-grid" id="metric-grid" aria-label="Selected specimen results"></section>
+<div class="analysis-grid">
+<section class="panel chart-panel"><div class="panel-header"><div><h2 id="chart-title">Stress–strain response</h2><p id="chart-subtitle">Engineering stress · individual specimens</p></div><div class="segmented" id="chart-view"><button class="selected" data-view="all">Overlay</button><button data-view="selected">Selected</button></div></div><div class="plot" id="plot"></div><div class="chart-footer"><button class="text-button" id="export-svg">Export graph SVG</button><div id="legend" class="legend"></div><span class="muted">Hover a curve for a measurement</span></div></section>
+<section class="panel settings-panel"><div class="panel-header"><div><h2>Analysis setup</h2><p>Explicit inputs. Reproducible results.</p></div></div>
+<form id="settings-form">
+  <details class="calibration preset-box"><summary>Reusable instrument setup</summary><label>Saved setup<select id="preset-list"></select></label><div class="form-row"><button type="button" id="load-preset" class="button secondary">Load setup</button><button type="button" id="delete-preset" class="button secondary">Delete setup</button></div><label>Setup name<input id="preset-name" placeholder="e.g. load cell + DIC setup"></label><button type="button" id="save-preset" class="button secondary full">Save applied setup</button><p class="help">Stores channel names, units, calibration and geometry in this browser. Raw specimen data is never stored in a setup.</p></details>
+  <div class="form-row"><label>Specimen ID<input id="specimen-id" name="id" required></label><label>Comparison group<input id="group" name="group" required></label></div>
+  <label>Comparison series / material batch<input id="comparison-series" placeholder="e.g. Kevlar49 / Epoxy826 / batch A"></label><p class="help">Retention controls must match this series and angle. Keep different materials and batches in separate series.</p>
+  <div class="form-row"><label>Braid angle (°)<input id="angle" name="angle" type="number" step="any"></label><label>Exposure label<input id="exposure" name="exposure" placeholder="e.g. 10 thermal cycles"></label></div>
+  <div class="form-divider">CHANNEL MAPPING</div>
+  <div class="form-row"><label><span id="x-column-label">Strain / displacement</span><select id="x-column" name="x-column"></select></label><label><span id="y-column-label">Force / stress</span><select id="y-column" name="y-column"></select></label></div>
+  <div class="form-row"><label><span id="x-unit-label">Strain input unit</span><select id="x-unit" name="x-unit"></select></label><label><span id="y-unit-label">Load input unit</span><select id="y-unit" name="y-unit"></select></label></div>
+  <div class="form-row" id="geometry-fields"><label>Area (mm²)<input id="area" type="number" min="0.000001" step="any" value="12"></label><label>Gauge length (mm)<input id="gauge" type="number" min="0.000001" step="any" value="50"></label></div>
+  <div id="creep-stress-field" class="hidden"><label>Applied constant stress (MPa, optional)<input id="creep-stress" type="number" min="0.000001" step="any" placeholder="For observed compliance"></label></div>
+  <details class="calibration" id="tube-calculator"><summary>Calculate tube material area</summary><p class="help">For a circular annulus: A = π(OD² − ID²)/4. Check actual specimen dimensions.</p><div class="form-row"><label>Outer diameter (mm)<input id="outer-diameter" type="number" min="0" step="any" value="10"></label><label>Inner diameter (mm)<input id="inner-diameter" type="number" min="0" step="any" value="9"></label></div><button id="calculate-area" type="button" class="button secondary full">Use calculated cross-sectional area</button><p class="help" id="tube-area-result"></p></details><details class="calibration"><summary>Sensor calibration & zero offsets</summary><p class="help">Converted channel = raw value × gain + offset, before unit conversion. Use a gain to convert a voltage channel to the chosen unit.</p><div class="form-row"><label>x gain<input id="x-scale" type="number" step="any" value="1"></label><label>x offset<input id="x-offset" type="number" step="any" value="0"></label></div><div class="form-row"><label>y gain<input id="y-scale" type="number" step="any" value="1"></label><label>y offset<input id="y-offset" type="number" step="any" value="0"></label></div></details>
+  <button type="button" id="calibration-button" class="button secondary full">Fit a sensor calibration</button>
+  <details class="calibration" id="uncertainty-settings"><summary>Modulus uncertainty budget</summary><p class="help">Independent relative standard uncertainties (1σ, %). Blank values are unspecified; the estimate then excludes those contributions. First-order propagation, k = 2.</p><div class="form-row"><label>Stress/force scale (%)<input id="u-signal" type="number" min="0" step="any" placeholder="unspecified"></label><label>Material area (%)<input id="u-area" type="number" min="0" step="any" placeholder="unspecified"></label></div><div class="form-row"><label>Gauge length (%)<input id="u-gauge" type="number" min="0" step="any" placeholder="unspecified"></label><label>Strain/extension scale (%)<input id="u-strain" type="number" min="0" step="any" placeholder="unspecified"></label></div><p class="help">Area enters force-derived stress; gauge length enters displacement-derived strain. Avoid double-counting correlated calibration terms.</p></details>
+  <div class="form-divider" id="fit-label">MODULUS FIT WINDOW · % STRAIN</div>
+  <div class="form-row"><label>From<input id="fit-min" type="number" step="any" required></label><label>To<input id="fit-max" type="number" step="any" required></label></div>
+  <p class="help" id="fit-help">Choose the linear elastic region. The fit window is never silently optimized.</p>
+  <button type="submit" class="button primary full">Apply to selected specimen</button>
+  <button type="button" id="apply-all" class="button secondary full">Apply setup to all in this experiment</button>
+  <p class="help">Bulk apply keeps specimen IDs, groups, angle and exposure. Review channel names before applying across files.</p>
+</form></section>
+</div>
+<section class="panel diagnostics-panel"><div class="panel-header"><div><h2>Fit & measurement uncertainty</h2><p>Regression quality and operator-supplied measurement contributions</p></div></div><div id="diagnostics-body" class="diagnostics-body"></div></section>
+<section class="panel import-panel" id="drop-zone"><div><h2>Bring your experiment.</h2><p>One CSV per independent specimen. Map channels, units and fit window after import. <a href="data:text/csv;base64,c3RyYWluX3BjdCxsb2FkX04KMC4wMDAwMDAwMCwwLjAwMDAwMDAwCjAuMDI1MDAwMDAsMTcuNzc5NTI3MDMKMC4wNTAwMDAwMCwzNy4wNTg0NTUwOAowLjA3NTAwMDAwLDU0Ljg5NDM2Mjg1CjAuMTAwMDAwMDAsNzQuMzM0ODg2NDkKMC4xMjUwMDAwMCw5My40OTI1NzEzMwowLjE1MDAwMDAwLDExMi4wODM3MDg1OAowLjE3NTAwMDAwLDEyOS4wNzk4MzM2MAowLjIwMDAwMDAwLDE0Ny44NzMyNzgwNAowLjIyNTAwMDAwLDE2Ny4yMDgzMTE5NgowLjI1MDAwMDAwLDE4NS44NjI1MzQ5MAowLjI3NTAwMDAwLDIwMy44NTAwMTc4MgowLjMwMDAwMDAwLDIyMi40Nzc5MTA1MAowLjMyNTAwMDAwLDI0MC45MzcyNDAxMQowLjM1MDAwMDAwLDI1OS4yMjcwMjI1NAowLjM3NTAwMDAwLDI3OC45NDYyMDYyNQowLjQwMDAwMDAwLDI5Ny4zMTkzOTE2MwowLjQyNTAwMDAwLDMxNS44MzcwMjIyNQowLjQ1MDAwMDAwLDMzMy4xMjM3ODg3NgowLjQ3NTAwMDAwLDM0MS41MDAxNzYxOQowLjUwMDAwMDAwLDM0Ny43NTY5MjE5NgowLjUyNTAwMDAwLDM1My4yOTk5NTM1MAowLjU1MDAwMDAwLDM1OS44MjMyMDEzMQowLjU3NTAwMDAwLDM2Ny44OTUyNDYyMwowLjYwMDAwMDAwLDM3NC42NTA1NTc0OAowLjYyNTAwMDAwLDM4MC45ODgzMDMzNgowLjY1MDAwMDAwLDM4Ny4wMTIxODIxOQowLjY3NTAwMDAwLDM5My4xNTcwMzM1MgowLjcwMDAwMDAwLDQwMS4wMzkyOTU2MQowLjcyNTAwMDAwLDQwNy4xNDE2MDUyNwowLjc1MDAwMDAwLDQxNC44OTUwNzU3MgowLjc3NTAwMDAwLDQyMS42OTExNTQ5NwowLjgwMDAwMDAwLDQyNi44OTQ5ODQzMwowLjgyNTAwMDAwLDQzMy40Nzg2NDg3NAowLjg1MDAwMDAwLDQ0MC43MTgwOTg3OQowLjg3NTAwMDAwLDQ0Ny43MDM4MjA3NgowLjkwMDAwMDAwLDQ1NC42MDg0MzQwNAowLjkyNTAwMDAwLDQ2MC43OTA5ODQ1MgowLjk1MDAwMDAwLDQ2OC40OTQ2MTQyNwowLjk3NTAwMDAwLDQ3My41NzAzODkwMgoxLjAwMDAwMDAwLDQ4MC43NjA2Mjg0OQoxLjAyNTAwMDAwLDQ4OC40Njg2NjY3OAoxLjA1MDAwMDAwLDQ5My40MTk3Nzk1MAoxLjA3NTAwMDAwLDUwMS41NjU3OTU1MAoxLjEwMDAwMDAwLDUwNy4zNTgzMTA2NwoxLjEyNTAwMDAwLDUxNC41ODI4NzAyOQoxLjE1MDAwMDAwLDUyMS4zNjQ1Njk2NgoxLjE3NTAwMDAwLDUyNy41NDY4NTgyOQoxLjIwMDAwMDAwLDUzNS4yNDM5NDM4MQoxLjIyNTAwMDAwLDU0MS4zNTUzODI2MgoxLjI1MDAwMDAwLDU0Ny45OTkxNzYyNAoxLjI3NTAwMDAwLDU1NC4xMzY0NTc0OAoxLjMwMDAwMDAwLDU2MC40NzAwNDcyOQoxLjMyNTAwMDAwLDU2OC4yODQ5NzEzMgoxLjM1MDAwMDAwLDU3NC4yNTU3ODA1MAoxLjM3NTAwMDAwLDU4MS45MTk1ODk4OAoxLjQwMDAwMDAwLDU4Ny4yMjc5MDc1OQoxLjQyNTAwMDAwLDU5NC4wODA2MjYxMQoxLjQ1MDAwMDAwLDYwMC45MjA3MDE4NQoxLjQ3NTAwMDAwLDYwOC42ODEyOTg2NgoxLjUwMDAwMDAwLDYxMy44MDA2NjQyMAoxLjUyNTAwMDAwLDYyMi4xNTE2NzYwNAoxLjU1MDAwMDAwLDYyOC4xODU5MjEzNQoxLjU3NTAwMDAwLDYzNC41NTY0NzgwOAoxLjYwMDAwMDAwLDY0MC42NTA3NzA1NwoxLjYyNTAwMDAwLDY0Ny42MDQ3ODE3NQoxLjY1MDAwMDAwLDY1My44Mjk5ODAxMQoxLjY3NTAwMDAwLDY2MS44NDE1NTMxNgoxLjcwMDAwMDAwLDY2Ny42NzE4MzAwNwoxLjcyNTAwMDAwLDY3NS4yMTc4MDI1NwoxLjc1MDAwMDAwLDY4MS40NTgyNTI3MgoxLjc3NTAwMDAwLDY4OC4yOTgwMzQzNwoxLjgwMDAwMDAwLDY5NC4xOTQ4MDY5MQoxLjgyNTAwMDAwLDcwMS4yMjA1Mzg3NwoxLjg1MDAwMDAwLDcwOC40NzI1OTU3MwoxLjg3NTAwMDAwLDcxNC4zNzc5NDczMAoxLjkwMDAwMDAwLDcyMC40NTg2MTIwNgoxLjkyNTAwMDAwLDcyOC41MTIzNDg3MQoxLjk1MDAwMDAwLDczNC45NjAzNzEwNAoxLjk3NTAwMDAwLDc0MS4xMjExMzc0MAoyLjAwMDAwMDAwLDc0Ny44MTUwNjQyMQoyLjAyNTAwMDAwLDc1NC44NjY2NDEwNgoyLjA1MDAwMDAwLDc2Mi4yMTI4NDQzNwoyLjA3NTAwMDAwLDc2OC41OTQ0NDk1OQoyLjEwMDAwMDAwLDc3NS40MTgyMjU3MwoyLjEyNTAwMDAwLDc4MS42NzIyNDE5NQoyLjE1MDAwMDAwLDc4OC40NjI5NTg2OAoyLjE3NTAwMDAwLDc5NS42MjI3ODMwMgoyLjIwMDAwMDAwLDgwMS4yMjgxMTM1NAoyLjIyNTAwMDAwLDgwOC42ODE2MzcyMAoyLjI1MDAwMDAwLDgxNS42NzI0ODI2MgoyLjI3NTAwMDAwLDgyMi4wNDIwMjA3MgoyLjMwMDAwMDAwLDgyNy45NTg3ODUxMAoyLjMyNTAwMDAwLDgzNC40NzYwODk0NwoyLjM1MDAwMDAwLDg0MS4zNTg1MzM5NgoyLjM3NTAwMDAwLDg0Ny41MDM4MzQyOAoyLjQwMDAwMDAwLDg1NS44ODA3OTkzNgoyLjQyNTAwMDAwLDg2MS43MTc2MzA0NgoyLjQ1MDAwMDAwLDg2Ny41Mjk0NzgwMQoyLjQ3NTAwMDAwLDg3NC43ODIzNjM1NwoyLjUwMDAwMDAwLDg4MS4zNDgwNTI2MwoyLjUyNTAwMDAwLDg4Ny41Mzc5MjgxMwoyLjU1MDAwMDAwLDg5NS45MjAyMDExMQoyLjU3NTAwMDAwLDkwMS4wNTI3NzEzOQoyLjYwMDAwMDAwLDkwOC44Nzg5ODk2MAoyLjYyNTAwMDAwLDkxNS41NzQwMjg4MQoyLjY1MDAwMDAwLDkyMS40MzY3NTkwMQoyLjY3NTAwMDAwLDkyOS4wOTE2NzMyMAoyLjcwMDAwMDAwLDkzNS4xODIxODkyMAoyLjcyNTAwMDAwLDk0Mi4xNjA5NzQ0OAoyLjc1MDAwMDAwLDk0Ny43MjA0MDAzMwoyLjc3NTAwMDAwLDk1NS45NDk0NDE3NwoyLjgwMDAwMDAwLDk2MS45MTYzMjU2MQoyLjgyNTAwMDAwLDk2Ny41OTEyOTQ4OQoyLjg1MDAwMDAwLDk3NC4zNDA5NjUwMQoyLjg3NTAwMDAwLDk4MS42MDQzODY4OQoyLjkwMDAwMDAwLDk4OC44NTQ1MDQxNAoyLjkyNTAwMDAwLDk1OC40MDMxMzEyMAoyLjk1MDAwMDAwLDkyNy4zOTMxNzA2MAoyLjk3NTAwMDAwLDg5OC4yMjQwNzkzMQozLjAwMDAwMDAwLDg2Ni4wNDk5OTc5MQozLjAyNTAwMDAwLDgzNi44NjM0NzgxNwozLjA1MDAwMDAwLDgwNS43OTE3MzQ5NQozLjA3NTAwMDAwLDc3NS4wMTkyMjkwNgozLjEwMDAwMDAwLDc0NS44NzgyNTY2NAozLjEyNTAwMDAwLDcxNC40MTc3NjI3OAozLjE1MDAwMDAwLDY4NC41NzI4OTk2OQozLjE3NTAwMDAwLDY1My4wMTQwMjg2NQozLjIwMDAwMDAwLDYyMi45MzU0NDQ3MwozLjIyNTAwMDAwLDU5My4zNzA4ODc4MwozLjI1MDAwMDAwLDU2My4xMTIzNTQzNwozLjI3NTAwMDAwLDUzMi42NDc4MzI3OQozLjMwMDAwMDAwLDUwMS40NzMyNTE0OAozLjMyNTAwMDAwLDQ3MS43MzU4Mjk4NQozLjM1MDAwMDAwLDQ0MC43NzE5OTcwMwozLjM3NTAwMDAwLDQwOS43MzY5NTY2MgozLjQwMDAwMDAwLDM3OS4yMzUxMDIwMgozLjQyNTAwMDAwLDM0OS4wNDQzODEyOAozLjQ1MDAwMDAwLDMxOS42NTk1ODI2NQozLjQ3NTAwMDAwLDI4OC43MzAxMDU0NQozLjUwMDAwMDAwLDI1OC4xOTY3NDMyOQozLjUyNTAwMDAwLDIyNy42NzQ3Njc2OQozLjU1MDAwMDAwLDE5OC4wNjc3NDY1NgozLjU3NTAwMDAwLDE2Ny45MTU2NzkzOQozLjYwMDAwMDAwLDEzNy4yNDEyMDQ5MAozLjYyNTAwMDAwLDEwNi44NDYxMzk5MgozLjY1MDAwMDAwLDc1LjE0MjQwMjkzCjMuNjc1MDAwMDAsNDQuODUwOTUzMDYKMy43MDAwMDAwMCwxNS4yMzgxMzUxNAozLjcyNTAwMDAwLDAuMDAwMDAwMDAKMy43NTAwMDAwMCwwLjAwMDAwMDAwCjMuNzc1MDAwMDAsMC4wMDAwMDAwMAozLjgwMDAwMDAwLDAuMDAwMDAwMDAKMy44MjUwMDAwMCwwLjAwMDAwMDAwCjMuODUwMDAwMDAsMC4wMDAwMDAwMAozLjg3NTAwMDAwLDAuMDAwMDAwMDAKMy45MDAwMDAwMCwwLjAwMDAwMDAwCjMuOTI1MDAwMDAsMC4wMDAwMDAwMAozLjk1MDAwMDAwLDAuMDAwMDAwMDAKMy45NzUwMDAwMCwwLjAwMDAwMDAwCjQuMDAwMDAwMDAsMC4wMDAwMDAwMAo=" download="synthetic-example.csv">Download an example CSV</a></p><div class="muted">CSV · UTF-8 · comma, tab or semicolon · max 20 MB/file · 200,000 rows/file</div></div><div class="import-actions"><button id="paste-button" class="button secondary">Paste CSV data</button><button id="upload-button" class="button secondary">Import specimen CSVs</button></div><input type="file" id="csv-files" multiple accept=".csv,.tsv,.txt,text/csv" hidden><input type="file" id="project-file" accept=".json,application/json" hidden></section>
+<section class="panel summary-panel"><div class="panel-header"><div><h2>Specimen register</h2><p id="register-caption">Every value links to its source and analysis settings.</p></div><button class="button small secondary" id="export-csv">Export results CSV</button></div><div class="table-scroll"><table id="specimen-table"></table></div></section>
+<section class="panel statistics-panel"><div class="panel-header"><div><h2>Compare independent specimens</h2><p>95% Student t intervals · Welch tests · Holm correction across all tested pairs</p></div><label class="metric-picker">Property<select id="compare-metric"></select></label></div><p class="help" id="statistics-review" style="padding:0 24px"></p><div class="statistics-grid"><div><div id="group-plot"></div><div class="table-scroll"><table id="group-table"></table></div></div><div><div class="eyebrow">PAIRWISE DIFFERENCES</div><div id="comparison-table" class="comparison-list"></div></div></div><p class="stat-note">n is the number of independent specimens, never the number of data rows. Groups require at least two specimens each for a test. Only reviewed imports enter statistics. Sampling assumptions and independence must be reviewed by the researcher.</p></section>
+<section class="panel retention-panel" id="retention-panel"><div class="panel-header"><div><h2>Performance retention</h2><p>Compare exposure conditions within the same material series and braid angle.</p></div><div class="retention-controls"><label>Property<select id="retention-metric"><option value="modulus_GPa">Elastic modulus</option><option value="uts_MPa">Observed UTS</option></select></label><label>Baseline exposure<select id="baseline-exposure"></select></label></div></div><div class="table-scroll"><table id="retention-table"></table></div><p class="stat-note">Ratio of specimen means, matched by comparison series and braid angle. Matching labels does not establish comparable experimental conditions. Descriptive only; no ratio confidence interval or causal interpretation. Missing or ambiguous controls are withheld.</p></section>
+<section class="panel quality-panel"><div class="panel-header"><div><h2>Quality & provenance</h2><p>Checks support review; they do not certify an experiment.</p></div><span class="pill" id="quality-count">0 checks</span></div><div id="quality-list"></div></section>
+<footer class="page-footer"><span>BraidLab · Independent research software prototype</span><span>Offline edition · All calculations run on this device</span><span>Engineering measures · No ASTM compliance claim · No lifetime extrapolation</span></footer>
+</div>
+</main>
+</div>
+<dialog id="methods-dialog"><div class="dialog-header"><div><div class="eyebrow">RESEARCH NOTES</div><h2>Built for reproducible experiments.</h2></div><button id="close-methods" class="button secondary" aria-label="Close methods">Close</button></div><div class="dialog-body">
+<p>BraidLab provides a reusable workflow for braided-composite test data. It is not affiliated with, endorsed by, or validated by the University of Alberta or Professor Ahmed Samir Ead.</p>
+<h3>What is calculated</h3><p><strong>Tensile:</strong> engineering stress = force / original cross-sectional area; engineering strain = extension / gauge length. Modulus is an ordinary least squares slope over your explicit strain window. UTS is the maximum observed engineering stress. Work to observed peak is integrated only when the strain path supports it; this is not a fracture-toughness measurement.</p><p><strong>Thermal:</strong> effective CTE is the slope of strain versus temperature in the selected window. Keep heating and cooling branches separate. A global slope does not establish thermal-cycling durability.</p><p><strong>Creep:</strong> the observed strain increase and a fitted rate over your chosen time window are reported. The tool does not certify that the selected interval represents secondary creep and does not predict time to failure.</p><p><strong>Group statistics:</strong> one value per independent specimen; sample SD and 95% Student t confidence interval. Two-sided Welch tests compare group means; Holm-adjusted p-values account for the tested pair family. No test is evidence of causality.</p>
+<h3>Measurement uncertainty and calibration</h3><p>Optional modulus budgets propagate operator-supplied independent relative standard uncertainties in channel gains, original area and gauge length, plus OLS slope standard error. The expanded uncertainty uses k = 2; coverage is approximate. Unknown covariance, offsets, machine compliance and specimen bias are excluded. The calibration helper uses ordinary least squares with an intercept; reference traceability and raw-channel error require separate evaluation.</p><h3>Matched-condition retention</h3><p>Retention is a descriptive ratio of specimen means matched by explicitly labeled comparison series, angle and baseline exposure. Distinct baseline groups are not pooled. Use separate series for different fibers, resins, batches or testing protocols. Labels alone do not establish causal comparability.</p><h3>Measurement assumptions</h3><p>Use calibrated channels, the correct original area and gauge length, and an appropriate zero reference. For a thin-walled tube, calculate the annular material area rather than using the solid outer-circle area. The browser supports affine sensor calibration; it does not correct machine compliance, slip, temperature lag or synchronized-channel timing errors. The reported fit standard error excludes sensor and geometry uncertainty.</p>
+<h3>Research connections</h3><p><a href="https://doi.org/10.1177/00219983261447588" target="_blank" rel="noopener">Gye et al., 2026: thermal cycling and mechanical properties</a><br><a href="https://doi.org/10.1177/00219983261480359" target="_blank" rel="noopener">Gye et al., 2026: electron microscopy of thermal damage</a><br><a href="https://doi.org/10.1177/00219983261484292" target="_blank" rel="noopener">Arce-Borkent et al., 2026: irradiance and tensile response</a><br><a href="https://www.cacsma.ca/wp-content/uploads/2024/10/CANCOM_2024_paper_77.pdf" target="_blank" rel="noopener">Ead et al., CANCOM 2024: test rate and measurement variation</a><br><a href="https://digitallibrarynasampe.org/data/pdfs/s2019_pdfs/TP19--1408.pdf" target="_blank" rel="noopener">Ead et al., SAMPE 2019: creep behavior</a></p>
+<h3>Reproducibility & privacy</h3><p>Analysis runs locally in your browser, with no third-party scripts or telemetry. Imported specimen contents are not sent to a server. Save a project JSON to preserve raw measurements, mappings, settings and source SHA-256 hashes; reports include results and settings. Reloading the page clears unsaved data. Demo datasets are deterministic synthetic illustrations and are not measurements from any publication.</p>
+</div></dialog>
+<dialog id="paste-dialog"><div class="dialog-header"><div><div class="eyebrow">LOCAL DATA IMPORT</div><h2>Paste an instrument export</h2></div><button id="close-paste" class="button secondary">Close</button></div><div class="dialog-body"><p>Paste CSV, tab-separated or semicolon-separated data. Preamble and unit rows are detected when supported. Import creates a provisional specimen until you review its setup.</p><label>Specimen name<input id="paste-name" value="pasted-specimen"></label><label>Instrument data<textarea id="paste-data" rows="12" spellcheck="false" placeholder="strain_pct,load_N&#10;0,0&#10;0.05,36&#10;0.10,72&#10;0.15,108&#10;0.20,144&#10;0.25,180"></textarea></label><p id="paste-status" role="status"></p><div class="form-row"><button id="preview-paste" class="button secondary">Preview detected format</button><button id="import-paste" class="button primary">Import pasted data</button></div><div id="paste-preview" class="table-scroll"></div></div></dialog>
+<dialog id="calibration-dialog"><div class="dialog-header"><div><div class="eyebrow">ELECTRICAL MEASUREMENT</div><h2>Fit a sensor calibration</h2></div><button id="close-calibration" class="button secondary">Close</button></div><div class="dialog-body"><p>Supply at least three measured raw/reference pairs. The model is <strong>physical value = raw × gain + offset</strong>. Reference values must use the physical unit chosen in Analysis setup.</p><div class="form-row"><label>Apply to channel<select id="calibration-axis"><option value="y">y: load / strain</option><option value="x">x: strain / temperature / time</option></select></label><label>Reference standard / note<input id="calibration-note" placeholder="Optional calibration record"></label></div><label>Raw and reference pairs<textarea id="calibration-data" rows="8" spellcheck="false">raw,reference
+0,0
+1,20
+2,40
+3,60
+4,80</textarea></label><button id="fit-calibration" class="button primary full">Fit calibration curve</button><div id="calibration-output" role="status"></div><button id="use-calibration" class="button secondary full" disabled>Copy gain and offset to setup</button><p class="help">Copying values leaves them pending until you apply setup. Regression scatter does not include reference-standard uncertainty, drift, hysteresis or calibration traceability.</p></div></dialog>
+<script type="module">const {parseCSV,analyzeSpecimen,summarizeGroups,compareGroups,ENGINE_VERSION,linearRegression}=(()=>{
+/**
+ * BraidLab Research — numerical engine v1.0.0
+ * Dependency-free ES module. No network, storage, or file-system access.
+ * Engineering quantities only; methods are not a claim of ASTM compliance.
+ */
+const ENGINE_VERSION = '1.0.0';
+
+const finite = Number.isFinite;
+const unique = (a) => [...new Set(a)];
+const cleanZero = (v) => Object.is(v, -0) ? 0 : v;
+const safe = (v) => finite(v) ? cleanZero(v) : null;
+const meanOf = (a) => a.length ? a.reduce((s, v) => s + (v - a[0]), 0) / a.length + a[0] : null;
+const numeric = (v) => {
+  if (typeof v === 'number') return finite(v) ? v : null;
+  if (typeof v !== 'string' || !v.trim()) return null;
+  // Number('0xFF'), commas, units, Infinity and NaN are intentionally rejected.
+  const s = v.trim();
+  if (!/^[+-]?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?$/.test(s)) return null;
+  const n = Number(s);
+  return finite(n) ? n : null;
+};
+
+/** Detect comma, tab or semicolon from the first nonempty logical header record. */
+function detectDelimiter(text) {
+  const candidates = [',', '\t', ';'];
+  let counts = [0, 0, 0], quoted = false, nonempty = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === '"') {
+      nonempty = true;
+      if (quoted && text[i + 1] === '"') i++;
+      else quoted = !quoted;
+    } else if (!quoted && (c === '\r' || c === '\n')) {
+      if (nonempty) break;
+      counts = [0, 0, 0];
+    } else {
+      if (!quoted) {
+        const index = candidates.indexOf(c);
+        if (index >= 0) counts[index]++;
+      }
+      if (c.trim()) nonempty = true;
+    }
+  }
+  // Stable preference comma > tab > semicolon resolves genuinely ambiguous headers.
+  const highest = Math.max(...counts);
+  return highest ? candidates[counts.indexOf(highest)] : ',';
+}
+
+/** Delimited text with quoted fields, escaped quotes, BOM and CRLF support. */
+function parseCSV(text) {
+  if (typeof text !== 'string') throw new TypeError('CSV input must be text.');
+  text = text.replace(/^\uFEFF/, '');
+  const delimiter = detectDelimiter(text);
+  const table = [];
+  let row = [], field = '', quoted = false, closedQuote = false, started = false;
+  const endField = () => { row.push(field); field = ''; closedQuote = false; started = false; };
+  const endRow = () => { endField(); if (row.some((cell) => cell.trim() !== '')) table.push(row); row = []; };
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"') {
+        if (text[i + 1] === '"') { field += '"'; i++; }
+        else { quoted = false; closedQuote = true; }
+      } else field += c;
+      continue;
+    }
+    if (closedQuote && c !== delimiter && c !== '\r' && c !== '\n') {
+      throw new Error(`Invalid CSV: unexpected character after a closing quote near position ${i + 1}.`);
+    }
+    if (c === '"') {
+      if (started || field) throw new Error(`Invalid CSV: quote in an unquoted field near position ${i + 1}.`);
+      quoted = true; started = true;
+    } else if (c === delimiter) endField();
+    else if (c === '\n' || c === '\r') {
+      if (c === '\r' && text[i + 1] === '\n') i++;
+      endRow();
+    } else { field += c; started = true; }
+  }
+  if (quoted) throw new Error('Invalid CSV: unclosed quoted field.');
+  if (field !== '' || row.length || closedQuote) endRow();
+  if (!table.length) throw new Error('CSV is empty.');
+  const headers = table.shift().map((h) => h.trim());
+  if (headers.some((h) => !h)) throw new Error('CSV headers must not be empty.');
+  if (unique(headers).length !== headers.length) throw new Error('CSV headers must be unique.');
+  const rows = table.map((cells, i) => {
+    if (cells.length !== headers.length) throw new Error(`CSV record ${i + 2} has ${cells.length} fields; expected ${headers.length}.`);
+    // Object.fromEntries safely retains headers such as __proto__ as data.
+    return Object.fromEntries(headers.map((h, j) => [h, cells[j]]));
+  });
+  return { headers, rows, delimiter };
+}
+
+/** Centered ordinary least-squares with intercept. At least 3 distinct x values. */
+function linearRegression(x, y) {
+  if (!Array.isArray(x) || !Array.isArray(y) || x.length !== y.length || x.length < 3) {
+    throw new Error('A regression requires at least 3 paired observations.');
+  }
+  if (!x.every(finite) || !y.every(finite)) throw new Error('Regression data must be finite numbers.');
+  if (unique(x).length < 3) throw new Error('A regression requires at least 3 distinct x values.');
+  const n = x.length, mx = meanOf(x), my = meanOf(y);
+  let sxx = 0, sxy = 0, syy = 0;
+  for (let i = 0; i < n; i++) {
+    const dx = x[i] - mx, dy = y[i] - my;
+    sxx += dx * dx; sxy += dx * dy; syy += dy * dy;
+  }
+  if (!(sxx > 0) || !finite(sxx) || !finite(sxy)) throw new Error('Regression x range is numerically unusable.');
+  const slope = sxy / sxx, intercept = my - slope * mx;
+  let sse = 0;
+  for (let i = 0; i < n; i++) sse += (y[i] - (my + slope * (x[i] - mx))) ** 2;
+  const slopeSE = Math.sqrt(Math.max(0, sse / (n - 2) / sxx));
+  const r2 = syy > 0 ? Math.max(0, Math.min(1, 1 - sse / syy)) : null;
+  if (![slope, intercept, slopeSE].every(finite)) throw new Error('Regression overflow; rescale the input.');
+  return { n, slope: cleanZero(slope), intercept: cleanZero(intercept), r2, slopeSE,
+    xMean: mx, yMean: my, xMin: x.reduce((m, v) => Math.min(m, v), Infinity), xMax: x.reduce((m, v) => Math.max(m, v), -Infinity), sse };
+}
+
+// Lanczos approximation + continued-fraction incomplete beta for Student t.
+function logGamma(z) {
+  const p = [676.5203681218851, -1259.1392167224028, 771.32342877765313,
+    -176.61502916214059, 12.507343278686905, -0.13857109526572012,
+    9.984369578019572e-6, 1.5056327351493116e-7];
+  if (z < 0.5) return Math.log(Math.PI) - Math.log(Math.sin(Math.PI * z)) - logGamma(1 - z);
+  z--;
+  let x = 0.99999999999980993;
+  for (let i = 0; i < p.length; i++) x += p[i] / (z + i + 1);
+  const t = z + p.length - 0.5;
+  return 0.9189385332046727 + (z + 0.5) * Math.log(t) - t + Math.log(x);
+}
+function betaContinuedFraction(a, b, x) {
+  const min = 1e-300, eps = 3e-14;
+  const qab = a + b, qap = a + 1, qam = a - 1;
+  let c = 1, d = 1 - qab * x / qap;
+  if (Math.abs(d) < min) d = min;
+  d = 1 / d;
+  let h = d;
+  for (let m = 1; m <= 300; m++) {
+    const m2 = 2 * m;
+    let aa = m * (b - m) * x / ((qam + m2) * (a + m2));
+    d = 1 + aa * d; if (Math.abs(d) < min) d = min;
+    c = 1 + aa / c; if (Math.abs(c) < min) c = min;
+    d = 1 / d; h *= d * c;
+    aa = -(a + m) * (qab + m) * x / ((a + m2) * (qap + m2));
+    d = 1 + aa * d; if (Math.abs(d) < min) d = min;
+    c = 1 + aa / c; if (Math.abs(c) < min) c = min;
+    d = 1 / d;
+    const delta = d * c; h *= delta;
+    if (Math.abs(delta - 1) < eps) return h;
+  }
+  throw new Error('Student t computation did not converge.');
+}
+function regularizedBeta(x, a, b) {
+  if (x <= 0) return 0;
+  if (x >= 1) return 1;
+  const bt = Math.exp(logGamma(a + b) - logGamma(a) - logGamma(b) + a * Math.log(x) + b * Math.log1p(-x));
+  const r = x < (a + 1) / (a + b + 2)
+    ? bt * betaContinuedFraction(a, b, x) / a
+    : 1 - bt * betaContinuedFraction(b, a, 1 - x) / b;
+  return Math.max(0, Math.min(1, r));
+}
+function studentTCDF(t, df) {
+  if (!(df > 0) || !finite(df)) throw new Error('Student t degrees of freedom must be positive and finite.');
+  if (t === Infinity) return 1;
+  if (t === -Infinity) return 0;
+  if (!finite(t)) throw new Error('Student t value must be finite.');
+  if (t === 0) return 0.5;
+  const tail = 0.5 * regularizedBeta(df / (df + t * t), df / 2, 0.5);
+  return t > 0 ? 1 - tail : tail;
+}
+function studentTTwoSidedP(t, df) {
+  if (!(df > 0) || !finite(df)) throw new Error('Student t degrees of freedom must be positive and finite.');
+  if (Math.abs(t) === Infinity) return 0;
+  if (!finite(t)) throw new Error('Student t value must be finite.');
+  return regularizedBeta(df / (df + t * t), df / 2, 0.5);
+}
+function studentTQuantile(p, df) {
+  if (!(p > 0 && p < 1)) throw new Error('Quantile probability must be between 0 and 1.');
+  if (!(df > 0) || !finite(df)) throw new Error('Student t degrees of freedom must be positive and finite.');
+  if (p === 0.5) return 0;
+  if (p < 0.5) return -studentTQuantile(1 - p, df);
+  let lo = 0, hi = 1;
+  while (studentTCDF(hi, df) < p && hi < 1e16) hi *= 2;
+  if (studentTCDF(hi, df) < p) throw new Error('Student t quantile exceeds supported range.');
+  for (let i = 0; i < 100; i++) {
+    const mid = (lo + hi) / 2;
+    if (studentTCDF(mid, df) < p) lo = mid; else hi = mid;
+  }
+  return (lo + hi) / 2;
+}
+
+function positive(v, label) {
+  const n = numeric(v);
+  if (!(n > 0)) throw new Error(`${label} must be a positive finite number.`);
+  return n;
+}
+function strainConversion(unit, gauge) {
+  if (unit === 'strain') return (v) => v;
+  if (unit === 'percent') return (v) => v / 100;
+  if (unit === 'microstrain') return (v) => v / 1e6;
+  if (unit === 'mm') { const g = positive(gauge, 'Gauge length (mm)'); return (v) => v / g; }
+  throw new Error(`Unsupported strain unit: ${unit}.`);
+}
+function forceConversion(unit, area) {
+  if (unit === 'MPa') return (v) => v;
+  if (unit === 'GPa') return (v) => v * 1000;
+  if (unit === 'N' || unit === 'kN') {
+    const a = positive(area, 'Cross-sectional area (mm²)');
+    return (v) => v * (unit === 'kN' ? 1000 : 1) / a;
+  }
+  throw new Error(`Unsupported load/stress unit: ${unit}.`);
+}
+const ranges = (arr) => arr.reduce((a, v) => [Math.min(a[0], v), Math.max(a[1], v)], [Infinity, -Infinity]);
+
+/** Analyze one specimen's ordered instrument readings; fit limits are explicitly supplied. */
+function analyzeSpecimen(rows, config) {
+  if (!Array.isArray(rows) || !rows.length) throw new Error('No data rows were supplied.');
+  if (!config || typeof config !== 'object') throw new Error('An analysis configuration is required.');
+  const mode = config.mode;
+  if (!['tensile', 'thermal', 'creep'].includes(mode)) throw new Error('Choose tensile, thermal, or creep analysis.');
+  if (!config.columns || typeof config.columns.x !== 'string' || typeof config.columns.y !== 'string') {
+    throw new Error('Select the x and y data columns.');
+  }
+  if (config.columns.x === config.columns.y) throw new Error('Select different x and y columns.');
+  for (const col of [config.columns.x, config.columns.y]) {
+    if (!rows.some((row) => Object.hasOwn(row, col))) throw new Error(`Column not found: ${col}.`);
+  }
+  const min = numeric(config.fitMin), max = numeric(config.fitMax);
+  if (min === null || max === null || !(min < max)) throw new Error('Specify finite fit limits with minimum less than maximum.');
+  const warnings = [];
+  const calibration = {};
+  for (const key of ['xScale', 'xOffset', 'yScale', 'yOffset']) {
+    const defaultValue = key.endsWith('Scale') ? 1 : 0;
+    const value = config[key] === undefined || config[key] === null || config[key] === '' ? defaultValue : numeric(config[key]);
+    if (value === null || (key.endsWith('Scale') && value === 0)) throw new Error(`${key} must be finite${key.endsWith('Scale') ? ' and nonzero' : ''}.`);
+    calibration[key] = value;
+  }
+  if (calibration.xScale !== 1 || calibration.xOffset !== 0 || calibration.yScale !== 1 || calibration.yOffset !== 0) {
+    warnings.push('Affine channel calibration is applied in configured physical units before unit conversion: calibrated = raw × scale + offset. Verify factors, offsets and calibration traceability.');
+  }
+  let xconvert, yconvert, xLabel, yLabel;
+  if (mode === 'tensile') {
+    xconvert = strainConversion(config.xUnit || 'percent', config.gauge_mm);
+    const rawY = forceConversion(config.yUnit || 'N', config.area_mm2);
+    yconvert = rawY; xLabel = 'Engineering strain (%)'; yLabel = 'Engineering stress (MPa)';
+    if (config.xUnit === 'mm') warnings.push('Displacement-derived strain may include machine and grip compliance. Modulus requires an extensometer/DIC or compliance correction for material interpretation.');
+  } else if (mode === 'thermal') {
+    if (config.temperatureUnit && !['C', '°C'].includes(config.temperatureUnit)) throw new Error('Thermal temperature must be in °C.');
+    xconvert = (v) => v;
+    yconvert = strainConversion(config.strainUnit || 'microstrain', config.gauge_mm);
+    xLabel = 'Temperature (°C)'; yLabel = 'Strain (µε)';
+    warnings.push('CTE is the fitted effective slope over the selected temperature window. Verify the thermal branch, reference strain, equilibration and instrument drift.');
+  } else {
+    const tu = config.timeUnit || 's';
+    if (!['s', 'min', 'h'].includes(tu)) throw new Error(`Unsupported time unit: ${tu}.`);
+    xconvert = (v) => v / (tu === 's' ? 3600 : tu === 'min' ? 60 : 1);
+    yconvert = strainConversion(config.strainUnit || 'percent', config.gauge_mm);
+    xLabel = 'Elapsed time (h)'; yLabel = 'Engineering strain (%)';
+    if (config.stress_MPa !== undefined && config.stress_MPa !== null && config.stress_MPa !== '') positive(config.stress_MPa, 'Applied constant stress (MPa)');
+    warnings.push('The fitted creep rate describes only the selected time window. Confirm constant load/stress and a secondary creep regime; no lifetime extrapolation is performed.');
+  }
+  const points = [];
+  let rejected = 0;
+  for (let i = 0; i < rows.length; i++) {
+    const a = numeric(rows[i]?.[config.columns.x]), b = numeric(rows[i]?.[config.columns.y]);
+    if (a === null || b === null) { rejected++; continue; }
+    const x = xconvert(a * calibration.xScale + calibration.xOffset), y = yconvert(b * calibration.yScale + calibration.yOffset);
+    if (!finite(x) || !finite(y)) { rejected++; continue; }
+    points.push({ x, y, index: i });
+  }
+  if (points.length < 3) throw new Error(`Only ${points.length} usable numeric rows remain; at least 3 are required.`);
+  if (rejected) warnings.push(`${rejected} row(s) were excluded because a required value was blank, nonnumeric or nonfinite. No interpolation was performed.`);
+  const x = points.map((p) => p.x), y = points.map((p) => p.y);
+  let reversals = 0, up = 0, down = 0, duplicates = 0;
+  for (let i = 1; i < x.length; i++) {
+    const d = x[i] - x[i - 1];
+    if (d < 0) { reversals++; down++; }
+    if (d > 0) up++;
+    if (d === 0) duplicates++;
+  }
+  const [xmin, xmax] = ranges(x);
+  if (mode === 'creep' && reversals) throw new Error('Creep time decreases within the file. Split specimens or repair acquisition timestamps; records are never silently sorted.');
+  if (mode === 'creep' && xmin < 0) throw new Error('Creep elapsed time must not be negative.');
+  if (duplicates && mode === 'creep') warnings.push('Duplicate timestamps are present. Check acquisition records; regression retains these observations.');
+  if (mode === 'thermal' && up && down) warnings.push('Heating and cooling branches are mixed. Separate branches before interpreting a single fitted CTE.');
+  if (mode === 'tensile' && reversals) warnings.push('Strain reversals are present. Inspect unloading, grip slip or noise. Energy to UTS is unavailable when the path before UTS reverses.');
+  if (min < (mode === 'tensile' ? xmin * 100 : xmin) || max > (mode === 'tensile' ? xmax * 100 : xmax)) {
+    warnings.push('The requested fit window extends beyond observed data. The fit uses measured points only; no extrapolated points were added.');
+  }
+  // Tensile fit window is given in percent strain; other windows in °C or hours.
+  const fitPoints = points.filter((p) => {
+    const value = mode === 'tensile' ? p.x * 100 : p.x;
+    return value >= min && value <= max;
+  });
+  let regression = null;
+  try { regression = linearRegression(fitPoints.map((p) => p.x), fitPoints.map((p) => p.y)); }
+  catch (err) { warnings.push(`Fit unavailable: ${err.message}`); }
+  if (regression && regression.r2 !== null && regression.r2 < 0.95) warnings.push('Fit R² is below 0.95. Inspect curvature, noise, chosen window and specimen behavior before interpreting the slope.');
+  if (regression?.r2 === null) warnings.push('The selected fit window has no response variation; R² is undefined.');
+  const metrics = {};
+  if (mode === 'tensile') {
+    const uts = y.reduce((m, v) => Math.max(m, v), -Infinity), peak = y.indexOf(uts);
+    if (uts <= 0) warnings.push('The file has no positive tensile stress. Check load sign, units and tare before interpretation.');
+    let modulus = regression?.slope ?? null;
+    if (modulus !== null && modulus <= 0) { warnings.push('The fitted tensile modulus is not positive and is withheld. Check sign, units and fit window.'); modulus = null; }
+    let energy = 0;
+    for (let i = 1; i <= peak; i++) {
+      if (x[i] < x[i - 1] || points[i].index !== points[i - 1].index + 1) { energy = null; break; }
+      energy += (y[i] + y[i - 1]) * (x[i] - x[i - 1]) / 2;
+    }
+    if (peak === 0) { energy = null; warnings.push('Peak stress occurs at the first usable row; the loading curve before peak is missing.'); }
+    else if (energy === null) warnings.push('Energy to UTS is withheld because the pre-peak path reverses or contains excluded-row gaps.');
+    if (x[0] > 0 && energy !== null) warnings.push('Energy to UTS integrates the recorded loading segment only; a missing zero-strain origin is not extrapolated.');
+    if (peak === y.length - 1) warnings.push('Peak stress occurs at the final row. UTS is the observed maximum; specimen failure may not have been captured.');
+    if (fitPoints.some((p) => p.index > points[peak].index)) warnings.push('The modulus fit includes observations after observed UTS. Restrict the fit to the initial loading segment.');
+    Object.assign(metrics, { modulus_GPa: modulus === null ? null : safe(modulus / 1000),
+      uts_MPa: safe(uts), strainAtUTS_pct: safe(x[peak] * 100), energyToUTS_MJ_m3: safe(energy),
+      fitR2: regression?.r2 ?? null, modulusSE_GPa: modulus === null ? null : safe(regression.slopeSE / 1000) });
+  } else if (mode === 'thermal') {
+    Object.assign(metrics, { cte_ppm_K: regression ? safe(regression.slope * 1e6) : null,
+      fitR2: regression?.r2 ?? null, cteSE_ppm_K: regression ? safe(regression.slopeSE * 1e6) : null });
+  } else {
+    Object.assign(metrics, { duration_h: safe(x.at(-1) - x[0]), initialStrain_pct: safe(y[0] * 100), finalStrain_pct: safe(y.at(-1) * 100),
+      creepIncrement_pct: safe((y.at(-1) - y[0]) * 100), secondaryRate_pct_h: regression ? safe(regression.slope * 100) : null,
+      fitR2: regression?.r2 ?? null });
+    if (regression && regression.slope < 0) warnings.push('The fitted creep rate is negative. Check recovery/unloading, drift and the selected window.');
+    const stress = numeric(config.stress_MPa);
+    if (stress > 0) metrics.compliance_1_MPa = safe(y.at(-1) / stress);
+  }
+  const xDisplay = (v) => mode === 'tensile' ? v * 100 : v;
+  const yDisplay = (v) => mode === 'thermal' ? v * 1e6 : mode === 'creep' ? v * 100 : v;
+  const fit = regression ? {
+    x: [regression.xMin, regression.xMax].map(xDisplay),
+    y: [regression.xMin, regression.xMax].map((v) => yDisplay(regression.yMean + regression.slope * (v - regression.xMean))),
+  } : null;
+  return { id: String(config.id || 'Specimen'), mode, group: String(config.group || 'Ungrouped'),
+    angle: config.angle ?? null, exposure: config.exposure ?? null, metrics,
+    curve: { x: x.map(xDisplay), y: y.map(yDisplay), xLabel, yLabel }, fit,
+    warnings: unique(warnings), counts: { input: rows.length, used: points.length, rejected, fit: fitPoints.length },
+    config: JSON.parse(JSON.stringify(config)), engineVersion: ENGINE_VERSION };
+}
+
+/** Confidence intervals use specimens as independent units, never sensor rows. */
+function summarizeGroups(results, metricKey) {
+  if (!Array.isArray(results)) throw new Error('Results must be an array.');
+  const buckets = new Map();
+  for (const result of results) {
+    const value = result.metrics?.[metricKey];
+    if (!finite(value)) continue;
+    const group = String(result.group || 'Ungrouped');
+    if (!buckets.has(group)) buckets.set(group, []);
+    buckets.get(group).push(value);
+  }
+  return [...buckets].map(([group, values]) => {
+    const n = values.length, mean = meanOf(values);
+    const sd = n > 1 ? Math.sqrt(values.reduce((s, v) => s + (v - mean) ** 2, 0) / (n - 1)) : null;
+    const se = sd === null ? null : sd / Math.sqrt(n);
+    const margin = se === null ? null : studentTQuantile(0.975, n - 1) * se;
+    return { group, n, mean: safe(mean), sd: safe(sd), se: safe(se),
+      ciLow: margin === null ? null : safe(mean - margin), ciHigh: margin === null ? null : safe(mean + margin), values,
+      ciLevel: 0.95, unitOfReplication: 'specimen' };
+  });
+}
+
+/** Pairwise Welch t tests with Holm family-wise multiplicity correction. */
+function compareGroups(results, metricKey) {
+  const groups = summarizeGroups(results, metricKey).filter((g) => g.n >= 2 && g.sd !== null);
+  const tests = [];
+  for (let i = 0; i < groups.length; i++) for (let j = i + 1; j < groups.length; j++) {
+    const a = groups[i], b = groups[j];
+    const va = a.sd ** 2 / a.n, vb = b.sd ** 2 / b.n;
+    const se2 = va + vb;
+    // Two zero-variance groups do not support a Welch test or an estimated df.
+    if (!(se2 > 0) || !finite(se2)) continue;
+    const se = Math.sqrt(se2), difference = a.mean - b.mean;
+    const df = se2 ** 2 / (va ** 2 / (a.n - 1) + vb ** 2 / (b.n - 1));
+    const t = difference / se, p = studentTTwoSidedP(t, df);
+    const margin = studentTQuantile(0.975, df) * se;
+    tests.push({ a: a.group, b: b.group, nA: a.n, nB: b.n,
+      difference: safe(difference), t: safe(t), df: safe(df), p: safe(p), pAdjusted: null,
+      ciLow: safe(difference - margin), ciHigh: safe(difference + margin),
+      ciLevel: 0.95, ciAdjustment: 'none (pointwise)', pAdjustment: 'Holm', direction: 'a - b' });
+  }
+  const order = tests.map((test, index) => ({ index, p: test.p })).sort((a, b) => a.p - b.p);
+  let previous = 0;
+  for (let i = 0; i < order.length; i++) {
+    previous = Math.max(previous, Math.min(1, (order.length - i) * order[i].p));
+    tests[order[i].index].pAdjusted = previous;
+  }
+  return tests;
+}
+
+return {parseCSV,analyzeSpecimen,summarizeGroups,compareGroups,ENGINE_VERSION,linearRegression};
+})();
+const {createDemo}=(()=>{
+/** Deterministic synthetic fixtures. These are NOT experimental or published data. */
+function random(seed) {
+  let s = seed >>> 0;
+  return () => { s = (1664525 * s + 1013904223) >>> 0; return s / 4294967296; };
+}
+
+const provenance = {
+  kind: 'synthetic',
+  description: 'Deterministic software demonstration; not a measurement or a reconstruction of any publication.',
+  generatorVersion: '1.0.0',
+};
+const fixed = n => Number(n).toFixed(8);
+
+function createDemo(mode = 'tensile') {
+  if (!['tensile', 'thermal', 'creep'].includes(mode)) throw new Error(`Unknown demo mode: ${mode}`);
+  const files = [];
+  for (const [angleIndex, angle] of [35, 45, 55].entries()) {
+    const conditions = mode === 'tensile' ? [0, 10] : [0];
+    const replicates = mode === 'tensile' ? 3 : 2;
+    for (const exposure of conditions) {
+      for (let replicate = 1; replicate <= replicates; replicate++) {
+        const seed = 20261209 + angle * 127 + exposure * 23 + replicate * 991 + mode.length;
+        const rng = random(seed);
+        const id = `${mode}-${angle}-${exposure}-r${replicate}`;
+        const config = {
+          id, mode, group: mode === 'tensile' ? `${angle} deg / ${exposure} cycles` : `${angle} deg`,
+          angle, exposure: mode === 'tensile' ? exposure : null,
+          provenance: {...provenance, seed},
+        };
+        let text;
+        if (mode === 'tensile') {
+          const E = [6100, 4300, 2900][angleIndex] * (1 + (rng() - .5) * .11) * (exposure ? .83 : 1);
+          Object.assign(config, {columns: {x: 'strain_pct', y: 'load_N'}, xUnit: 'percent', yUnit: 'N', area_mm2: 12, gauge_mm: 50, fitMin: .05, fitMax: .25});
+          const lines = ['strain_pct,load_N'];
+          for (let i = 0; i <= 160; i++) {
+            const pct = i * .025;
+            const eps = pct / 100;
+            const knee = .0045;
+            let stress = eps <= knee ? E * eps : E * knee + E * .36 * (eps - knee);
+            if (eps > .029) stress -= E * 2.0 * (eps - .029);
+            stress = Math.max(0, stress + (rng() - .5) * .16);
+            if (i === 0) stress = 0;
+            lines.push(`${fixed(pct)},${fixed(stress * config.area_mm2)}`);
+          }
+          text = lines.join('\n') + '\n';
+        } else if (mode === 'thermal') {
+          const cte = [-1.6, 2.7, 7.2][angleIndex] + (rng() - .5) * .45;
+          const offset = (rng() - .5) * 20;
+          Object.assign(config, {columns: {x: 'temperature_C', y: 'strain_microstrain'}, strainUnit: 'microstrain', fitMin: 20, fitMax: 100});
+          const lines = ['temperature_C,strain_microstrain'];
+          for (let i = 0; i <= 100; i++) {
+            const temperature = 20 + i;
+            const strain = offset + cte * (temperature - 20) + (rng() - .5) * 1.6;
+            lines.push(`${fixed(temperature)},${fixed(strain)}`);
+          }
+          text = lines.join('\n') + '\n';
+        } else {
+          const initial = [.36, .48, .63][angleIndex] * (1 + (rng() - .5) * .06);
+          const primary = [.015, .025, .04][angleIndex];
+          const ratePctPerHour = [.0007, .0014, .0026][angleIndex] * (1 + (rng() - .5) * .08);
+          Object.assign(config, {columns: {x: 'time_s', y: 'strain_microstrain'}, timeUnit: 's', strainUnit: 'microstrain', stress_MPa: 30, fitMin: 4, fitMax: 24});
+          const lines = ['time_s,strain_microstrain'];
+          for (let i = 0; i <= 96; i++) {
+            const hours = i * .25;
+            const strainPct = initial + primary * Math.log1p(hours * 2) + ratePctPerHour * hours + (rng() - .5) * .0001;
+            lines.push(`${fixed(hours * 3600)},${fixed(strainPct * 10000)}`);
+          }
+          text = lines.join('\n') + '\n';
+        }
+        files.push({filename: `${id}.csv`, text, config});
+      }
+    }
+  }
+  return files;
+}
+
+return {createDemo};
+})();
+const {inspectInstrumentCSV}=(()=>{
+/**
+ * BraidLab generic instrument-text importer v1.1.0.
+ * Handles tested delimited-text patterns, not proprietary instrument formats.
+ * Suggestions require manual review; specimen geometry is never inferred.
+ */
+
+const MAX_HEADER_RECORDS = 100;
+const MAX_LABEL_LENGTH = 512;
+const normalized = (s) => s.normalize('NFKC').toLowerCase().replace(/[μµ]/g, 'u').replace(/[εϵ]/g, 'e');
+const keyOf = (s) => normalized(s).replace(/[^a-z0-9]/g, '');
+const NUMBER = /^[+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?$/i;
+const ALIASES = {
+  strain: ['strain', 'engineeringstrain', 'axialstrain', 'tensilestrain', 'longitudinalstrain', 'extensometerstrain', 'axialengineeringstrain'],
+  extension: ['extension', 'displacement', 'elongation', 'crossheaddisplacement', 'crossheadextension', 'axialextension', 'actuatordisplacement'],
+  force: ['force', 'load', 'tensileforce', 'axialforce', 'tensileload', 'axialload', 'loadcellforce'],
+  stress: ['stress', 'engineeringstress', 'axialstress', 'tensilestress'],
+  temperature: ['temperature', 'temp', 'specimentemperature', 'sampletemperature', 'chambertemperature'],
+  time: ['time', 'elapsedtime', 'testtime', 'duration', 'elapsed'],
+};
+const ALIAS_MAP = new Map(Object.entries(ALIASES).flatMap(([kind, names]) => names.map((name) => [name, kind])));
+
+/** Logical records retain physical line positions and quoted embedded newlines. */
+function logicalRecords(text) {
+  const records = [];
+  let start = 0, startLine = 1, line = 1, quoted = false, fieldStarted = false, closedQuote = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === '"') {
+      if (quoted) {
+        if (text[i + 1] === '"') i++;
+        else { quoted = false; closedQuote = true; }
+      } else {
+        if (fieldStarted || closedQuote) throw new Error(`Invalid delimited text: quote inside an unquoted field at physical line ${line}.`);
+        quoted = true; fieldStarted = true;
+      }
+    } else if (c === '\r' || c === '\n') {
+      const width = c === '\r' && text[i + 1] === '\n' ? 2 : 1;
+      if (!quoted) {
+        records.push({ text: text.slice(start, i), line: startLine });
+        start = i + width;
+        startLine = line + 1;
+        fieldStarted = false; closedQuote = false;
+      }
+      line++;
+      if (width === 2) i++;
+    } else if (!quoted) {
+      if (c === ',' || c === '\t' || c === ';') { fieldStarted = false; closedQuote = false; }
+      else {
+        if (closedQuote) throw new Error(`Invalid delimited text: unexpected character after a closing quote at physical line ${line}.`);
+        fieldStarted = true;
+      }
+    }
+  }
+  if (quoted) throw new Error('Invalid delimited text: unclosed quoted field.');
+  if (start < text.length) records.push({ text: text.slice(start), line: startLine });
+  return records;
+}
+
+function unitInfo(value) {
+  let raw = String(value).trim();
+  if (!raw || raw.length > 64) return { unit: null, kind: null, unknown: true, raw };
+  if ((raw[0] === '(' && raw.at(-1) === ')') || (raw[0] === '[' && raw.at(-1) === ']')) raw = raw.slice(1, -1).trim();
+  if (/[()[\]]/.test(raw)) return { unit: null, kind: null, unknown: true, raw };
+  const u = normalized(raw).replace(/\s+/g, '');
+  const values = new Map([
+    ['n', ['N', 'force']], ['kn', ['kN', 'force']],
+    ['mpa', ['MPa', 'stress']], ['gpa', ['GPa', 'stress']],
+    ['mm', ['mm', 'extension']],
+    ['%', ['percent', 'strain']], ['percent', ['percent', 'strain']], ['pct', ['percent', 'strain']],
+    ['1', ['strain', 'strain']], ['-', ['strain', 'strain']], ['strain', ['strain', 'strain']],
+    ['dimensionless', ['strain', 'strain']], ['mm/mm', ['strain', 'strain']], ['m/m', ['strain', 'strain']],
+    ['microstrain', ['microstrain', 'strain']], ['ustrain', ['microstrain', 'strain']],
+    ['ue', ['microstrain', 'strain']], ['microepsilon', ['microstrain', 'strain']],
+    ['c', ['C', 'temperature']], ['°c', ['C', 'temperature']], ['degc', ['C', 'temperature']], ['celsius', ['C', 'temperature']],
+    ['s', ['s', 'time']], ['sec', ['s', 'time']], ['second', ['s', 'time']], ['seconds', ['s', 'time']],
+    ['min', ['min', 'time']], ['minute', ['min', 'time']], ['minutes', ['min', 'time']],
+    ['h', ['h', 'time']], ['hr', ['h', 'time']], ['hour', ['h', 'time']], ['hours', ['h', 'time']],
+    ['v', ['V', 'voltage']], ['mv', ['mV', 'voltage']], ['volt', ['V', 'voltage']], ['volts', ['V', 'voltage']],
+  ]);
+  const match = values.get(u);
+  return match ? { unit: match[0], kind: match[1], unknown: false, raw } : { unit: null, kind: null, unknown: true, raw };
+}
+
+function inspectHeader(label) {
+  if (label.length > MAX_LABEL_LENGTH) return { label, quantity: null, units: [], issue: 'Header exceeds the inference length limit.' };
+  const units = [];
+  // Bracketed suffixes are explicit annotations. Unknown or conflicting annotations remain unresolved.
+  let base = label.replace(/\([^)]*\)|\[[^\]]*\]/g, (annotation) => { units.push(unitInfo(annotation)); return ' '; }).trim();
+  if (/[()[\]]/.test(base)) return { label, quantity: null, units, issue: 'Malformed unit annotation.' };
+  let quantity = ALIAS_MAP.get(keyOf(base)) || null;
+  if (!quantity) {
+    // Unit suffixes after underscore or whitespace are recognized only when the remaining semantic name is exact.
+    const match = /^(.*?)(?:_|\s+)([^_\s]+)$/.exec(base);
+    if (match && ALIAS_MAP.has(keyOf(match[1]))) {
+      quantity = ALIAS_MAP.get(keyOf(match[1]));
+      units.push(unitInfo(match[2])); base = match[1];
+    }
+  }
+  return { label, quantity, units, issue: null };
+}
+function quote(value, delimiter) {
+  return /["\r\n]/.test(value) || value.includes(delimiter) ? `"${value.replace(/"/g, '""')}"` : value;
+}
+function cellsOf(record, delimiter, width) {
+  const synthetic = Array.from({ length: width }, (_, i) => `column_${i}`).join(delimiter);
+  const parsed = parseCSV(`${synthetic}\n${record}`);
+  if (!parsed.rows.length) return null;
+  return parsed.headers.map((h) => parsed.rows[0][h]);
+}
+function isUnitsRow(cells) {
+  if (!cells) return false;
+  const nonempty = cells.map((s) => s.trim()).filter(Boolean);
+  if (!nonempty.length || nonempty.every((s) => NUMBER.test(s))) return false;
+  // Bare '-', or a numeric measurement row containing one literal '1', is not evidence of units.
+  if (!nonempty.some((s) => /[a-zA-Zμµεϵ%°()[\]]/.test(s))) return false;
+  if (!nonempty.some((s) => !unitInfo(s).unknown || /^[([][^\r\n]*[)\]]$/.test(s))) return false;
+  const allUnitLike = nonempty.every((s) => s.length <= 64 && !NUMBER.test(s) &&
+    (!unitInfo(s).unknown || /^[([][^\r\n]*[)\]]$/.test(s) || /^[a-zA-Zμµεϵ°%/]+$/.test(s)));
+  return allUnitLike;
+}
+function candidateScore(headers, mode) {
+  const infos = headers.map(inspectHeader);
+  const quantities = new Set(infos.map((h) => h.quantity));
+  const hasX = mode === 'tensile' ? quantities.has('strain') || quantities.has('extension') : quantities.has(mode === 'thermal' ? 'temperature' : 'time');
+  const hasY = mode === 'tensile' ? quantities.has('stress') || quantities.has('force') : quantities.has('strain') || quantities.has('extension');
+  const known = infos.filter((h) => h.quantity).length;
+  return (hasX ? 50 : 0) + (hasY ? 50 : 0) + known + Math.min(headers.length, 10) / 100;
+}
+function chooseAxis(infos, priorities, axis, warnings) {
+  for (const quantity of priorities) {
+    const choices = infos.filter((h) => h.quantity === quantity && !h.units.some((u) => u.kind === 'voltage'));
+    if (choices.length === 1) return choices[0];
+    if (choices.length > 1) {
+      warnings.push(`Ambiguous ${axis} channel: multiple ${quantity} columns (${choices.map((h) => h.label).join(', ')}). Select manually.`);
+      return null;
+    }
+  }
+  warnings.push(`No unambiguous ${axis} channel was identified from semantic headers. Select manually; raw voltage channels are never assigned physical quantities.`);
+  return null;
+}
+function resolvedUnit(info, expected, warnings) {
+  if (!info) return null;
+  if (info.issue) { warnings.push(`${info.label}: ${info.issue}`); return null; }
+  if (!info.units.length) { warnings.push(`${info.label}: units are unresolved. Confirm the physical units manually.`); return null; }
+  if (info.units.some((u) => u.unknown)) {
+    warnings.push(`${info.label}: unrecognized or malformed unit annotation. No unit was inferred.`); return null;
+  }
+  const distinct = [...new Set(info.units.map((u) => u.unit))];
+  if (distinct.length !== 1 || info.units.some((u) => u.kind !== expected)) {
+    warnings.push(`${info.label}: conflicting or incompatible units. No unit was inferred.`); return null;
+  }
+  return distinct[0];
+}
+function normalizeDecimalCommas(rows, headers, delimiter, warnings) {
+  let changed = 0, ambiguous = 0;
+  const converted = rows.map((row) => Object.fromEntries(headers.map((header) => {
+    const raw = row[header], s = raw.trim();
+    const m = /^([+-]?\d+),(\d+)([eE][+-]?\d+)?$/.exec(s);
+    if (!m) return [header, raw];
+    const integer = m[1].replace(/^[+-]/, '');
+    // 1,234 could be 1.234 or a thousands grouping. Retain it instead of guessing.
+    const unambiguous = m[2].length !== 3 || /^0+$/.test(integer) || Boolean(m[3]);
+    if (delimiter !== ',' && unambiguous) { changed++; return [header, s.replace(',', '.')]; }
+    ambiguous++;
+    return [header, raw];
+  })));
+  if (changed) warnings.push(`Normalized ${changed} unambiguous decimal-comma numeric cell(s) to decimal points in ${delimiter === '\t' ? 'tab' : 'semicolon'}-delimited data.`);
+  if (ambiguous) warnings.push(`${ambiguous} comma-form numeric cell(s) remain unchanged because the delimiter or decimal/thousands interpretation is ambiguous. Review before analysis.`);
+  return converted;
+}
+
+/**
+ * Inspect one specimen file. headerLine and unitsRow are 1-based physical lines.
+ * configPatch contains only semantic mappings and explicitly recognized units;
+ * area, gauge, calibration, fit windows and specimen identity remain user inputs.
+ */
+function inspectInstrumentCSV(text, mode = 'tensile') {
+  if (typeof text !== 'string') throw new TypeError('Instrument input must be text.');
+  if (!['tensile', 'thermal', 'creep'].includes(mode)) throw new Error('Choose tensile, thermal, or creep inspection.');
+  text = text.replace(/^\uFEFF/, '');
+  const records = logicalRecords(text);
+  if (!records.some((r) => r.text.trim())) throw new Error('Instrument file is empty.');
+  let selected = null;
+  const limit = Math.min(MAX_HEADER_RECORDS, records.length);
+  for (let i = 0; i < limit; i++) {
+    const record = records[i];
+    if (!record.text.trim()) continue;
+    let parsed;
+    try { parsed = parseCSV(record.text); } catch { continue; }
+    if (parsed.headers.length < 2 || parsed.headers.length > 256) continue;
+    if (parsed.headers.every((h) => NUMBER.test(h))) continue;
+    const score = candidateScore(parsed.headers, mode);
+    // Earliest record wins equal scores. Never scan beyond the first 100 logical records.
+    if (!selected || score > selected.score) selected = { i, score, parsed };
+  }
+  if (!selected) throw new Error('No usable delimited header was found in the first 100 logical records. Check delimiters, quotes and unique column names.');
+  const { i: headerIndex, parsed: header } = selected;
+  const warnings = ['Import suggestions require review. Confirm column mappings, units, calibration and specimen geometry before analysis.'];
+  let next = headerIndex + 1;
+  while (next < records.length && !records[next].text.trim()) next++;
+  let unitIndex = null, unitCells = null;
+  if (next < records.length) {
+    // A malformed-width next record is an error, not a footer or unit row to discard.
+    const cells = cellsOf(records[next].text, header.delimiter, header.headers.length);
+    if (isUnitsRow(cells)) { unitIndex = next; unitCells = cells; }
+  }
+  const infos = header.headers.map(inspectHeader);
+  const headers = header.headers.map((name, index) => {
+    if (unitCells?.[index]?.trim()) {
+      const raw = unitCells[index].trim();
+      infos[index].units.push(unitInfo(raw));
+      // Retain the original header, adding the separate unit annotation when needed.
+      const suffix = raw.replace(/^\((.*)\)$/, '$1').replace(/^\[(.*)\]$/, '$1');
+      if (!inspectHeader(name).units.length) return `${name} (${suffix})`;
+    }
+    return name;
+  });
+  if (new Set(headers).size !== headers.length) throw new Error('Unit annotations create duplicate column names; rename the source columns explicitly.');
+  infos.forEach((info, index) => { info.label = headers[index]; });
+  const body = records.slice(headerIndex + 1).filter((_, offset) => headerIndex + 1 + offset !== unitIndex).map((r) => r.text);
+  const parsed = parseCSV([headers.map((h) => quote(h, header.delimiter)).join(header.delimiter), ...body].join('\n'));
+  if (!parsed.rows.length) throw new Error('No measurement records remain after the header and optional units row.');
+  const rows = normalizeDecimalCommas(parsed.rows, headers, header.delimiter, warnings);
+  if (headerIndex > 0) warnings.push(`Skipped ${headerIndex} preamble logical record(s); data header starts at physical line ${records[headerIndex].line}.`);
+  if (unitIndex !== null) warnings.push(`Read a separate units row at physical line ${records[unitIndex].line}.`);
+  for (const info of infos) if (info.issue) warnings.push(`${info.label}: ${info.issue}`);
+  const configPatch = { columns: {} };
+  const x = chooseAxis(infos, mode === 'tensile' ? ['strain', 'extension'] : [mode === 'thermal' ? 'temperature' : 'time'], 'x', warnings);
+  const y = chooseAxis(infos, mode === 'tensile' ? ['stress', 'force'] : ['strain', 'extension'], 'y', warnings);
+  let xu = null, yu = null;
+  if (x) {
+    configPatch.columns.x = x.label;
+    xu = resolvedUnit(x, x.quantity, warnings);
+    if (xu) {
+      if (mode === 'tensile') configPatch.xUnit = xu;
+      else if (mode === 'thermal') configPatch.temperatureUnit = xu;
+      else configPatch.timeUnit = xu;
+    }
+  }
+  if (y) {
+    configPatch.columns.y = y.label;
+    yu = resolvedUnit(y, y.quantity, warnings);
+    if (yu) configPatch[mode === 'tensile' ? 'yUnit' : 'strainUnit'] = yu;
+  }
+  if (x?.quantity === 'extension' || y?.quantity === 'extension') warnings.push('Displacement-to-strain conversion requires an explicitly supplied gauge length and compliance assessment.');
+  if (mode === 'tensile' && y?.quantity === 'force') warnings.push('Force-to-stress conversion requires an explicitly supplied original cross-sectional area.');
+  if (!Object.keys(configPatch.columns).length) delete configPatch.columns;
+  const confidence = x && y && xu && yu ? 'high' : x && y ? 'medium' : 'low';
+  return { headers, rows, delimiter: header.delimiter, configPatch, warnings: [...new Set(warnings)],
+    detected: { headerLine: records[headerIndex].line, unitsRow: unitIndex === null ? null : records[unitIndex].line,
+      profile: unitIndex !== null ? 'generic-unit-row' : headerIndex > 0 ? 'generic-preamble' : 'generic-delimited',
+      confidence, needsReview: true } };
+}
+
+return {inspectInstrumentCSV};
+})();
+const {fitCalibration,propagateTensileUncertainty,retentionByAngle}=(()=>{
+/** BraidLab metrology v1.1.0 — calibration, first-order uncertainty and matched-angle retention.
+ * All uncertainty budgets are operator-supplied relative STANDARD uncertainties (one sigma).
+ * This module does not infer sensor specifications or claim GUM/ASTM certification.
+ */
+
+const METROLOGY_VERSION = '1.1.0';
+const finite = Number.isFinite;
+function numeric(value) {
+  if (typeof value === 'number') return finite(value) ? value : null;
+  if (typeof value !== 'string' || !value.trim()) return null;
+  const s = value.trim();
+  if (!/^[+-]?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?$/.test(s)) return null;
+  const n = Number(s);
+  return finite(n) ? n : null;
+}
+const cleanLabel = value => typeof value === 'string' ? value.trim() : '';
+// Exposure identifiers can be textual labels or finite acquisition metadata such as 0/10 cycles.
+const exposureLabel = value => typeof value === 'string' ? value.trim() : typeof value === 'number' && finite(value) ? String(value) : '';
+const normalizedExposure = value => exposureLabel(value).replace(/\s+/g, ' ').toLowerCase();
+
+/** OLS calibration with intercept: reference physical value = raw channel × gain + offset.
+ * Missing, blank and malformed pairs are excluded with an explicit warning; at least three
+ * valid pairs with distinct raw values must remain. ResidualSD uses n−2 degrees of freedom.
+ */
+function fitCalibration(rows, options = {}) {
+  if (!Array.isArray(rows) || !rows.length) throw new Error('Calibration requires paired reference readings.');
+  const {rawColumn, referenceColumn} = options;
+  if (typeof rawColumn !== 'string' || !rawColumn.trim() || typeof referenceColumn !== 'string' || !referenceColumn.trim()) {
+    throw new Error('Select both raw and reference calibration columns.');
+  }
+  if (rawColumn === referenceColumn) throw new Error('Raw and reference calibration columns must be different.');
+  for (const key of [rawColumn, referenceColumn]) {
+    if (!rows.some(row => row && typeof row === 'object' && Object.hasOwn(row, key))) throw new Error(`Calibration column not found: ${key}.`);
+  }
+  const x = [], y = [];
+  let rejected = 0;
+  for (const row of rows) {
+    const raw = numeric(row?.[rawColumn]), ref = numeric(row?.[referenceColumn]);
+    if (raw === null || ref === null) { rejected++; continue; }
+    x.push(raw); y.push(ref);
+  }
+  if (x.length < 3) throw new Error('Calibration needs at least three valid paired readings.');
+  const fit = linearRegression(x, y);
+  if (fit.slope === 0) throw new Error('Calibration gain is zero; the reference channel does not support a usable conversion.');
+  const residualSD = Math.sqrt(Math.max(0, fit.sse / (fit.n - 2)));
+  if (![fit.slope, fit.intercept, fit.slopeSE, residualSD].every(finite)) throw new Error('Calibration overflow; rescale the reference readings.');
+  const warnings = [
+    'Ordinary least squares treats the raw channel as exact and assumes independent, constant-variance reference residuals. This fit is not a complete calibration uncertainty budget.',
+    'Use independent reference readings spanning the intended measurement range. Check traceability, hysteresis, drift and lack of fit before applying the conversion.',
+    'Slope standard error and residual SD describe regression scatter; they exclude reference-standard uncertainty and raw-channel measurement error.'
+  ];
+  if (rejected) warnings.unshift(`${rejected} calibration row(s) were excluded because a required value was missing, blank, malformed or nonfinite. No zero substitution was used.`);
+  if (fit.r2 === null || fit.r2 < .99) warnings.push('Calibration R² is below 0.99 or undefined. Inspect residuals and the physical model; R² alone cannot validate calibration.');
+  if (fit.slope < 0) warnings.push('Calibration gain is negative. Confirm the physical sensor polarity before applying it.');
+  if (fit.n < 5) warnings.push('Fewer than five valid calibration readings remain; regression uncertainty is weakly estimated.');
+  return { gain: fit.slope, offset: fit.intercept, r2: fit.r2, slopeSE: fit.slopeSE,
+    residualSD, n: fit.n, input: rows.length, rejected,
+    rawMin: fit.xMin, rawMax: fit.xMax, referenceUnit: 'operator-defined', warnings };
+}
+
+/** Independent first-order RSS propagation for E = (signal / area)/(strain scale),
+ * with gauge-length uncertainty additionally included when strain = extension / gauge.
+ * signalRel_pct: stress/force CHANNEL GAIN only, never the geometric area uncertainty.
+ * strainRel_pct: strain/extension CHANNEL GAIN only, never the gauge uncertainty.
+ */
+function propagateTensileUncertainty(result, budget = {}) {
+  if (!budget || typeof budget !== 'object' || Array.isArray(budget)) throw new Error('Provide a relative standard uncertainty budget.');
+  const keys = ['signalRel_pct', 'areaRel_pct', 'gaugeRel_pct', 'strainRel_pct'];
+  const values = {}, unspecified = [];
+  for (const key of keys) {
+    if (!Object.hasOwn(budget, key) || budget[key] === undefined || budget[key] === null || budget[key] === '') {
+      values[key] = 0; unspecified.push(key);
+    } else {
+      const value = numeric(budget[key]);
+      if (value === null || value < 0) throw new Error(`${key} must be a nonnegative finite one-sigma relative uncertainty in percent.`);
+      values[key] = value;
+    }
+  }
+  const warnings = [
+    'Independent small-uncertainty, first-order propagation is assumed. Unknown covariance, calibration offset, nonlinearity, machine compliance and specimen/model bias are not included.',
+    'Channel budgets describe gain uncertainty only: do not include area in the signal budget or gauge length in the strain/extension budget. Review any shared calibration correlations.',
+    'Expanded uncertainty uses coverage factor k = 2. It is an approximate 95% interval only under suitable distribution and effective-degrees-of-freedom assumptions; no small-sample coverage guarantee is made.'
+  ];
+  if (unspecified.length) warnings.push(`Unspecified components were assigned zero, not measured as zero: ${unspecified.join(', ')}. Supply applicable one-sigma budgets before interpretation.`);
+  const modulus = result?.metrics?.modulus_GPa;
+  const response = { available: false, modulus_GPa: finite(modulus) ? modulus : null,
+    standardUncertainty_GPa: null, expandedUncertainty_GPa: null, coverageFactor: 2,
+    relativeCombined_pct: null, components: [], warnings };
+  if (result?.mode !== 'tensile' || !(finite(modulus) && modulus > 0)) {
+    warnings.push('A valid positive tensile modulus is required.');
+    return response;
+  }
+  const se = result?.metrics?.modulusSE_GPa;
+  if (!(finite(se) && se >= 0)) {
+    warnings.push('OLS modulus standard error is unavailable; regression uncertainty is not silently assumed zero.');
+    return response;
+  }
+  const {xUnit, yUnit} = result.config || {};
+  if (!['strain', 'percent', 'microstrain', 'mm'].includes(xUnit) || !['N', 'kN', 'MPa', 'GPa'].includes(yUnit)) {
+    warnings.push('Explicit recognized input units are required to select the applicable geometry components.');
+    return response;
+  }
+  const forceInput = yUnit === 'N' || yUnit === 'kN';
+  const extensionInput = xUnit === 'mm';
+  const fitRelative = se / modulus * 100;
+  if (!finite(fitRelative)) {
+    warnings.push('Relative regression uncertainty overflowed; the modulus is too small for stable propagation.');
+    return response;
+  }
+  response.components = [
+    {key:'fit', name:'OLS slope fit', relative_pct:fitRelative, included:true},
+    {key:'signalRel_pct', name:forceInput ? 'Force channel gain' : 'Stress channel gain', relative_pct:values.signalRel_pct, included:true},
+    {key:'areaRel_pct', name:'Original material cross-sectional area', relative_pct:values.areaRel_pct, included:forceInput},
+    {key:'gaugeRel_pct', name:'Gauge length', relative_pct:values.gaugeRel_pct, included:extensionInput},
+    {key:'strainRel_pct', name:extensionInput ? 'Extension channel gain' : 'Strain channel gain', relative_pct:values.strainRel_pct, included:true}
+  ];
+  const relative = Math.hypot(...response.components.filter(c => c.included).map(c => c.relative_pct));
+  const standard = modulus * relative / 100;
+  const expanded = 2 * standard;
+  if (![relative, standard, expanded].every(finite)) {
+    warnings.push('Uncertainty propagation overflowed; check magnitudes and units.');
+    return response;
+  }
+  if (values.areaRel_pct > 0 && !forceInput) warnings.push('Area uncertainty is excluded because the input channel is already stress. Include any embedded area uncertainty in the stress-channel budget only once.');
+  if (values.gaugeRel_pct > 0 && !extensionInput) warnings.push('Gauge-length uncertainty is excluded because the input channel is already strain. Include any embedded gauge uncertainty in the strain-channel budget only once.');
+  if (relative > 10) warnings.push('Combined relative standard uncertainty exceeds 10%; first-order propagation may be inadequate. Consider covariance-aware or Monte Carlo analysis.');
+  return {...response, available:true, standardUncertainty_GPa:standard, expandedUncertainty_GPa:expanded, relativeCombined_pct:relative};
+}
+
+/** Descriptive ratio of specimen means, matched by finite braid angle and exact
+ * normalized exposure within the same comparison series. Distinct group labels
+ * and explicit comparison-series labels are NEVER silently pooled.
+ * Returned means are specimen-level, not means of instrument rows.
+ */
+function retentionByAngle(results, metricKey, baselineExposure) {
+  if (!Array.isArray(results)) throw new Error('Retention analysis requires specimen results.');
+  if (!['modulus_GPa', 'uts_MPa'].includes(metricKey)) throw new Error('Retention ratios are supported only for positive tensile modulus or observed UTS.');
+  const baseline = normalizedExposure(baselineExposure);
+  if (!baseline) throw new Error('Choose an explicit nonempty baseline exposure label.');
+  const buckets = new Map();
+  for (const result of results) {
+    if (result?.mode !== 'tensile') continue;
+    const value = result?.metrics?.[metricKey];
+    if (!finite(value)) continue;
+    const angle = numeric(result.angle);
+    const group = cleanLabel(result.group) || 'Ungrouped';
+    const exposure = exposureLabel(result.exposure);
+    const normExposure = normalizedExposure(exposure);
+    const explicitSeries = cleanLabel(result?.config?.comparisonSeries);
+    const comparisonSeries = explicitSeries || 'Unspecified series';
+    const key = JSON.stringify([comparisonSeries, angle, normExposure, group]);
+    if (!buckets.has(key)) buckets.set(key, {comparisonSeries, hasUnspecifiedSeries:false, angle, exposure, normalizedExposure:normExposure, group, results:[]});
+    const bucket = buckets.get(key);
+    if (!explicitSeries) bucket.hasUnspecifiedSeries = true;
+    bucket.results.push(result);
+  }
+  const grouped = [...buckets.values()].map(b => {
+    // Use the established specimen-level summary implementation, with a temporary
+    // common label so this already-homogeneous bucket yields exactly one mean.
+    const [summary] = summarizeGroups(b.results.map(r=>({...r,group:'matched bucket'})), metricKey);
+    return {...b, summary};
+  });
+  const output = [];
+  for (const b of grouped) {
+    const warnings = ['Descriptive ratio of independent specimen means only. No ratio confidence interval, hypothesis test, pairing or causal effect is inferred.'];
+    const row = {available:false, retention_pct:null, ratioPct:null, deltaPct:null,
+      controlMean:null, mean:b.summary.mean, nControl:0, n:b.summary.n,
+      comparisonSeries:b.comparisonSeries, angle:b.angle, exposure:b.exposure, group:b.group, baselineExposure:String(baselineExposure).trim(), warnings};
+    if (b.hasUnspecifiedSeries) warnings.push('Comparison series is unspecified. Matching braid angle alone does not establish comparable fiber, resin, manufacturing batch or test conditions. Assign an explicit compatible comparison series before interpretation.');
+    if (b.angle === null) { warnings.push('Braid angle is missing or nonfinite; no automatic baseline matching was attempted.'); output.push(row); continue; }
+    if (!b.normalizedExposure) { warnings.push('Exposure label is missing; no baseline matching was attempted.'); output.push(row); continue; }
+    const controls = grouped.filter(c => c.comparisonSeries === b.comparisonSeries && c.angle === b.angle && c.normalizedExposure === baseline);
+    if (!controls.length) { warnings.push('No baseline group with the same comparison series, braid angle and selected exposure label was found.'); output.push(row); continue; }
+    if (controls.length > 1) { warnings.push('Multiple distinct baseline groups match this comparison series, angle and exposure. Resolve the comparison groups; they were not pooled.'); output.push(row); continue; }
+    if (controls[0].hasUnspecifiedSeries && !b.hasUnspecifiedSeries) warnings.push('The control comparison series was unspecified; verify fiber, resin, batch and test-condition comparability.');
+    const control = controls[0].summary;
+    row.controlMean = control.mean; row.nControl = control.n;
+    const scale = Math.max(1, Math.abs(row.mean), Math.abs(control.mean));
+    if (!(finite(control.mean) && control.mean > 0) || control.mean <= 1e-12 * scale) {
+      warnings.push('The matched baseline mean is nonpositive or too close to zero for a stable retention ratio.'); output.push(row); continue;
+    }
+    if (!(finite(row.mean) && row.mean > 0)) { warnings.push('The treatment mean must be positive for tensile-property retention.'); output.push(row); continue; }
+    const ratio = row.mean / control.mean * 100;
+    if (!finite(ratio)) { warnings.push('Retention ratio overflowed; check property magnitudes.'); output.push(row); continue; }
+    row.available=true; row.retention_pct=ratio; row.ratioPct=ratio; row.deltaPct=ratio-100;
+    if (b.normalizedExposure === baseline) warnings.push('This baseline row references its own mean; 100% is a descriptive identity, not independent evidence.');
+    if (row.n < 2 || row.nControl < 2) warnings.push('A treatment or control has fewer than two specimens; variability cannot be estimated for that group.');
+    output.push(row);
+  }
+  return output;
+}
+
+return {fitCalibration,propagateTensileUncertainty,retentionByAngle};
+})();
+const APP_VERSION='1.1.0';
+
+const $=id=>document.getElementById(id), escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const palette=['#087f82','#c8873d','#6189b8','#8874a6','#a7656c','#5d9980','#b09a4c','#526f91'];
+const modeNames={tensile:'Tensile response',thermal:'Thermal expansion',creep:'Creep behavior'};
+const metricDefs={tensile:[['modulus_GPa','Elastic modulus','GPa'],['uts_MPa','Observed UTS','MPa'],['strainAtUTS_pct','Strain at observed peak','%'],['energyToUTS_MJ_m3','Work to observed peak','MJ/m³']],thermal:[['cte_ppm_K','Effective CTE','µε/K'],['fitR2','Linear fit R²',''],['cteSE_ppm_K','CTE slope standard error','µε/K']],creep:[['duration_h','Observed duration','h'],['creepIncrement_pct','Observed creep increment','%'],['secondaryRate_pct_h','Selected-window strain rate','%/h'],['compliance_1_MPa','Final observed compliance','MPa⁻¹']]};
+let records=[],mode='tensile',selected=null,view='all',compareKey='modulus_GPa',busy=false;
+const fmt=(v,d=3)=>typeof v==='number'&&Number.isFinite(v)?(Math.abs(v)>0&&Math.abs(v)<.001?v.toExponential(2):v.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:Math.abs(v)<10?Math.min(2,d):0})):'—';
+const pFmt=v=>v===null||!Number.isFinite(v)?'unavailable':v<.0001?'<0.0001':v.toFixed(4);
+const active=()=>records.filter(r=>r.config.mode===mode), current=()=>records.find(r=>r.uid===selected), resultRecords=()=>active().filter(r=>r.result), results=()=>{const rr=resultRecords().filter(r=>!r.needsReview);const hashes=new Set(),duplicates=new Set();for(const r of rr){if(r.sha256){if(hashes.has(r.sha256))duplicates.add(r.sha256);hashes.add(r.sha256);}}return rr.some(r=>r.synthetic)&&rr.some(r=>!r.synthetic)?[]:rr.filter(r=>!duplicates.has(r.sha256)).map(r=>r.result);};
+function message(text,error=false){$('message').textContent=text;$('message').className='notice'+(error?' toast-error':'');}
+function quiet(){ $('message').className='notice hidden'; }
+function color(group){const gs=[...new Set(active().map(r=>r.config.group))];return palette[Math.max(0,gs.indexOf(group))%palette.length];}
+function compute(r){try{const c=r.config;if(c.mode==='tensile'&&(!c.xUnit||!c.yUnit))throw Error('Confirm strain and load/stress units before analysis.');if(c.mode!=='tensile'&&!c.strainUnit)throw Error('Confirm the strain unit before analysis.');if(c.mode==='creep'&&!c.timeUnit)throw Error('Confirm the time unit before analysis.');r.result=analyzeSpecimen(r.rows,c);r.uncertainty=c.mode==='tensile'&&c.uncertaintyBudget?propagateTensileUncertainty(r.result,c.uncertaintyBudget):null;r.error=null;}catch(e){r.result=null;r.uncertainty=null;r.error=e.message;}}
+function hashText(text,bytes){return crypto.subtle?crypto.subtle.digest('SHA-256',bytes||new TextEncoder().encode(text)).then(b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,'0')).join('')):Promise.resolve(null);}
+function defaults(headers,id){
+ const find=(re,fallback)=>headers.find(h=>re.test(h))||headers[fallback]||headers[0];
+ return {id,mode,group:'Imported specimens',comparisonSeries:'',angle:null,exposure:'Unspecified',columns:{x:find(mode==='thermal'?/temp/i:mode==='creep'?/time/i:/strain|extension|displacement/i,0),y:find(mode==='tensile'?/load|force|stress/i:/strain|extension|displacement/i,1)},area_mm2:null,gauge_mm:null,xScale:1,xOffset:0,yScale:1,yOffset:0,xUnit:'',yUnit:'',strainUnit:'',timeUnit:'',fitMin:mode==='thermal'?20:mode==='creep'?4:.05,fitMax:mode==='thermal'?100:mode==='creep'?24:.25};
+}
+async function addText(text,config,filename,synthetic=false,sourceBytes=null){
+ const data=synthetic?parseCSV(text):inspectInstrumentCSV(text,config.mode);if(!synthetic)config={...config,...data.configPatch,columns:{...config.columns,...data.configPatch?.columns}};if(data.rows.length>200000)throw Error('File exceeds 200,000 rows. Use the batch CLI for larger acquisitions.');
+ const sha256=await hashText(text,sourceBytes);if(!synthetic&&sha256&&records.some(r=>r.config.mode===config.mode&&r.sha256===sha256))throw Error('This exact file is already loaded in this experiment; duplicate imports cannot count as independent specimens.');let baseId=config.id,suffix=2;while(records.some(r=>r.config.mode===config.mode&&r.config.id===config.id))config.id=baseId+' ('+(suffix++)+')';const r={importInfo:synthetic?null:{detected:data.detected,warnings:data.warnings},uid:crypto.randomUUID(),filename,headers:data.headers,rows:data.rows,config,synthetic,sha256,importedAt:new Date().toISOString(),needsReview:!synthetic};compute(r);records.push(r);return r;
+}
+async function demo(){if(busy)return;busy=true;$('load-demo').disabled=true;try{
+ if(active().length&&!window.confirm('Replace the specimens in this experiment with a synthetic demonstration? Export your project first to keep current data.'))return;
+ checkpoint();const generated=createDemo(mode);records=records.filter(r=>r.config.mode!==mode);
+ for(const d of generated)await addText(d.text,{...d.config},d.filename,true);
+ selected=active()[0]?.uid;quiet();render();
+ }catch(e){message(e.message,true);}finally{busy=false;$('load-demo').disabled=false;}}
+function options(el,items,value){el.innerHTML=items.map(([v,t])=>`<option value="${escape(v)}">${escape(t)}</option>`).join('');el.value=value;}
+function renderForm(){const r=current();$('settings-form').querySelectorAll('input,select,button').forEach(el=>el.disabled=!r);if(!r)return;const c=r.config;
+ for(const [id,key]of [['comparison-series','comparisonSeries'],['specimen-id','id'],['group','group'],['angle','angle'],['exposure','exposure'],['area','area_mm2'],['gauge','gauge_mm'],['fit-min','fitMin'],['fit-max','fitMax'],['creep-stress','stress_MPa']])$(id).value=c[key]??'';
+ for(const [id,key,def]of [['x-scale','xScale',1],['x-offset','xOffset',0],['y-scale','yScale',1],['y-offset','yOffset',0]])$(id).value=c[key]??def;
+ for(const [id,key]of [['u-signal','signalRel_pct'],['u-area','areaRel_pct'],['u-gauge','gaugeRel_pct'],['u-strain','strainRel_pct']])$(id).value=c.uncertaintyBudget?.[key]??'';renderPresets();for(const axis of ['x','y'])options($(axis+'-column'),r.headers.map(h=>[h,h]),c.columns[axis]);
+ const strainOptions=[['','Choose a verified unit'],['strain','Dimensionless strain'],['percent','Percent (%)'],['microstrain','Microstrain (µε)'],['mm','Extension (mm)']];
+ if(mode==='tensile'){options($('x-unit'),strainOptions,c.xUnit);options($('y-unit'),[['','Choose a verified unit'],['N','Force (N)'],['kN','Force (kN)'],['MPa','Stress (MPa)'],['GPa','Stress (GPa)']],c.yUnit);}
+ if(mode==='thermal'){options($('x-unit'),[['C','Temperature (°C)']],'C');options($('y-unit'),strainOptions,c.strainUnit);}
+ if(mode==='creep'){options($('x-unit'),[['','Choose a verified unit'],['s','Seconds'],['min','Minutes'],['h','Hours']],c.timeUnit);options($('y-unit'),strainOptions,c.strainUnit);}
+ $('x-column-label').textContent=mode==='tensile'?'Strain / displacement':mode==='thermal'?'Temperature channel':'Time channel';$('y-column-label').textContent=mode==='tensile'?'Force / stress':'Strain / displacement';
+ $('x-unit-label').textContent=mode==='tensile'?'Strain input unit':mode==='thermal'?'Temperature unit':'Time input unit';$('y-unit-label').textContent=mode==='tensile'?'Load input unit':'Strain input unit';
+ $('fit-label').textContent=mode==='tensile'?'MODULUS FIT WINDOW · % STRAIN':mode==='thermal'?'CTE FIT WINDOW · °C':'RATE FIT WINDOW · HOURS';
+ $('fit-help').textContent=mode==='tensile'?'Choose the linear elastic region. The fit window is never silently optimized.':mode==='thermal'?'Use one heating or cooling branch and a physically justified linear interval.':'Select a physically justified interval. A fitted slope alone does not establish secondary creep.';
+ $('area').required=mode==='tensile'&&['N','kN'].includes(c.yUnit);$('gauge').required=(mode==='tensile'?c.xUnit:c.strainUnit)==='mm';$('uncertainty-settings').classList.toggle('hidden',mode!=='tensile');$('creep-stress-field').classList.toggle('hidden',mode!=='creep');$('tube-calculator').classList.toggle('hidden',mode!=='tensile');$('geometry-fields').classList.toggle('hidden',mode!=='tensile'&&c.strainUnit!=='mm');
+}
+function formConfig(){const r=current(),c={...r.config,columns:{x:$('x-column').value,y:$('y-column').value}};
+ c.id=$('specimen-id').value.trim();c.group=$('group').value.trim();if(!c.id||!c.group)throw Error('Specimen ID and group must not be empty.');
+ for(const [id,key]of [['angle','angle'],['area','area_mm2'],['gauge','gauge_mm'],['fit-min','fitMin'],['fit-max','fitMax'],['creep-stress','stress_MPa'],['x-scale','xScale'],['x-offset','xOffset'],['y-scale','yScale'],['y-offset','yOffset']])c[key]=$(id).value===''?null:Number($(id).value);
+ if(records.some(v=>v.uid!==r.uid&&v.config.mode===mode&&v.config.id===c.id))throw Error('Use a unique specimen ID within this experiment.');c.exposure=$('exposure').value.trim();c.comparisonSeries=$('comparison-series').value.trim();if(mode==='tensile'){c.xUnit=$('x-unit').value;c.yUnit=$('y-unit').value;}else{c.strainUnit=$('y-unit').value;if(mode==='creep')c.timeUnit=$('x-unit').value;else c.temperatureUnit='C';}c.uncertaintyBudget=null;if(mode==='tensile'){const budget={};for(const [id,key]of [['u-signal','signalRel_pct'],['u-area','areaRel_pct'],['u-gauge','gaugeRel_pct'],['u-strain','strainRel_pct']])if($(id).value!=='')budget[key]=Number($(id).value);if(Object.keys(budget).length)c.uncertaintyBudget=budget;}if(r.pendingCalibration)c.calibrationRecord=structuredClone(r.pendingCalibration);return c;
+}
+function applySetup(all=false){try{const c=formConfig();if(all&&!window.confirm(`Apply mapping, calibration, geometry, uncertainty and fit window to all ${active().length} specimens? IDs and groups stay unchanged.`))return;
+ const targets=all?active():[current()];const updates=targets.map(r=>{const item={...r,config:all?{...c,id:r.config.id,group:r.config.group,comparisonSeries:r.config.comparisonSeries,angle:r.config.angle,exposure:r.config.exposure}:c,needsReview:false};compute(item);return item;});const bad=updates.find(r=>r.error);if(bad)throw Error('No settings applied. '+bad.config.id+': '+bad.error);
+ checkpoint();const byId=new Map(updates.map(r=>[r.uid,r]));records=records.map(r=>byId.get(r.uid)||r);clearPending();quiet();render();
+ }catch(e){message(e.message,true);}}
+function render(){const rows=active();if(!rows.some(r=>r.uid===selected))selected=rows[0]?.uid||null;
+ document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));for(const m of Object.keys(modeNames))$('count-'+m).textContent=records.filter(r=>r.config.mode===m).length;
+ $('breadcrumb-mode').textContent=modeNames[mode];$('page-title').textContent=mode==='tensile'?'Understand every specimen.':mode==='thermal'?'Measure dimensional stability.':'See the effect of time.';
+ $('page-description').textContent=mode==='tensile'?'Turn load and strain measurements into traceable material properties.':mode==='thermal'?'Quantify effective thermal expansion within an explicit temperature window.':'Separate observed deformation from assumptions about long-term behavior.';
+ $('demo-notice').classList.toggle('hidden',!rows.some(r=>r.synthetic));
+ $('specimen-list').innerHTML=rows.length?rows.map(r=>`<button class="specimen-card ${r.uid===selected?'selected':''}" data-select="${escape(r.uid)}"><span class="swatch" style="background:${color(r.config.group)}"></span><span><strong>${escape(r.config.id)}${r.error?' · !':''}</strong><small>${escape(r.config.group)}</small></span></button>`).join(''):'<p class="muted">Import CSV files or load a synthetic study.</p>';
+ const r=current(),defs=metricDefs[mode];$('metric-grid').innerHTML=[...defs,...(mode==='thermal'?[['__n','Valid measurements','rows']]:[])].map(([key,label,unit],i)=>{
+ const v=key==='__n'?r?.result?.counts?.used:r?.result?.metrics?.[key];const detail=key==='fitR2'?'Selected fit interval':key==='modulus_GPa'?`OLS fit · ${r?fmt(r.config.fitMin):'—'}–${r?fmt(r.config.fitMax):'—'}% strain`:key==='cteSE_ppm_K'?'Regression uncertainty only':r?.config.id||'No specimen selected';
+ return `<div class="metric-card"><div class="metric-label">${label}</div><div class="metric-value">${fmt(v,key==='fitR2'?4:3)}<span class="metric-unit">${unit}</span></div><div class="metric-detail">${escape(detail)}</div></div>`;}).join('');
+ renderForm();renderPlot();renderRegister();
+ if(!defs.some(d=>d[0]===compareKey))compareKey=defs[0][0];options($('compare-metric'),defs.map(d=>[d[0],d[1]+(d[2]?' · '+d[2]:'')]),compareKey);renderStats();renderQuality();renderDiagnostics();renderRetention();$('undo-action').disabled=!undoStack.length;
+ ['export-report','export-csv','save-project'].forEach(id=>$(id).disabled=records.length===0);
+}
+function extent(values){let min=Infinity,max=-Infinity;for(const v of values)if(Number.isFinite(v)){min=Math.min(min,v);max=Math.max(max,v);}return[min,max];}
+function niceTicks(min,max,n=5){if(!Number.isFinite(min)||!Number.isFinite(max))return[0,1];if(min===max){min-=Math.abs(min)*.1||1;max+=Math.abs(max)*.1||1;}const step=(max-min)/n;const magnitude=10**Math.floor(Math.log10(step));const t=step/magnitude;const size=(t<=1?1:t<=2?2:t<=5?5:10)*magnitude;const arr=[];for(let v=Math.ceil(min/size)*size;v<=max+size*1e-8&&arr.length<20;v+=size)arr.push(v);return arr;}
+function axisLabel(v){if(Math.abs(v)<1e-10)v=0;return Math.abs(v)>=10000?fmt(v/1000,1)+'k':fmt(v,Math.abs(v)<1?4:2);}
+let plotGeometry=null;
+function renderPlot(){const rr=resultRecords().filter(r=>view!=='selected'||r.uid===selected),W=840,H=450,left=82,right=28,top=28,bottom=67;
+ $('chart-title').textContent=mode==='tensile'?'Stress–strain response':mode==='thermal'?'Thermal strain response':'Time-dependent strain';$('chart-subtitle').textContent=mode==='tensile'?'Engineering measures · fit shown for selected specimen':mode==='thermal'?'Effective CTE · fit shown for selected specimen':'Observed strain · selected-window fit';
+ if(!rr.length){$('plot').innerHTML='<div class="empty-state"><strong>No usable curves yet.</strong>Import specimen CSVs and review the analysis setup.</div>';$('legend').innerHTML='';plotGeometry=null;return;}
+ let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;for(const r of rr){const xx=extent(r.result.curve.x),yy=extent(r.result.curve.y);xmin=Math.min(xmin,xx[0]);xmax=Math.max(xmax,xx[1]);ymin=Math.min(ymin,yy[0]);ymax=Math.max(ymax,yy[1]);}
+ if(mode!=='thermal'){xmin=Math.min(0,xmin);ymin=Math.min(0,ymin);}if(xmax===xmin)xmax=xmin+1;if(ymax===ymin)ymax=ymin+1;const dx=xmax-xmin,dy=ymax-ymin;xmax+=dx*.025;ymax+=dy*.08;ymin-=dy*.025;
+ const sx=x=>left+(x-xmin)/(xmax-xmin)*(W-left-right),sy=y=>H-bottom-(y-ymin)/(ymax-ymin)*(H-top-bottom);
+ const grid=niceTicks(ymin,ymax).map(v=>`<line x1="${left}" y1="${sy(v)}" x2="${W-right}" y2="${sy(v)}" stroke="#e6edf0"/><text x="${left-13}" y="${sy(v)+4}" text-anchor="end" fill="#758b95" font-size="12">${axisLabel(v)}</text>`).join('')+niceTicks(xmin,xmax).map(v=>`<line x1="${sx(v)}" y1="${top}" x2="${sx(v)}" y2="${H-bottom}" stroke="#f0f4f5"/><text x="${sx(v)}" y="${H-bottom+24}" text-anchor="middle" fill="#758b95" font-size="12">${axisLabel(v)}</text>`).join('');
+ const paths=rr.map(r=>{const {x,y}=r.result.curve,stride=Math.max(1,Math.ceil(x.length/1600));let path='';for(let i=0;i<x.length;i+=stride)path+=(i===0?'M':'L')+sx(x[i]).toFixed(2)+','+sy(y[i]).toFixed(2);if((x.length-1)%stride!==0)path+='L'+sx(x.at(-1)).toFixed(2)+','+sy(y.at(-1)).toFixed(2);return`<path d="${path}" fill="none" stroke="${color(r.config.group)}" stroke-width="${r.uid===selected?2.8:1.35}" opacity="${r.uid===selected?1:.52}"/>`;}).join('');
+ const c=current()?.result;let fit='';if(c?.fit&&rr.some(r=>r.uid===selected))fit=`<line x1="${sx(c.fit.x[0])}" y1="${sy(c.fit.y[0])}" x2="${sx(c.fit.x[1])}" y2="${sy(c.fit.y[1])}" stroke="#112e3b" stroke-width="3" stroke-dasharray="7 5"/>`;
+ const labels=rr[0].result.curve;$('plot').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${escape($('chart-title').textContent)}"><defs><clipPath id="plotclip"><rect x="${left}" y="${top}" width="${W-left-right}" height="${H-top-bottom}"/></clipPath></defs>${grid}<line x1="${left}" y1="${H-bottom}" x2="${W-right}" y2="${H-bottom}" stroke="#ccdbe1"/><g clip-path="url(#plotclip)">${paths}${fit}</g><text x="${(left+W-right)/2}" y="${H-16}" text-anchor="middle" fill="#536e7a" font-size="13">${escape(labels.xLabel)}</text><text transform="translate(20 ${(top+H-bottom)/2}) rotate(-90)" text-anchor="middle" fill="#536e7a" font-size="13">${escape(labels.yLabel)}</text><g id="hover-dot" visibility="hidden"><circle r="5" fill="#112e3b" stroke="white" stroke-width="2"/></g><rect id="plot-hit" x="${left}" y="${top}" width="${W-left-right}" height="${H-top-bottom}" fill="transparent"/></svg><div class="plot-tooltip hidden" id="plot-tooltip"></div>`;
+ $('legend').innerHTML=[...new Set(rr.map(r=>r.config.group))].map(g=>`<span><i class="swatch" style="background:${color(g)}"></i>${escape(g)}</span>`).join('')+'<span><b style="border-top:2px dashed #112e3b;width:18px"></b>Selected fit</span>';
+ plotGeometry={rr,W,H,sx,sy,left,right,top,bottom};const hit=$('plot-hit');hit.addEventListener('pointermove',plotHover);hit.addEventListener('pointerleave',()=>{$('plot-tooltip').classList.add('hidden');$('hover-dot').setAttribute('visibility','hidden');});
+}
+function plotHover(e){const g=plotGeometry,svg=e.target.ownerSVGElement,rect=svg.getBoundingClientRect(),px=(e.clientX-rect.left)/rect.width*g.W,py=(e.clientY-rect.top)/rect.height*g.H;let nearest=null,best=Infinity;for(const r of g.rr){const {x,y}=r.result.curve,step=Math.max(1,Math.floor(x.length/1500));for(let i=0;i<x.length;i+=step){const d=(g.sx(x[i])-px)**2+(g.sy(y[i])-py)**2;if(d<best){best=d;nearest={r,x:x[i],y:y[i]};}}}if(!nearest)return;const t=$('plot-tooltip');t.textContent=`${nearest.r.config.id}\n${fmt(nearest.x,4)} · ${fmt(nearest.y,4)}`;t.classList.remove('hidden');const pr=$('plot').getBoundingClientRect();t.style.left=Math.min(e.clientX-pr.left+12,pr.width-190)+'px';t.style.top=Math.max(0,e.clientY-pr.top-64)+'px';$('hover-dot').setAttribute('transform',`translate(${g.sx(nearest.x)} ${g.sy(nearest.y)})`);$('hover-dot').setAttribute('visibility','visible');}
+function renderRegister(){const defs=metricDefs[mode].filter(d=>!['modulusSE_GPa','cteSE_ppm_K'].includes(d[0]));$('register-caption').textContent=`${active().length} independent specimens · ${resultRecords().length} analyzed · select a row to inspect`;
+ $('specimen-table').innerHTML=`<thead><tr><th>Specimen</th><th>Group</th>${defs.map(d=>`<th>${escape(d[1])}${d[2]?' ('+d[2]+')':''}</th>`).join('')}<th>Rows used</th><th>Review</th><th></th></tr></thead><tbody>${active().map(r=>`<tr class="clickable ${r.uid===selected?'row-selected':''}" data-select="${escape(r.uid)}" tabindex="0"><td><span class="swatch" style="background:${color(r.config.group)};margin-right:8px"></span>${escape(r.config.id)}</td><td>${escape(r.config.group)}</td>${defs.map(d=>`<td class="numeric">${fmt(r.result?.metrics?.[d[0]],d[0]==='fitR2'?4:3)}</td>`).join('')}<td>${r.result?`${r.result.counts.used} / ${r.result.counts.input}`:'—'}</td><td class="${r.error?'status-error':r.needsReview||r.result?.warnings?.length?'status-warn':'status-ok'}">${r.error?'Setup error':r.needsReview?'Review setup':r.result?.warnings?.length?r.result.warnings.length+' notes':'Ready'}</td><td><button class="remove-specimen" data-remove="${escape(r.uid)}" aria-label="Remove ${escape(r.config.id)}">×</button></td></tr>`).join('')}</tbody>`;
+}
+function renderStats(){const pending=active().filter(r=>r.needsReview).length;const mixed=resultRecords().some(r=>r.synthetic)&&resultRecords().some(r=>!r.synthetic);$('statistics-review').textContent=mixed?'Inference is withheld because this project mixes synthetic and user-provided specimens. Remove one provenance type.':pending?pending+' imported specimen(s) excluded until you review and apply their analysis setup.':'';const def=metricDefs[mode].find(d=>d[0]===compareKey),groups=summarizeGroups(results(),compareKey),comparisons=compareGroups(results(),compareKey);$('group-table').innerHTML=`<thead><tr><th>Group</th><th>n</th><th>Mean</th><th>SD</th><th>95% CI</th></tr></thead><tbody>${groups.map(g=>`<tr><td>${escape(g.group)}</td><td>${g.n}</td><td>${fmt(g.mean)}</td><td>${fmt(g.sd)}</td><td>${g.ciLow==null?'n ≥ 2 required':fmt(g.ciLow)+' to '+fmt(g.ciHigh)}</td></tr>`).join('')}</tbody>`;
+ $('comparison-table').innerHTML=comparisons.length?comparisons.map(c=>`<div class="comparison-item"><div><strong>${escape(c.a)} vs ${escape(c.b)}</strong><p>Δ mean (first − second): ${fmt(c.difference)} ${escape(def[2])}</p><p>Pointwise 95% CI: ${fmt(c.ciLow)} to ${fmt(c.ciHigh)}</p></div><div class="comparison-values"><strong>p adj. ${pFmt(c.pAdjusted)}</strong><p>Welch · df ${fmt(c.df,1)}</p><p>n = ${c.nA}, ${c.nB}</p></div></div>`).join(''):'<div class="empty-state" style="padding:30px 5px">At least two groups with two independent specimens each are needed. Constant-variance edge cases may not support a test.</div>';
+ if(!groups.length){$('group-plot').innerHTML='';return;}let lo=Infinity,hi=-Infinity;groups.forEach(g=>{lo=Math.min(lo,g.ciLow??g.mean);hi=Math.max(hi,g.ciHigh??g.mean);});if(lo===hi){lo-=1;hi+=1;}const range=hi-lo;lo-=range*.1;hi+=range*.1;const W=520,H=60+groups.length*32,left=145,right=25,sx=x=>left+(x-lo)/(hi-lo)*(W-left-right);
+ $('group-plot').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Group means and 95 percent confidence intervals">${niceTicks(lo,hi,4).map(v=>`<line x1="${sx(v)}" y1="8" x2="${sx(v)}" y2="${H-30}" stroke="#edf2f4"/><text x="${sx(v)}" y="${H-12}" text-anchor="middle" font-size="10" fill="#718995">${axisLabel(v)}</text>`).join('')}${groups.map((g,i)=>{const y=22+i*32;return`<text x="${left-12}" y="${y+4}" font-size="10" text-anchor="end" fill="#58717d">${escape(g.group.length>22?g.group.slice(0,21)+'…':g.group)}</text>${g.ciLow!=null?`<line x1="${sx(g.ciLow)}" y1="${y}" x2="${sx(g.ciHigh)}" y2="${y}" stroke="${color(g.group)}" stroke-width="2"/><path d="M${sx(g.ciLow)},${y-4}v8M${sx(g.ciHigh)},${y-4}v8" stroke="${color(g.group)}"/>`:''}<circle cx="${sx(g.mean)}" cy="${y}" r="4.5" fill="${color(g.group)}"/>`;}).join('')}</svg>`;
+}
+function renderQuality(){let notes=0;$('quality-list').innerHTML=active().map(r=>{const warnings=[...(r.needsReview?['Provisional import. Verify mapping, units, geometry and fit window, then Apply setup. Excluded from statistics until reviewed.']:[]),...(Array.isArray(r.importInfo?.warnings)?r.importInfo.warnings:[]),...(r.error?[r.error]:r.result.warnings)];notes+=warnings.length;return`<div class="quality-row"><div><strong>${escape(r.config.id)}</strong><p>${escape(r.filename)}</p><p>${r.synthetic?'Synthetic demonstration':'User-provided file'}</p></div><div>${warnings.length?warnings.map(w=>`<p>${escape(w)}</p>`).join(''):'<p>No numerical checks were triggered. Researcher review is still required.</p>'}${r.importInfo?`<p class="source-preview">Detected ${escape(r.importInfo.detected?.profile||'generic data')} · header line ${escape(r.importInfo.detected?.headerLine)} · confidence ${escape(r.importInfo.detected?.confidence)}. All detection is provisional.</p>`:''}<p class="muted">Fit window ${escape(r.config.fitMin)}–${escape(r.config.fitMax)} · ${escape(r.config.mode)} · ${r.rows.length.toLocaleString()} source rows</p>${r.sha256?`<code>SHA-256 ${escape(r.sha256)}</code>`:'<p>Source hash unavailable in this browser context.</p>'}</div></div>`;}).join('')||'<div class="quality-row">No specimens loaded.</div>';$('quality-count').textContent=notes+' review notes';}
+function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);}
+function projectPayload(){return{format:'braidlab-project',schemaVersion:1,appVersion:APP_VERSION,engineVersion:ENGINE_VERSION,createdAt:new Date().toISOString(),mode,records:records.map(({uid,filename,headers,rows,config,synthetic,sha256,importedAt,needsReview,importInfo})=>({uid,filename,headers,rows,config,synthetic,sha256,importedAt,needsReview,importInfo}))};}
+function exportCSV(){const defs=metricDefs[mode],headers=['specimen','group','comparison_series','mode','angle_deg','exposure','synthetic','source_filename','source_sha256','fit_min','fit_max','rows_input','rows_used','rows_rejected','setup_reviewed',...defs.map(d=>d[0]),'modulus_standard_uncertainty_GPa','modulus_expanded_k2_GPa','warnings'];const cell=v=>{let s=String(v??'');if(typeof v==='string'&&/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};const lines=active().map(r=>[r.config.id,r.config.group,r.config.comparisonSeries,mode,r.config.angle,r.config.exposure,r.synthetic,r.filename,r.sha256,r.config.fitMin,r.config.fitMax,r.result?.counts.input,r.result?.counts.used,r.result?.counts.rejected,!r.needsReview,...defs.map(d=>r.result?.metrics[d[0]]),r.uncertainty?.standardUncertainty_GPa,r.uncertainty?.expandedUncertainty_GPa,[r.needsReview?'PROVISIONAL: setup not reviewed':null,r.error,...(r.result?.warnings||[])].filter(Boolean).join('; ')].map(cell).join(','));download(`BraidLab_${mode}_results.csv`,[headers.map(cell).join(','),...lines].join('\r\n'),'text/csv');}
+function exportReport(){const graph=$('plot').querySelector('svg')?.outerHTML||'',gplot=$('group-plot').innerHTML,hasSynthetic=active().some(r=>r.synthetic);const payload={appVersion:APP_VERSION,retention:mode==='tensile'&&$('baseline-exposure').value&&results().length?retentionByAngle(results(),$('retention-metric').value,$('baseline-exposure').value):[],engineVersion:ENGINE_VERSION,createdAt:new Date().toISOString(),mode,metric:compareKey,results:active().map(r=>({filename:r.filename,sha256:r.sha256,synthetic:r.synthetic,setupReviewed:!r.needsReview,importInfo:r.importInfo,uncertainty:r.uncertainty,error:r.error,result:r.result})),groups:summarizeGroups(results(),compareKey),comparisons:compareGroups(results(),compareKey)};
+ const json=JSON.stringify(payload,null,2),warnings=$('quality-list').innerHTML;
+ const html=`<!doctype html><html lang="en"><meta charset="utf-8"><title>BraidLab ${modeNames[mode]} report</title><style>body{max-width:1100px;margin:40px auto;padding:0 25px;font:14px/1.6 system-ui;color:#163542}h1{font-size:30px}h2{margin-top:35px}svg{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:11px}th,td{padding:9px;border-bottom:1px solid #d9e3e6;text-align:left}.badge{background:#fff0ca;padding:12px}.quality-row{border-top:1px solid #ddd;padding:12px 0}.quality-row code{font-size:10px;word-break:break-all}.comparison-item{border-bottom:1px solid #ddd;padding:10px 0}.remove-specimen{display:none}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:10px}a{color:#087f82}@media print{body{margin:15px}.quality-row,tr{break-inside:avoid}details{display:block}}</style><h1>BraidLab · ${modeNames[mode]}</h1><p>Generated ${escape(payload.createdAt)} · Engine ${ENGINE_VERSION} · BraidLab Research Workbench</p>${hasSynthetic?'<p class="badge"><strong>SYNTHETIC DEMONSTRATION DATA — not measurements from Professor Ead or any publication.</strong></p>':''}<p>Engineering measures only. No ASTM compliance claim, clinical validation or lifetime prediction. Imported files may include inferred settings; inspect all configuration below.</p><h2>Response curves</h2>${graph}<p>${active().filter(r=>r.needsReview).length} provisional specimen(s); provisional results are excluded from statistics until their setup is applied.</p><h2>Specimen results</h2><table>${$('specimen-table').innerHTML}</table><h2>Group comparison: ${escape(metricDefs[mode].find(d=>d[0]===compareKey)[1])}</h2>${gplot}<table>${$('group-table').innerHTML}</table><p>95% Student t confidence intervals for independent specimen means; ordinary least squares fits. Welch two-sided comparisons, Holm-adjusted p-values over this tested family. Difference confidence intervals are pointwise, not simultaneous.</p>${$('comparison-table').innerHTML}<h2>Fit and uncertainty</h2>${$('diagnostics-body').innerHTML}${mode==='tensile'?'<h2>Matched-angle retention</h2><table>'+$('retention-table').innerHTML+'</table><p>Descriptive ratios of means; not a causal estimate or confidence interval.</p>':''}<h2>Quality & provenance</h2>${warnings}<h2>Analysis settings & machine-readable results</h2><p>Raw measurements are preserved separately in an exported project JSON. This report contains downsampled visualization curves and full numerical results; source SHA-256 hashes identify the original file bytes.</p><pre>${escape(json)}</pre><h2>Methods and research context</h2>${$('methods-dialog').querySelector('.dialog-body').innerHTML}</html>`;
+ download(`BraidLab_${mode}_report.html`,html,'text/html');
+}
+async function importFiles(files){if(busy)return;busy=true;let imported=0,errors=[];const before=records;try{if(files.length>80)throw Error('Import at most 80 files at a time.');if(active().some(r=>r.synthetic)&&!window.confirm('Replace synthetic demonstrations in this experiment before importing files?'))return;checkpoint();let removedDemo=false;
+ for(const file of files){try{if(file.size>20*1024*1024)throw Error('File exceeds 20 MB');const bytes=await file.arrayBuffer(),text=new TextDecoder('utf-8',{fatal:true}).decode(bytes),info=inspectInstrumentCSV(text,mode);if(!removedDemo){records=records.filter(r=>r.config.mode!==mode||!r.synthetic);removedDemo=true;}const r=await addText(text,defaults(info.headers,file.name.replace(/\.[^.]+$/,'')),file.name,false,bytes);selected=r.uid;imported++;}catch(e){errors.push(file.name+': '+e.message);}}
+ if(!imported)records=before;clearPending();render();message(`${imported} specimen file(s) imported. Verify detected units and enter actual geometry; apply setup before statistics.${errors.length?' '+errors.join(' | '):''}`,!!errors.length);
+ }catch(e){records=before;message(e.message,true);}finally{busy=false;$('csv-files').value='';}}
+async function openProject(file){try{if(file.size>80*1024*1024)throw Error('Project exceeds 80 MB.');const p=JSON.parse(await file.text());if(p.format!=='braidlab-project'||p.schemaVersion!==1||!Array.isArray(p.records)||p.records.length>200)throw Error('Unsupported project format or too many specimens.');const projectIds=new Set();const restored=p.records.map(r=>{if(!r||!r.config||typeof r.config.id!=='string'||!r.config.id.trim()||typeof r.config.group!=='string'||!r.config.group.trim()||!r.config.columns||typeof r.config.columns.x!=='string'||typeof r.config.columns.y!=='string'||!Object.hasOwn(modeNames,r.config.mode)||!Array.isArray(r.rows)||!r.rows.length||r.rows.length>200000||!Array.isArray(r.headers)||r.headers.some(h=>typeof h!=='string'))throw Error('Invalid specimen data in project.');if(r.rows.some(row=>!row||typeof row!=='object'||Array.isArray(row)))throw Error('Invalid measurement rows in project.');const identity=r.config.mode+'::'+r.config.id;if(projectIds.has(identity))throw Error('Duplicate specimen IDs in project.');projectIds.add(identity);const item={uid:crypto.randomUUID(),filename:String(r.filename??'project specimen'),headers:r.headers,rows:r.rows,config:r.config,synthetic:r.synthetic===true,sha256:typeof r.sha256==='string'?r.sha256:null,importedAt:r.importedAt,needsReview:r.needsReview!==false,importInfo:r.importInfo&&typeof r.importInfo==='object'?r.importInfo:null};compute(item);return item;});if(records.length&&!window.confirm('Replace all current experiments with this saved project?'))return;checkpoint();records=restored;mode=Object.hasOwn(modeNames,p.mode)?p.mode:'tensile';selected=active()[0]?.uid;clearPending();quiet();render();message(`Project restored and reanalyzed with engine ${ENGINE_VERSION}. Hashes are recorded provenance, not proof of project authenticity.`);}catch(e){message('Could not open project: '+e.message,true);}finally{$('project-file').value='';}}
+document.addEventListener('click',e=>{const remove=e.target.closest('[data-remove]');if(remove){checkpoint();clearPending();records=records.filter(r=>r.uid!==remove.dataset.remove);render();return;}const select=e.target.closest('[data-select]');if(select){clearPending();selected=select.dataset.select;quiet();render();return;}const mb=e.target.closest('[data-mode]');if(mb){if(busy)return;clearPending();mode=mb.dataset.mode;selected=active()[0]?.uid;quiet();render();return;}const vb=e.target.closest('[data-view]');if(vb){view=vb.dataset.view;document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('selected',b===vb));renderPlot();}});
+$('specimen-table').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset.select){e.preventDefault();selected=e.target.dataset.select;render();}});
+$('settings-form').addEventListener('submit',e=>{e.preventDefault();applySetup();});$('apply-all').addEventListener('click',()=>applySetup(true));$('load-demo').addEventListener('click',demo);$('upload-button').addEventListener('click',()=>$('csv-files').click());$('csv-files').addEventListener('change',e=>importFiles([...e.target.files]));$('import-project').addEventListener('click',()=>$('project-file').click());$('project-file').addEventListener('change',e=>{if(e.target.files[0])openProject(e.target.files[0]);});$('save-project').addEventListener('click',()=>download('BraidLab_project.json',JSON.stringify(projectPayload()),'application/json'));$('export-csv').addEventListener('click',exportCSV);$('export-report').addEventListener('click',exportReport);$('compare-metric').addEventListener('change',e=>{compareKey=e.target.value;renderStats();});$('clear-mode').addEventListener('click',()=>{if(active().length&&window.confirm('Remove all specimens in this experiment? Export your project first to retain them.')){checkpoint();clearPending();records=records.filter(r=>r.config.mode!==mode);render();}});
+$('methods-button').addEventListener('click',()=>$('methods-dialog').showModal());$('close-methods').addEventListener('click',()=>$('methods-dialog').close());$('methods-dialog').addEventListener('click',e=>{if(e.target===$('methods-dialog'))$('methods-dialog').close();});
+for(const type of ['dragenter','dragover'])$('drop-zone').addEventListener(type,e=>{e.preventDefault();$('drop-zone').classList.add('dragover');});$('drop-zone').addEventListener('dragleave',()=>$('drop-zone').classList.remove('dragover'));$('drop-zone').addEventListener('drop',e=>{e.preventDefault();$('drop-zone').classList.remove('dragover');importFiles([...e.dataTransfer.files]);});
+$('y-unit').addEventListener('change',()=>{if(mode!=='tensile')$('geometry-fields').classList.toggle('hidden',$('y-unit').value!=='mm');});
+window.addEventListener('beforeunload',e=>{if(records.some(r=>!r.synthetic)){e.preventDefault();e.returnValue='';}});
+const undoStack=[];
+let lastCalibration=null;
+function checkpoint(){undoStack.push({records:records.map(r=>({...r,config:structuredClone(r.config)})),mode,selected});if(undoStack.length>5)undoStack.shift();$('undo-action').disabled=false;}
+function clearPending(){$('pending-notice').classList.add('hidden');if(current())delete current().pendingCalibration;}
+function markPending(){$('pending-notice').classList.remove('hidden');}
+function renderDiagnostics(){const r=current(),m=r?.result?.metrics||{},u=r?.uncertainty;const status=r?.needsReview?'Provisional specimen — verify and apply its setup before using this estimate.':'';
+ const blocks=[['Linear fit R²',fmt(m.fitR2,5),'Use physical judgment to select a linear region; R² alone cannot validate the experiment.'],['Accepted / source rows',r?.result?`${r.result.counts.used} / ${r.result.counts.input}`:'—','Rejected readings are counted and never converted into zero.']];
+ if(mode==='tensile')blocks.push(['Expanded modulus uncertainty',u?.available?`± ${fmt(u.expandedUncertainty_GPa,4)} GPa`:'Budget not supplied','k = 2, approximate coverage; includes regression scatter and entered independent terms.']);else blocks.push(['Fit slope standard error',mode==='thermal'?fmt(m.cteSE_ppm_K,5)+' µε/K':'See selected-window fit','Regression uncertainty excludes calibration, geometry and instrument drift.']);
+ $('diagnostics-body').innerHTML=blocks.map(([label,value,detail])=>`<div><div class="diagnostic-label">${escape(label)}</div><div class="diagnostic-value">${escape(value)}</div><div class="diagnostic-detail">${escape(detail)}</div></div>`).join('')+`<div class="diagnostic-wide">${escape(status)}${u?.available?'<br>Included components: '+u.components.filter(c=>c.included).map(c=>escape(c.name)+': '+fmt(c.relative_pct,4)+'%').join(' · '):''}${(u?.warnings||[]).map(w=>'<br>'+escape(w)).join('')}</div>`;
+}
+function renderRetention(){const enabled=mode==='tensile';$('retention-panel').classList.toggle('hidden',!enabled);if(!enabled)return;const exposures=[...new Set(results().map(r=>String(r.exposure??'').trim()))].filter(Boolean);const previous=$('baseline-exposure').value;options($('baseline-exposure'),exposures.map(e=>[e,e]),exposures.includes(previous)?previous:exposures.includes('0')?'0':exposures[0]||'');const rows=exposures.length?retentionByAngle(results(),$('retention-metric').value,$('baseline-exposure').value):[];
+ $('retention-table').innerHTML=`<thead><tr><th>Comparison series</th><th>Angle</th><th>Exposure</th><th>Group</th><th>n / control n</th><th>Mean / control mean</th><th>Retention</th><th>Change</th><th>Review</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${escape(r.comparisonSeries||'Unspecified series')}</td><td>${fmt(r.angle,1)}°</td><td>${escape(r.exposure)}</td><td>${escape(r.group)}</td><td>${r.n} / ${r.nControl}</td><td>${fmt(r.mean)} / ${fmt(r.controlMean)}</td><td>${r.available?`<span class="retention-bar"><i style="width:${Math.max(0,Math.min(100,r.retention_pct))}%"></i></span>${fmt(r.retention_pct,2)}%`:'Withheld'}</td><td>${fmt(r.deltaPct,2)}${r.available?'%':''}</td><td title="${escape((r.warnings||[]).join(' '))}">${escape((r.warnings||[]).join(' ')||'Matched control')}</td></tr>`).join('')}</tbody>`;
+}
+function getPresets(){try{const a=JSON.parse(localStorage.getItem('braidlab-setups-v1')||'[]');return Array.isArray(a)?a.filter(p=>p&&typeof p.id==='string'&&typeof p.name==='string'&&p.setup&&typeof p.setup==='object').slice(0,30):[];}catch{return[];}}
+function putPresets(items){localStorage.setItem('braidlab-setups-v1',JSON.stringify(items));}
+function renderPresets(){const a=getPresets().filter(p=>p.setup.mode===mode);options($('preset-list'),[['','Choose a saved setup'],...a.map(p=>[p.id,p.name])],$('preset-list').value);}
+function presetSetup(c){const keys=['mode','columns','xUnit','yUnit','strainUnit','timeUnit','temperatureUnit','area_mm2','gauge_mm','fitMin','fitMax','stress_MPa','xScale','xOffset','yScale','yOffset','uncertaintyBudget','calibrationRecord'];return Object.fromEntries(keys.filter(k=>c[k]!==undefined).map(k=>[k,structuredClone(c[k])]));}
+function pastePreview(){const text=$('paste-data').value;if(text.length>20*1024*1024)throw Error('Paste exceeds 20 MB.');const info=inspectInstrumentCSV(text,mode);$('paste-status').textContent=`${info.rows.length} rows · ${info.headers.length} channels · ${info.detected.profile} · header line ${info.detected.headerLine} · confidence ${info.detected.confidence}. ${info.warnings.join(' ')}`;$('paste-preview').innerHTML=`<table><thead><tr>${info.headers.map(h=>'<th>'+escape(h)+'</th>').join('')}</tr></thead><tbody>${info.rows.slice(0,4).map(r=>'<tr>'+info.headers.map(h=>'<td>'+escape(r[h])+'</td>').join('')+'</tr>').join('')}</tbody></table>`;return info;}
+$('undo-action').addEventListener('click',()=>{const snap=undoStack.pop();if(!snap)return;records=snap.records;mode=snap.mode;selected=snap.selected;clearPending();render();message('Previous applied state restored. Raw readings were retained.');});
+$('settings-form').addEventListener('input',e=>{if(!['preset-name','outer-diameter','inner-diameter'].includes(e.target.id))markPending();});
+$('settings-form').addEventListener('change',e=>{if(e.target.id!=='preset-list')markPending();});
+$('save-preset').addEventListener('click',()=>{try{const r=current(),name=$('preset-name').value.trim();if(!r||!r.result||r.needsReview)throw Error('Review and apply a valid specimen setup first.');if(!name)throw Error('Enter a name for this instrument setup.');const a=getPresets(),existing=a.find(p=>p.name===name&&p.setup.mode===mode),entry={id:existing?.id||crypto.randomUUID(),name:name.slice(0,100),setup:presetSetup(r.config)};putPresets([...a.filter(p=>p.id!==entry.id),entry].slice(-30));renderPresets();message('Applied setup saved in this browser; no raw specimen readings were stored.');}catch(e){message(e.message,true);}});
+$('load-preset').addEventListener('click',()=>{try{const r=current(),p=getPresets().find(p=>p.id===$('preset-list').value);if(!r||!p)throw Error('Choose a saved setup.');checkpoint();r.config={...r.config,...p.setup};r.needsReview=true;compute(r);clearPending();render();message('Setup loaded provisionally. Verify geometry and channel mapping, then Apply setup.');}catch(e){message(e.message,true);}});
+$('delete-preset').addEventListener('click',()=>{try{const id=$('preset-list').value;if(!id)return;putPresets(getPresets().filter(p=>p.id!==id));renderPresets();message('Saved instrument setup deleted. Current specimen settings are unchanged.');}catch(e){message(e.message,true);}});
+$('retention-metric').addEventListener('change',renderRetention);$('baseline-exposure').addEventListener('change',renderRetention);
+$('export-svg').addEventListener('click',()=>{const svg=$('plot').querySelector('svg');if(!svg)return;const copy=svg.cloneNode(true);copy.setAttribute('xmlns','http://www.w3.org/2000/svg');copy.querySelector('#plot-hit')?.remove();copy.querySelector('#hover-dot')?.remove();download(`BraidLab_${mode}_graph.svg`,new XMLSerializer().serializeToString(copy),'image/svg+xml');});
+$('paste-button').addEventListener('click',()=>{$('paste-status').textContent='';$('paste-dialog').showModal();});$('close-paste').addEventListener('click',()=>$('paste-dialog').close());
+$('preview-paste').addEventListener('click',()=>{try{pastePreview();}catch(e){$('paste-status').textContent=e.message;}});
+$('import-paste').addEventListener('click',async()=>{if(busy)return;const before=records;busy=true;try{const info=pastePreview(),id=$('paste-name').value.trim()||'pasted-specimen';checkpoint();records=records.filter(r=>r.config.mode!==mode||!r.synthetic);const r=await addText($('paste-data').value,defaults(info.headers,id),id+'.csv');selected=r.uid;clearPending();render();$('paste-dialog').close();message('Pasted specimen imported provisionally. Confirm units, enter geometry, and Apply setup.');}catch(e){records=before;$('paste-status').textContent=e.message;}finally{busy=false;}});
+$('calibration-button').addEventListener('click',()=>{lastCalibration=null;$('use-calibration').disabled=true;$('calibration-output').textContent='';$('calibration-dialog').showModal();});$('close-calibration').addEventListener('click',()=>$('calibration-dialog').close());
+$('fit-calibration').addEventListener('click',()=>{try{const data=parseCSV($('calibration-data').value);if(data.headers.length!==2)throw Error('Provide exactly two columns: raw and reference.');lastCalibration=fitCalibration(data.rows,{rawColumn:data.headers[0],referenceColumn:data.headers[1]});const c=lastCalibration;$('calibration-output').innerHTML=`<strong>Physical value = raw × ${fmt(c.gain,7)} + ${fmt(c.offset,7)}</strong><p>R² ${fmt(c.r2,6)} · residual SD ${fmt(c.residualSD,6)} · ${c.n} accepted pairs / ${c.input} records</p><p>${c.warnings.map(escape).join('<br>')}</p>`;$('use-calibration').disabled=false;}catch(e){lastCalibration=null;$('use-calibration').disabled=true;$('calibration-output').textContent=e.message;}});
+$('use-calibration').addEventListener('click',()=>{if(!lastCalibration)return;const axis=$('calibration-axis').value;$(axis+'-scale').value=lastCalibration.gain;$(axis+'-offset').value=lastCalibration.offset;current().pendingCalibration={axis,n:lastCalibration.n,gain:lastCalibration.gain,offset:lastCalibration.offset,r2:lastCalibration.r2,referenceNote:$('calibration-note').value.trim(),pairs:parseCSV($('calibration-data').value).rows,createdAt:new Date().toISOString()};markPending();$('calibration-dialog').close();message('Calibration copied to pending setup. Confirm the physical output unit and Apply setup.');});
+
+// Open on a fully working deterministic study. All generated values are labeled synthetic.
+await demo();
+
+$('calculate-area').addEventListener('click',()=>{const outer=Number($('outer-diameter').value),inner=Number($('inner-diameter').value);if(!Number.isFinite(outer)||!Number.isFinite(inner)||outer<=0||inner<0||inner>=outer){$('tube-area-result').textContent='Require outer diameter > inner diameter ≥ 0.';return;}const area=Math.PI*(outer*outer-inner*inner)/4;$('area').value=area.toPrecision(10);$('tube-area-result').textContent='Material area: '+fmt(area,5)+' mm². Apply setup to update results.';});
+</script>
+</body></html>
