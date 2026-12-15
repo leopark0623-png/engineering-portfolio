@@ -4,7 +4,7 @@ These projects explore how to check a design against a second source of evidence
 
 **[Download the portfolio](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)** · [Verification record](VERIFICATION.md) · [Amplifier schematic](bass-head-revb/Bass_Head_RevB_Schematic.pdf)
 
-Extract the ZIP and open `index.html`. The browser demos run locally without package installation. Motor Replay includes three viewable timelines and a Python command-line tool.
+Extract the ZIP and open `index.html`. The browser demos run locally without package installation. Motor Replay includes three viewable timelines and a Python command-line tool. Bass EQ Lab includes a level-matched audio player.
 
 | Project | Engineering question | Evidence |
 | --- | --- | --- |
@@ -13,6 +13,7 @@ Extract the ZIP and open `index.html`. The browser demos run locally without pac
 | **[BraidLab](braidlab/)** · JavaScript, SciPy | How do sample geometry, fit window and calibration affect a composite test result? | [Methods](braidlab/docs/METHODS.md) · [Synthetic specimen data](braidlab/dist/examples/) · [Research context](braidlab/docs/RESEARCH_BRIEF.md) |
 | **[LoopCheck](loopcheck/)** · JavaScript, Node.js | Can a transmitter meet both endpoints and still miss a midrange tolerance? | [Paired readings](loopcheck/examples/drift.csv) · [Decision logic](loopcheck/engine.js) · [Tests](loopcheck/tests/) |
 | **[Motor Replay](motor-replay/)** · Python | Did a motor miss its deadline, or was feedback missing? | [Normal cycle](motor-replay/examples/cycle.svg) · [Late response](motor-replay/examples/late.svg) · [Gap](motor-replay/examples/gap.svg) |
+| **[Bass EQ Lab](bass-eq-lab/)** · C++17, Python | Why does an 80 Hz boost of 5 dB produce 4.87 dB with all bands active? | [6.4 s audio comparison](bass-eq-lab/examples/bass-ab.wav) · [Response plot](bass-eq-lab/examples/response.svg) · [Tests](bass-eq-lab/tests/) |
 
 ## A sensor that passes both endpoints
 
@@ -31,6 +32,7 @@ Run from the repository root with Node.js 20+, a C++17 compiler (`g++`) and Pyth
 ```sh
 python3 verify.py
 (cd motor-replay && python3 -m unittest discover -s tests -v)
+(cd bass-eq-lab && python3 -B -m unittest discover -s tests -v)
 ```
 
-The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
+The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). The third command builds and tests [Bass EQ Lab](bass-eq-lab/README.md#verification-and-limits). Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
