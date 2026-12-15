@@ -10,3 +10,16 @@ Local checks on 14 December 2026 used Node.js 24.24.0, g++ 14.2.0, Python 3.12, 
 | LoopCheck | 24 Node tests cover arithmetic, decision boundaries, CSV and CLI handling, and interface events with a small DOM fixture. SVG coordinates are checked at six widths. | The tests run without an installed browser. They cover simulated events and plot geometry. Browser rendering and physical calibration remain separate checks. |
 
 The 182 Node tests count each named test once. The 60 C++ cases are already exercised inside CircuitLedger's suite. The SciPy comparisons and KiCad results are reported separately.
+
+## Project verification added 15 December 2026
+
+These project-level suites were run from their published source directories. TimingGraph uses only the Python standard library. The other tools use the dependencies stated in their READMEs.
+
+| Project | Reproducible checks | Interpretation |
+| --- | --- | --- |
+| Motor Replay | 25 Python tests cover timing thresholds, chatter, gaps, invalid logs and CLI status codes. | All example signals are synthetic. PLC, drive and motor behavior remain unverified. |
+| Bass EQ Lab | 18 Python tests compile the C++17 processor and compare its response with an independent frequency-domain model. | The audio and filter response are generated examples. Converter and analog performance are outside the model. |
+| FrameTrace | 14 Python tests compile the C11 decoder and replay CRC errors, sequence gaps and counter wraparound. | Captures are synthetic byte streams. Hardware UART timing and electrical levels are unverified. |
+| GridDrop | 17 Python tests compile the C++17 solver and compare 10,080 demo node voltages with direct NumPy solutions. | The resistor mesh and load cases are synthetic. Layout extraction and measured rail behavior are outside scope. |
+| NeutralScope | 19 Python tests compare phasor, analytical waveform and FFT results. | The captures are synthetic. Instrument calibration and field power-quality conclusions are outside scope. |
+| TimingGraph | 23 Python tests cover setup, hold, exact-zero slack, negative skew, parallel paths, invalid graphs and report output. An independent exhaustive path enumerator checks the example arrivals. | The cell and net delays are synthetic. HDL parsing, timing libraries, multiple clocks and sign-off analysis are outside scope. |

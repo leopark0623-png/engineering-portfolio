@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="219" viewBox="0 0 920 219">
+<rect width="100%" height="100%" fill="#f7faf9"/>
+<style>text{font:14px system-ui,sans-serif;fill:#163c3e}.title{font-size:20px;font-weight:700}.axis{stroke:#71908d;stroke-width:1}.setup{fill:#087f5b}.hold{fill:#1971c2}.bad{fill:#c92a2a}</style>
+<text class="title" x="24" y="31">Timing slack by endpoint</text>
+<line class="axis" x1="527.50" x2="527.50" y1="48" y2="194"/>
+<text x="520.50" y="49">0</text>
+<text x="24" y="96">dst_reg</text>
+<rect class="setup" x="527.50" y="78" width="83.57" height="16" rx="3"/>
+<text x="902" y="91" text-anchor="end">setup +0.260 ns</text>
+<rect class="hold" x="527.50" y="101" width="32.14" height="16" rx="3"/>
+<text x="902" y="114" text-anchor="end">hold +0.100 ns</text>
+<text x="24" y="158">status_out</text>
+<rect class="setup" x="527.50" y="140" width="337.50" height="16" rx="3"/>
+<text x="902" y="153" text-anchor="end">setup +1.050 ns</text>
+<rect class="hold" x="527.50" y="163" width="64.29" height="16" rx="3"/>
+<text x="902" y="176" text-anchor="end">hold +0.200 ns</text>
+</svg>
