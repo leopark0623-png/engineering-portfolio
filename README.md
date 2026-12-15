@@ -1,10 +1,10 @@
 # Electrical engineering portfolio
 
-Four projects explore how to check a design against a second source of evidence, from a KiCad netlist to a synthetic sensor sweep.
+These projects explore how to check a design against a second source of evidence, from a KiCad netlist to a synthetic sensor sweep.
 
-**[Download all four projects](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)** · [Verification record](VERIFICATION.md) · [Amplifier schematic](bass-head-revb/Bass_Head_RevB_Schematic.pdf)
+**[Download the portfolio](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)** · [Verification record](VERIFICATION.md) · [Amplifier schematic](bass-head-revb/Bass_Head_RevB_Schematic.pdf)
 
-Extract the ZIP and open `index.html`. The three software demos run locally without package installation.
+Extract the ZIP and open `index.html`. The browser demos run locally without package installation. Motor Replay includes three viewable timelines and a Python command-line tool.
 
 | Project | Engineering question | Evidence |
 | --- | --- | --- |
@@ -12,6 +12,7 @@ Extract the ZIP and open `index.html`. The three software demos run locally with
 | **[CircuitLedger](circuitledger/)** · JavaScript, C++17 | What do component tolerance and purchasing assumptions change in an electronics design? | [Circuit model](circuitledger/docs/MODEL_NOTES.md) · [Numerical reference](circuitledger/native/reference.cpp) · [RevB parts example](circuitledger/examples/revb.csv) |
 | **[BraidLab](braidlab/)** · JavaScript, SciPy | How do sample geometry, fit window and calibration affect a composite test result? | [Methods](braidlab/docs/METHODS.md) · [Synthetic specimen data](braidlab/dist/examples/) · [Research context](braidlab/docs/RESEARCH_BRIEF.md) |
 | **[LoopCheck](loopcheck/)** · JavaScript, Node.js | Can a transmitter meet both endpoints and still miss a midrange tolerance? | [Paired readings](loopcheck/examples/drift.csv) · [Decision logic](loopcheck/engine.js) · [Tests](loopcheck/tests/) |
+| **[Motor Replay](motor-replay/)** · Python | Did a motor miss its deadline, or was feedback missing? | [Normal cycle](motor-replay/examples/cycle.svg) · [Late response](motor-replay/examples/late.svg) · [Gap](motor-replay/examples/gap.svg) |
 
 ## A sensor that passes both endpoints
 
@@ -29,6 +30,7 @@ Run from the repository root with Node.js 20+, a C++17 compiler (`g++`) and Pyth
 
 ```sh
 python3 verify.py
+(cd motor-replay && python3 -m unittest discover -s tests -v)
 ```
 
-Add `--kicad` to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
+The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
