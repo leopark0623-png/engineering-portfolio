@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720" font-family="DejaVu Sans, sans-serif">
+<title>Two synthetic loads with the same current THD and different neutral RMS</title>
+<rect x="0" y="0" width="1080" height="720" rx="0" fill="#eef3f5"/>
+<rect x="0" y="0" width="1080" height="118" rx="0" fill="#142f41"/>
+<text x="38" y="48" font-size="32" fill="#ffffff" font-weight="700" text-anchor="start">Same current THD, different neutral current</text>
+<text x="39" y="88" font-size="18" fill="#bceada" font-weight="400" text-anchor="start">NeutralScope   /   Synthetic four-wire system   /   60 Hz   /   10 A fundamental per phase</text>
+<rect x="28" y="139" width="500" height="508" rx="12" fill="#ffffff"/>
+<text x="278" y="179" font-size="22" fill="#142f41" font-weight="700" text-anchor="middle">Third harmonic   /   180 Hz</text>
+<text x="278" y="211" font-size="17" fill="#415b69" font-weight="400" text-anchor="middle">Phase current THD   20.0%</text>
+<path d="M104.00 295.00 L211.00 295.00" fill="none" stroke="#165985" stroke-width="5"/>
+<polygon points="205.00,303.00 220.00,295.00 205.00,287.00" fill="#165985"/>
+<text x="162" y="277" font-size="16" fill="#165985" font-weight="700" text-anchor="middle">A</text>
+<path d="M220.00 295.00 L327.00 295.00" fill="none" stroke="#9b4272" stroke-width="5"/>
+<polygon points="321.00,303.00 336.00,295.00 321.00,287.00" fill="#9b4272"/>
+<text x="278" y="277" font-size="16" fill="#9b4272" font-weight="700" text-anchor="middle">B</text>
+<path d="M336.00 295.00 L443.00 295.00" fill="none" stroke="#067668" stroke-width="5"/>
+<polygon points="437.00,303.00 452.00,295.00 437.00,287.00" fill="#067668"/>
+<text x="394" y="277" font-size="16" fill="#067668" font-weight="700" text-anchor="middle">C</text>
+<text x="278" y="398" font-size="18" fill="#142f41" font-weight="700" text-anchor="middle">In phase · the vectors add</text>
+<path d="M100.00 441.00 L488.00 441.00" fill="none" stroke="#cfdce0" stroke-width="1"/>
+<text x="91" y="446.0" font-size="13" fill="#415b69" font-weight="400" text-anchor="end">10 A</text>
+<path d="M100.00 495.00 L488.00 495.00" fill="none" stroke="#cfdce0" stroke-width="1"/>
+<text x="91" y="500.0" font-size="13" fill="#415b69" font-weight="400" text-anchor="end">0 A</text>
+<path d="M100.00 549.00 L488.00 549.00" fill="none" stroke="#cfdce0" stroke-width="1"/>
+<text x="91" y="554.0" font-size="13" fill="#415b69" font-weight="400" text-anchor="end">-10 A</text>
+<polyline fill="none" stroke="#ba492a" stroke-width="3.5" points="100.00,538.04 106.06,531.63 112.12,522.06 118.19,510.16 124.25,496.96 130.31,483.58 136.38,471.19 142.44,460.85 148.50,453.45 154.56,449.63 160.62,449.72 166.69,453.70 172.75,461.25 178.81,471.70 184.88,484.15 190.94,497.54 197.00,510.71 203.06,522.53 209.12,531.98 215.19,538.24 221.25,540.78 227.31,539.38 233.38,534.15 239.44,525.55 245.50,514.33 251.56,501.43 257.62,487.99 263.69,475.14 269.75,464.01 275.81,455.55 281.88,450.48 287.94,449.25 294.00,451.96 300.06,458.37 306.12,467.94 312.19,479.84 318.25,493.04 324.31,506.42 330.38,518.81 336.44,529.15 342.50,536.55 348.56,540.37 354.62,540.28 360.69,536.30 366.75,528.75 372.81,518.30 378.88,505.85 384.94,492.46 391.00,479.29 397.06,467.47 403.12,458.02 409.19,451.76 415.25,449.22 421.31,450.62 427.38,455.85 433.44,464.45 439.50,475.67 445.56,488.57 451.62,502.01 457.69,514.86 463.75,525.99 469.81,534.45 475.88,539.52 481.94,540.75 488.00,538.04"/>
+<text x="278" y="575" font-size="15" fill="#415b69" font-weight="400" text-anchor="middle">Neutral waveform over 16.67 ms</text>
+<text x="278" y="622" font-size="26" fill="#ba492a" font-weight="700" text-anchor="middle">6.00 A neutral RMS</text>
+<rect x="552" y="139" width="500" height="508" rx="12" fill="#ffffff"/>
+<text x="802" y="179" font-size="22" fill="#142f41" font-weight="700" text-anchor="middle">Fifth harmonic   /   300 Hz</text>
+<text x="802" y="211" font-size="17" fill="#415b69" font-weight="400" text-anchor="middle">Phase current THD   20.0%</text>
+<path d="M744.00 337.00 L851.00 337.00" fill="none" stroke="#165985" stroke-width="5"/>
+<polygon points="845.00,345.00 860.00,337.00 845.00,329.00" fill="#165985"/>
+<text x="802" y="361" font-size="16" fill="#165985" font-weight="700" text-anchor="middle">A</text>
+<path d="M860.00 337.00 L806.50 244.34" fill="none" stroke="#9b4272" stroke-width="5"/>
+<polygon points="816.43,245.53 802.00,236.54 802.57,253.53" fill="#9b4272"/>
+<text x="853" y="281" font-size="16" fill="#9b4272" font-weight="700" text-anchor="middle">B</text>
+<path d="M802.00 236.54 L748.50 329.21" fill="none" stroke="#067668" stroke-width="5"/>
+<polygon points="744.57,320.01 744.00,337.00 758.43,328.01" fill="#067668"/>
+<text x="751" y="281" font-size="16" fill="#067668" font-weight="700" text-anchor="middle">C</text>
+<text x="802" y="398" font-size="18" fill="#142f41" font-weight="700" text-anchor="middle">120° apart · the vectors cancel</text>
+<path d="M624.00 441.00 L1012.00 441.00" fill="none" stroke="#cfdce0" stroke-width="1"/>
+<text x="615" y="446.0" font-size="13" fill="#415b69" font-weight="400" text-anchor="end">10 A</text>
+<path d="M624.00 495.00 L1012.00 495.00" fill="none" stroke="#cfdce0" stroke-width="1"/>
+<text x="615" y="500.0" font-size="13" fill="#415b69" font-weight="400" text-anchor="end">0 A</text>
+<path d="M624.00 549.00 L1012.00 549.00" fill="none" stroke="#cfdce0" stroke-width="1"/>
+<text x="615" y="554.0" font-size="13" fill="#415b69" font-weight="400" text-anchor="end">-10 A</text>
+<polyline fill="none" stroke="#00796b" stroke-width="3.5" points="624.00,495.00 630.06,495.00 636.12,495.00 642.19,495.00 648.25,495.00 654.31,495.00 660.38,495.00 666.44,495.00 672.50,495.00 678.56,495.00 684.62,495.00 690.69,495.00 696.75,495.00 702.81,495.00 708.88,495.00 714.94,495.00 721.00,495.00 727.06,495.00 733.12,495.00 739.19,495.00 745.25,495.00 751.31,495.00 757.38,495.00 763.44,495.00 769.50,495.00 775.56,495.00 781.62,495.00 787.69,495.00 793.75,495.00 799.81,495.00 805.88,495.00 811.94,495.00 818.00,495.00 824.06,495.00 830.12,495.00 836.19,495.00 842.25,495.00 848.31,495.00 854.38,495.00 860.44,495.00 866.50,495.00 872.56,495.00 878.62,495.00 884.69,495.00 890.75,495.00 896.81,495.00 902.88,495.00 908.94,495.00 915.00,495.00 921.06,495.00 927.12,495.00 933.19,495.00 939.25,495.00 945.31,495.00 951.38,495.00 957.44,495.00 963.50,495.00 969.56,495.00 975.62,495.00 981.69,495.00 987.75,495.00 993.81,495.00 999.88,495.00 1005.94,495.00 1012.00,495.00"/>
+<text x="802" y="575" font-size="15" fill="#415b69" font-weight="400" text-anchor="middle">Neutral waveform over 16.67 ms</text>
+<text x="802" y="622" font-size="26" fill="#00796b" font-weight="700" text-anchor="middle">0.00 A neutral RMS</text>
+<text x="540" y="689" font-size="16" fill="#415b69" font-weight="400" text-anchor="middle">Each arrow represents 2 A RMS. The neutral waveform comes from the sum of all three phase currents.</text>
+</svg>
