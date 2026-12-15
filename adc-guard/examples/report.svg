@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
+<rect width="100%" height="100%" fill="#f7faf9"/>
+<style>text{font:14px system-ui,sans-serif;fill:#163c3e}.title{font-size:20px;font-weight:700}.axis{stroke:#71908d}.signal{fill:none;stroke:#087f5b;stroke-width:3}</style>
+<text class="title" x="24" y="28">Synthetic ADC conversion and diagnostics</text>
+<line class="axis" x1="70" y1="315" x2="895" y2="315"/>
+<line class="axis" x1="70" y1="42" x2="70" y2="315"/>
+<text x="18" y="47">3300 mV</text><text x="37" y="320">0</text>
+<text x="760" y="345">sample index</text>
+<polyline class="signal" points="70.0,275.2 99.1,274.6 128.2,274.0 157.3,273.6 186.4,273.1 215.5,272.7 244.6,272.2 273.8,271.8 302.9,270.8 332.0,269.9 361.1,268.9 390.2,268.0 419.3,267.0 448.4,266.0 477.5,265.0 506.6,264.1 535.7,263.1 564.8,262.2 593.9,261.2 623.0,260.2 652.1,254.7 681.2,249.0 710.4,243.4 739.5,217.2 768.6,191.2 797.7,165.3 826.8,139.7 855.9,129.2 885.0,123.6"/>
+<circle cx="739.5" cy="217.2" r="5" fill="#c92a2a"><title>STEP</title></circle>
+<circle cx="797.7" cy="165.3" r="5" fill="#c92a2a"><title>RAIL</title></circle>
+<circle cx="826.8" cy="139.7" r="5" fill="#c92a2a"><title>RAIL</title></circle>
+<circle cx="855.9" cy="129.2" r="5" fill="#c92a2a"><title>STEP</title></circle>
+<text x="85" y="67" fill="#c92a2a">Red markers indicate STEP or RAIL diagnostics</text>
+</svg>

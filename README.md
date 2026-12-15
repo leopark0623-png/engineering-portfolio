@@ -10,7 +10,7 @@ Extract the ZIP and open `index.html`. The browser demos run locally without pac
 
 - **Software and algorithms** — [TimingGraph](timing-graph/) propagates setup and hold paths in linear time. [GridDrop](grid-drop/) reuses network solutions across 35 candidate sites. [Bass EQ Lab](bass-eq-lab/) tests a streaming C++ filter against an independent model.
 - **Circuit design** — Follow a signal through [Bass Head RevB](bass-head-revb/) and explore tolerance and cost in [CircuitLedger](circuitledger/).
-- **Embedded systems and automation** — Inspect a dropped sensor frame in [FrameTrace](frame-trace/), feedback delays in [Motor Replay](motor-replay/) and calibration errors in [LoopCheck](loopcheck/).
+- **Embedded systems and automation** — Verify fixed-point acquisition in [ADC Guard](adc-guard/), inspect a dropped sensor frame in [FrameTrace](frame-trace/), replay feedback delays in [Motor Replay](motor-replay/) and review calibration errors in [LoopCheck](loopcheck/).
 - **Power and instrumentation** — Compare [NeutralScope](neutral-scope/) harmonic currents and explore DC voltage drop in [GridDrop](grid-drop/).
 
 ## Project index
@@ -29,6 +29,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[GridDrop](grid-drop/)** · C++17, NumPy | Where should a second power feed go when the load moves? | [DC drop maps](grid-drop/examples/comparison.svg) · [35 candidate sites](grid-drop/examples/sites.csv) · [Solver](grid-drop/src/mesh.hpp) | [Repository](https://github.com/leopark0623-png/grid-drop) |
 | **[NeutralScope](neutral-scope/)** · Python, NumPy, SciPy | Can two loads with 20% phase current THD draw different neutral currents? | [Phasor comparison](neutral-scope/examples/comparison.svg) · [Synthetic capture](neutral-scope/examples/short.csv) · [Results](neutral-scope/examples/summary.csv) | [Repository](https://github.com/leopark0623-png/neutral-scope) |
 | **[TimingGraph](timing-graph/)** · Python, graph algorithms | Which path limits setup margin, and can a faster path fail hold timing? | [Slack chart](timing-graph/examples/report.svg) · [Synthetic netlist](timing-graph/examples/pipeline.json) · [Tests](timing-graph/tests/) | [Repository](https://github.com/leopark0623-png/timing-graph) |
+| **[ADC Guard](adc-guard/)** · C++20, Python | Can fixed-point ADC conversion stay monotonic while detecting rail and step faults? | [Diagnostic plot](adc-guard/examples/report.svg) · [Synthetic samples](adc-guard/examples/synthetic.csv) · [C++ pipeline](adc-guard/src/adc_guard.cpp) | — |
 
 ## A sensor that passes both endpoints
 
@@ -52,6 +53,7 @@ python3 verify.py
 (cd grid-drop && python3 -B -m unittest discover -s tests -v)
 (cd neutral-scope && OPENBLAS_NUM_THREADS=1 python3 -B -m unittest discover -s tests -v)
 (cd timing-graph && python3 -B -m unittest discover -s tests -v && python3 -B verify.py)
+(cd adc-guard && python3 -B -m unittest discover -s tests -v && python3 -B verify.py)
 ```
 
-The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). The third command builds and tests [Bass EQ Lab](bass-eq-lab/README.md#verification-and-limits). The fourth checks [FrameTrace](frame-trace/README.md#verification-and-limits) against a synthetic byte stream. The fifth compares [GridDrop](grid-drop/README.md#verification-and-limits) with independent circuit solutions. The sixth checks [NeutralScope](neutral-scope/README.md#verification-and-limits) against analytical and FFT references. The seventh checks [TimingGraph](timing-graph/README.md#limits) against exhaustive path enumeration and regenerates its saved reports. Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
+The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). The third command builds and tests [Bass EQ Lab](bass-eq-lab/README.md#verification-and-limits). The fourth checks [FrameTrace](frame-trace/README.md#verification-and-limits) against a synthetic byte stream. The fifth compares [GridDrop](grid-drop/README.md#verification-and-limits) with independent circuit solutions. The sixth checks [NeutralScope](neutral-scope/README.md#verification-and-limits) against analytical and FFT references. The seventh checks [TimingGraph](timing-graph/README.md#limits) against exhaustive path enumeration and regenerates its saved reports. The eighth compiles [ADC Guard](adc-guard/README.md#limits), tests every 12-bit code and regenerates its synthetic CSV and SVG. Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
