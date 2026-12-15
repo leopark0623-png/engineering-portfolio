@@ -6,6 +6,14 @@ These projects explore how to check a design against a second source of evidence
 
 Extract the ZIP and open `index.html`. The browser demos run locally without package installation. Motor Replay includes three viewable timelines and a Python command-line tool. Bass EQ Lab includes a level-matched audio player.
 
+## Where to start
+
+- **Software and algorithms** — [GridDrop](grid-drop/) reuses network solutions across 35 candidate sites. [Bass EQ Lab](bass-eq-lab/) tests a streaming C++ filter against an independent model.
+- **Circuit design** — Follow a signal through [Bass Head RevB](bass-head-revb/) and explore tolerance and cost in [CircuitLedger](circuitledger/).
+- **Embedded systems and automation** — Inspect a dropped sensor frame in [FrameTrace](frame-trace/), feedback delays in [Motor Replay](motor-replay/) and calibration errors in [LoopCheck](loopcheck/).
+
+## Project index
+
 | Project | Engineering question | Evidence |
 | --- | --- | --- |
 | **[Bass Head RevB](bass-head-revb/)** · KiCad, Python | How much of a five-string bass's low B passes through the switchable high-pass filter? | [Nine schematic sheets](bass-head-revb/Bass_Head_RevB_Schematic.pdf) · [Design report](bass-head-revb/Bass_Head_RevB_Engineering_Report.pdf) · [AC sweep](bass-head-revb/verification/integrated_ac_response.csv) |
@@ -15,6 +23,7 @@ Extract the ZIP and open `index.html`. The browser demos run locally without pac
 | **[Motor Replay](motor-replay/)** · Python | Did a motor miss its deadline, or was feedback missing? | [Normal cycle](motor-replay/examples/cycle.svg) · [Late response](motor-replay/examples/late.svg) · [Gap](motor-replay/examples/gap.svg) |
 | **[Bass EQ Lab](bass-eq-lab/)** · C++17, Python | Why does an 80 Hz boost of 5 dB produce 4.87 dB with all bands active? | [6.4 s audio comparison](bass-eq-lab/examples/bass-ab.wav) · [Response plot](bass-eq-lab/examples/response.svg) · [Tests](bass-eq-lab/tests/) |
 | **[FrameTrace](frame-trace/)** · C11, Python | Can a receiver reject a corrupted sensor frame and still count a gap across counter wraparound? | [Annotated trace](frame-trace/examples/trace.svg) · [Event log](frame-trace/examples/events.csv) · [Decoder](frame-trace/src/frame.c) |
+| **[GridDrop](grid-drop/)** · C++17, NumPy | Where should a second power feed go when the load moves? | [DC drop maps](grid-drop/examples/comparison.svg) · [35 candidate sites](grid-drop/examples/sites.csv) · [Solver](grid-drop/src/mesh.hpp) |
 
 ## A sensor that passes both endpoints
 
@@ -35,6 +44,7 @@ python3 verify.py
 (cd motor-replay && python3 -m unittest discover -s tests -v)
 (cd bass-eq-lab && python3 -B -m unittest discover -s tests -v)
 (cd frame-trace && python3 -B -m unittest discover -s tests -v)
+(cd grid-drop && python3 -B -m unittest discover -s tests -v)
 ```
 
-The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). The third command builds and tests [Bass EQ Lab](bass-eq-lab/README.md#verification-and-limits). The fourth checks [FrameTrace](frame-trace/README.md#verification-and-limits) against a synthetic byte stream. Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
+The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). The third command builds and tests [Bass EQ Lab](bass-eq-lab/README.md#verification-and-limits). The fourth checks [FrameTrace](frame-trace/README.md#verification-and-limits) against a synthetic byte stream. The fifth compares [GridDrop](grid-drop/README.md#verification-and-limits) with independent circuit solutions. Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.

@@ -1,0 +1,31 @@
+# Synthetic 12 x 8 DC interconnect. Coordinates start at top left.
+mesh 12 8
+# Horizontal link, vertical link and each feed in milliohms
+mohm 12 18 8
+fixed 0 3
+baseline 4 0
+
+# Mutually exclusive operating points. Currents in amperes.
+case compute
+load 5 3 0.65
+load 6 3 0.70
+load 5 4 0.65
+load 6 4 0.70
+load 9 1 0.15
+load 8 6 0.15
+
+case io
+load 10 1 0.80
+load 10 2 0.65
+load 9 2 0.65
+load 9 3 0.40
+load 4 4 0.30
+load 4 5 0.20
+
+case memory
+load 3 6 0.65
+load 4 6 0.75
+load 5 6 0.75
+load 6 6 0.45
+load 7 4 0.20
+load 8 3 0.20

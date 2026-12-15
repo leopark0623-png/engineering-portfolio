@@ -31,5 +31,9 @@
 <p>A corrupted sensor frame arrives as the counter wraps from 255 to 0. Follow the C decoder through 85 synthetic bytes to see why one CRC failure and one counter gap describe the same lost reading.</p>
 <nav><a href="frame-trace/examples/trace.svg">Inspect trace</a><a href="frame-trace/examples/events.csv" download>Event CSV</a><a href="frame-trace/src/frame.c">C decoder</a></nav></div>
 <a href="frame-trace/examples/trace.svg"><img src="frame-trace/examples/trace.svg" alt="Four accepted readings, two withheld and three rejected in a synthetic UART capture"></a></article>
+<article><div><small>08 &nbsp; POWER INTEGRITY</small><h2>GridDrop</h2>
+<p>Move one of two feeds on a synthetic resistor mesh. Compare 35 perimeter sites under three load patterns and see why the best site for I/O differs from the best choice across all cases.</p>
+<nav><a href="grid-drop/examples/comparison.svg">Compare voltage maps</a><a href="grid-drop/examples/sites.csv" download>Site rankings</a><a href="grid-drop/examples/board.grid" download>Model input</a></nav></div>
+<a href="grid-drop/examples/comparison.svg"><img src="grid-drop/examples/comparison.svg" alt="Modelled peak voltage drop falls from 55.63 to 42.57 millivolts by moving the second feed"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
