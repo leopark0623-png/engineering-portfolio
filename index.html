@@ -8,36 +8,36 @@
 <body><main>
 <header><h1>Electrical engineering portfolio</h1><p>Analog and digital audio, circuit economics, materials testing and industrial instrumentation.</p></header>
 <article><div><small>01 &nbsp; ANALOG DESIGN</small><h2>Bass Head RevB</h2><p>Nine KiCad sheets connect an instrument input to a three-band EQ and a power module. Compare two high-pass settings at the 30.87 Hz low B of a five-string bass.</p>
-<nav><a href="bass-head-revb/Bass_Head_RevB_Schematic.pdf">Open schematic</a><a href="bass-head-revb/Bass_Head_RevB_Engineering_Report.pdf">Design report</a><a href="bass-head-revb/BOM.csv">Parts list</a></nav></div>
+<nav><a href="bass-head-revb/Bass_Head_RevB_Schematic.pdf">Open schematic</a><a href="bass-head-revb/Bass_Head_RevB_Engineering_Report.pdf">Design report</a><a href="bass-head-revb/BOM.csv">Parts list</a><a href="https://github.com/leopark0623-png/bass-head-revb" aria-label="Bass Head RevB repository on GitHub">GitHub repository</a></nav></div>
 <a href="bass-head-revb/verification/eq_response.png"><img src="bass-head-revb/verification/eq_response.png" alt="Calculated frequency response of the RevB equalizer and filter"></a></article>
 <article><div><small>02 &nbsp; INDUSTRIAL INSTRUMENTATION</small><h2>LoopCheck</h2><p>Inspect a 4–20 mA transmitter whose endpoints pass while the rising sweep exceeds its tolerance at midrange. Adjust the allowance to see which readings require review.</p>
-<nav><a href="loopcheck/index.html">Open LoopCheck</a><a href="loopcheck/examples/drift.csv" download>Sample CSV</a></nav></div>
+<nav><a href="loopcheck/index.html">Open LoopCheck</a><a href="loopcheck/examples/drift.csv" download>Sample CSV</a><a href="https://github.com/leopark0623-png/loopcheck" aria-label="LoopCheck repository on GitHub">GitHub repository</a></nav></div>
 <a href="loopcheck/index.html"><img src="loopcheck/preview.svg" alt="Rising error peaks at 0.32 percent of span at midpoint"></a></article>
 <section>
 <article><small>03 &nbsp; ELECTRONICS</small><h2>CircuitLedger</h2><p>Check divider tolerances or examine material costs. Import the 157-row RevB example under BOM &amp; Production to reproduce the CAD 1,077 parts scenario.</p>
-<nav><a href="circuitledger/dist/CircuitLedger_Offline.html">Open CircuitLedger</a><a href="circuitledger/examples/revb.csv" download>RevB sample CSV</a></nav></article>
+<nav><a href="circuitledger/dist/CircuitLedger_Offline.html">Open CircuitLedger</a><a href="circuitledger/examples/revb.csv" download>RevB sample CSV</a><a href="https://github.com/leopark0623-png/circuitledger" aria-label="CircuitLedger repository on GitHub">GitHub repository</a></nav></article>
 <article><small>04 &nbsp; TEST DATA</small><h2>BraidLab</h2><p>Compare composite tensile, creep and thermal data in an independent research prototype. Try the synthetic specimens and change the fit interval to examine its effect.</p>
-<nav><a href="braidlab/dist/BraidLab_Offline.html">Open BraidLab</a><a href="braidlab/dist/review-report/report.html">Sample report</a></nav></article>
+<nav><a href="braidlab/dist/BraidLab_Offline.html">Open BraidLab</a><a href="braidlab/dist/review-report/report.html">Sample report</a><a href="https://github.com/leopark0623-png/braidlab" aria-label="BraidLab repository on GitHub">GitHub repository</a></nav></article>
 </section>
 <article style="border-top:1px solid #b7cfca"><div><small>05 &nbsp; INDUSTRIAL AUTOMATION</small><h2>Motor Replay</h2><p>Compare a logged run command with synthetic speed samples. A delayed response misses the start deadline. A missing interval leaves the same decision unresolved.</p>
-<nav><a href="motor-replay/examples/cycle.svg">Normal cycle</a><a href="motor-replay/examples/late.svg">Late response</a><a href="motor-replay/examples/gap.svg">Missing samples</a></nav></div>
+<nav><a href="motor-replay/examples/cycle.svg">Normal cycle</a><a href="motor-replay/examples/late.svg">Late response</a><a href="motor-replay/examples/gap.svg">Missing samples</a><a href="https://github.com/leopark0623-png/motor-replay" aria-label="Motor Replay repository on GitHub">GitHub repository</a></nav></div>
 <a href="motor-replay/examples/cycle.svg"><img src="motor-replay/examples/cycle.svg" alt="Synthetic command and feedback with confirmed motion at 600 ms and a confirmed stop at 1400 ms"></a></article>
 <article><div><small>06 &nbsp; AUDIO DSP</small><h2>Bass EQ Lab</h2>
 <p>Hear the same synthetic bass line twice. At 3.2 seconds the three-band EQ takes over. Both halves have matching RMS levels.</p>
 <audio controls preload="metadata" style="width:100%;margin-bottom:14px" aria-label="Original bass line followed by the equalized version" src="bass-eq-lab/examples/bass-ab.wav"></audio>
-<nav><a href="bass-eq-lab/examples/bass-ab.wav" download>Download WAV</a><a href="bass-eq-lab/examples/response.csv" download>Response CSV</a><a href="bass-eq-lab/src/bass_eq.hpp">C++ filter</a></nav></div>
+<nav><a href="bass-eq-lab/examples/bass-ab.wav" download>Download WAV</a><a href="bass-eq-lab/examples/response.csv" download>Response CSV</a><a href="bass-eq-lab/src/bass_eq.hpp">C++ filter</a><a href="https://github.com/leopark0623-png/bass-eq-lab" aria-label="Bass EQ Lab repository on GitHub">GitHub repository</a></nav></div>
 <a href="bass-eq-lab/examples/response.svg"><img src="bass-eq-lab/examples/response.svg" alt="Computed response and C++ impulse measurements agree at +4.87 dB at 80 Hz and −4.61 dB at 450 Hz"></a></article>
 <article><div><small>07 &nbsp; EMBEDDED C</small><h2>FrameTrace</h2>
 <p>A corrupted sensor frame arrives as the counter wraps from 255 to 0. Follow the C decoder through 85 synthetic bytes to see why one CRC failure and one counter gap describe the same lost reading.</p>
-<nav><a href="frame-trace/examples/trace.svg">Inspect trace</a><a href="frame-trace/examples/events.csv" download>Event CSV</a><a href="frame-trace/src/frame.c">C decoder</a></nav></div>
+<nav><a href="frame-trace/examples/trace.svg">Inspect trace</a><a href="frame-trace/examples/events.csv" download>Event CSV</a><a href="frame-trace/src/frame.c">C decoder</a><a href="https://github.com/leopark0623-png/frame-trace" aria-label="FrameTrace repository on GitHub">GitHub repository</a></nav></div>
 <a href="frame-trace/examples/trace.svg"><img src="frame-trace/examples/trace.svg" alt="Four accepted readings, two withheld and three rejected in a synthetic UART capture"></a></article>
 <article><div><small>08 &nbsp; POWER INTEGRITY</small><h2>GridDrop</h2>
 <p>Move one of two feeds on a synthetic resistor mesh. Compare 35 perimeter sites under three load patterns and see why the best site for I/O differs from the best choice across all cases.</p>
-<nav><a href="grid-drop/examples/comparison.svg">Compare voltage maps</a><a href="grid-drop/examples/sites.csv" download>Site rankings</a><a href="grid-drop/examples/board.grid" download>Model input</a></nav></div>
+<nav><a href="grid-drop/examples/comparison.svg">Compare voltage maps</a><a href="grid-drop/examples/sites.csv" download>Site rankings</a><a href="grid-drop/examples/board.grid" download>Model input</a><a href="https://github.com/leopark0623-png/grid-drop" aria-label="GridDrop repository on GitHub">GitHub repository</a></nav></div>
 <a href="grid-drop/examples/comparison.svg"><img src="grid-drop/examples/comparison.svg" alt="Modelled peak voltage drop falls from 55.63 to 42.57 millivolts by moving the second feed"></a></article>
 <article><div><small>09 &nbsp; POWER QUALITY</small><h2>NeutralScope</h2>
 <p>Both synthetic loads have 20% phase current distortion. Follow the harmonic vectors to see why one draws 6 A RMS in the neutral and the other nearly zero.</p>
-<nav><a href="neutral-scope/examples/comparison.svg">Compare phasors</a><a href="neutral-scope/examples/short.csv" download>Sample CSV</a><a href="neutral-scope/examples/summary.csv" download>Results CSV</a></nav></div>
+<nav><a href="neutral-scope/examples/comparison.svg">Compare phasors</a><a href="neutral-scope/examples/short.csv" download>Sample CSV</a><a href="neutral-scope/examples/summary.csv" download>Results CSV</a><a href="https://github.com/leopark0623-png/neutral-scope" aria-label="NeutralScope repository on GitHub">GitHub repository</a></nav></div>
 <a href="neutral-scope/examples/comparison.svg"><img src="neutral-scope/examples/comparison.svg" alt="Three equal third harmonics add to 6 A while balanced fifth harmonics cancel"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>

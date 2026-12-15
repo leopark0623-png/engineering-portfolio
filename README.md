@@ -2,7 +2,7 @@
 
 These projects explore how to check a design against a second source of evidence, from a KiCad netlist to a synthetic sensor sweep.
 
-**[Download the portfolio](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)** · [Verification record](VERIFICATION.md) · [Amplifier schematic](bass-head-revb/Bass_Head_RevB_Schematic.pdf)
+**[Download the portfolio](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)** · [Project index](#project-index) · [Verification record](VERIFICATION.md) · [Amplifier schematic](bass-head-revb/Bass_Head_RevB_Schematic.pdf)
 
 Extract the ZIP and open `index.html`. The browser demos run locally without package installation. Motor Replay includes three viewable timelines and a Python command-line tool. Bass EQ Lab includes a level-matched audio player.
 
@@ -15,17 +15,19 @@ Extract the ZIP and open `index.html`. The browser demos run locally without pac
 
 ## Project index
 
-| Project | Engineering question | Evidence |
-| --- | --- | --- |
-| **[Bass Head RevB](bass-head-revb/)** · KiCad, Python | How much of a five-string bass's low B passes through the switchable high-pass filter? | [Nine schematic sheets](bass-head-revb/Bass_Head_RevB_Schematic.pdf) · [Design report](bass-head-revb/Bass_Head_RevB_Engineering_Report.pdf) · [AC sweep](bass-head-revb/verification/integrated_ac_response.csv) |
-| **[CircuitLedger](circuitledger/)** · JavaScript, C++17 | What do component tolerance and purchasing assumptions change in an electronics design? | [Circuit model](circuitledger/docs/MODEL_NOTES.md) · [Numerical reference](circuitledger/native/reference.cpp) · [RevB parts example](circuitledger/examples/revb.csv) |
-| **[BraidLab](braidlab/)** · JavaScript, SciPy | How do sample geometry, fit window and calibration affect a composite test result? | [Methods](braidlab/docs/METHODS.md) · [Synthetic specimen data](braidlab/dist/examples/) · [Research context](braidlab/docs/RESEARCH_BRIEF.md) |
-| **[LoopCheck](loopcheck/)** · JavaScript, Node.js | Can a transmitter meet both endpoints and still miss a midrange tolerance? | [Paired readings](loopcheck/examples/drift.csv) · [Decision logic](loopcheck/engine.js) · [Tests](loopcheck/tests/) |
-| **[Motor Replay](motor-replay/)** · Python | Did a motor miss its deadline, or was feedback missing? | [Normal cycle](motor-replay/examples/cycle.svg) · [Late response](motor-replay/examples/late.svg) · [Gap](motor-replay/examples/gap.svg) |
-| **[Bass EQ Lab](bass-eq-lab/)** · C++17, Python | Why does an 80 Hz boost of 5 dB produce 4.87 dB with all bands active? | [6.4 s audio comparison](bass-eq-lab/examples/bass-ab.wav) · [Response plot](bass-eq-lab/examples/response.svg) · [Tests](bass-eq-lab/tests/) |
-| **[FrameTrace](frame-trace/)** · C11, Python | Can a receiver reject a corrupted sensor frame and still count a gap across counter wraparound? | [Annotated trace](frame-trace/examples/trace.svg) · [Event log](frame-trace/examples/events.csv) · [Decoder](frame-trace/src/frame.c) |
-| **[GridDrop](grid-drop/)** · C++17, NumPy | Where should a second power feed go when the load moves? | [DC drop maps](grid-drop/examples/comparison.svg) · [35 candidate sites](grid-drop/examples/sites.csv) · [Solver](grid-drop/src/mesh.hpp) |
-| **[NeutralScope](neutral-scope/)** · Python, NumPy, SciPy | Can two loads with 20% phase current THD draw different neutral currents? | [Phasor comparison](neutral-scope/examples/comparison.svg) · [Synthetic capture](neutral-scope/examples/short.csv) · [Results](neutral-scope/examples/summary.csv) |
+Select a project name to browse its folder in this portfolio. Use the **Repository** link to clone or download that project on its own.
+
+| Project | Engineering question | Evidence | Standalone |
+| --- | --- | --- | --- |
+| **[Bass Head RevB](bass-head-revb/)** · KiCad, Python | How much of a five-string bass's low B passes through the switchable high-pass filter? | [Nine schematic sheets](bass-head-revb/Bass_Head_RevB_Schematic.pdf) · [Design report](bass-head-revb/Bass_Head_RevB_Engineering_Report.pdf) · [AC sweep](bass-head-revb/verification/integrated_ac_response.csv) | [Repository](https://github.com/leopark0623-png/bass-head-revb) |
+| **[CircuitLedger](circuitledger/)** · JavaScript, C++17 | What do component tolerance and purchasing assumptions change in an electronics design? | [Circuit model](circuitledger/docs/MODEL_NOTES.md) · [Numerical reference](circuitledger/native/reference.cpp) · [RevB parts example](circuitledger/examples/revb.csv) | [Repository](https://github.com/leopark0623-png/circuitledger) |
+| **[BraidLab](braidlab/)** · JavaScript, SciPy | How do sample geometry, fit window and calibration affect a composite test result? | [Methods](braidlab/docs/METHODS.md) · [Synthetic specimen data](braidlab/dist/examples/) · [Research context](braidlab/docs/RESEARCH_BRIEF.md) | [Repository](https://github.com/leopark0623-png/braidlab) |
+| **[LoopCheck](loopcheck/)** · JavaScript, Node.js | Can a transmitter meet both endpoints and still miss a midrange tolerance? | [Paired readings](loopcheck/examples/drift.csv) · [Decision logic](loopcheck/engine.js) · [Tests](loopcheck/tests/) | [Repository](https://github.com/leopark0623-png/loopcheck) |
+| **[Motor Replay](motor-replay/)** · Python | Did a motor miss its deadline, or was feedback missing? | [Normal cycle](motor-replay/examples/cycle.svg) · [Late response](motor-replay/examples/late.svg) · [Gap](motor-replay/examples/gap.svg) | [Repository](https://github.com/leopark0623-png/motor-replay) |
+| **[Bass EQ Lab](bass-eq-lab/)** · C++17, Python | Why does an 80 Hz boost of 5 dB produce 4.87 dB with all bands active? | [6.4 s audio comparison](bass-eq-lab/examples/bass-ab.wav) · [Response plot](bass-eq-lab/examples/response.svg) · [Tests](bass-eq-lab/tests/) | [Repository](https://github.com/leopark0623-png/bass-eq-lab) |
+| **[FrameTrace](frame-trace/)** · C11, Python | Can a receiver reject a corrupted sensor frame and still count a gap across counter wraparound? | [Annotated trace](frame-trace/examples/trace.svg) · [Event log](frame-trace/examples/events.csv) · [Decoder](frame-trace/src/frame.c) | [Repository](https://github.com/leopark0623-png/frame-trace) |
+| **[GridDrop](grid-drop/)** · C++17, NumPy | Where should a second power feed go when the load moves? | [DC drop maps](grid-drop/examples/comparison.svg) · [35 candidate sites](grid-drop/examples/sites.csv) · [Solver](grid-drop/src/mesh.hpp) | [Repository](https://github.com/leopark0623-png/grid-drop) |
+| **[NeutralScope](neutral-scope/)** · Python, NumPy, SciPy | Can two loads with 20% phase current THD draw different neutral currents? | [Phasor comparison](neutral-scope/examples/comparison.svg) · [Synthetic capture](neutral-scope/examples/short.csv) · [Results](neutral-scope/examples/summary.csv) | [Repository](https://github.com/leopark0623-png/neutral-scope) |
 
 ## A sensor that passes both endpoints
 
