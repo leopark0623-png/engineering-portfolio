@@ -1,0 +1,10 @@
+bytes_consumed,status,seq,temp_centi_c,bus_mv,missing
+13,first,254,2429,3301,0
+24,ok,255,2430,3299,0
+34,bad_crc,,,,
+44,gap,1,2445,3288,1
+54,duplicate,1,,,
+64,uncertain,0,,,
+70,bad_escape,,,,
+80,ok,2,2450,3290,0
+85,truncated,,,,

@@ -27,5 +27,9 @@
 <audio controls preload="metadata" style="width:100%;margin-bottom:14px" aria-label="Original bass line followed by the equalized version" src="bass-eq-lab/examples/bass-ab.wav"></audio>
 <nav><a href="bass-eq-lab/examples/bass-ab.wav" download>Download WAV</a><a href="bass-eq-lab/examples/response.csv" download>Response CSV</a><a href="bass-eq-lab/src/bass_eq.hpp">C++ filter</a></nav></div>
 <a href="bass-eq-lab/examples/response.svg"><img src="bass-eq-lab/examples/response.svg" alt="Computed response and C++ impulse measurements agree at +4.87 dB at 80 Hz and −4.61 dB at 450 Hz"></a></article>
+<article><div><small>07 &nbsp; EMBEDDED C</small><h2>FrameTrace</h2>
+<p>A corrupted sensor frame arrives as the counter wraps from 255 to 0. Follow the C decoder through 85 synthetic bytes to see why one CRC failure and one counter gap describe the same lost reading.</p>
+<nav><a href="frame-trace/examples/trace.svg">Inspect trace</a><a href="frame-trace/examples/events.csv" download>Event CSV</a><a href="frame-trace/src/frame.c">C decoder</a></nav></div>
+<a href="frame-trace/examples/trace.svg"><img src="frame-trace/examples/trace.svg" alt="Four accepted readings, two withheld and three rejected in a synthetic UART capture"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>

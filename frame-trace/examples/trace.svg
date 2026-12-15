@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="586" viewBox="0 0 980 586" font-family="DejaVu Sans,sans-serif">
+<title>FrameTrace synthetic capture with two counter holds and three rejected records</title>
+<rect x="0" y="0" width="980" height="586" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="980" height="88" rx="0" fill="#103138"/>
+<text x="30" y="38" fill="#ffffff" font-size="26" font-weight="700">FrameTrace</text>
+<text x="30" y="65" fill="#a6e3d8" font-size="16" font-weight="400">Synthetic UART capture   /   85 bytes</text>
+<rect x="534" y="24" width="128" height="40" rx="8" fill="#ffffff"/>
+<text x="551" y="50" fill="#08735e" font-size="17" font-weight="700">4  Keep</text>
+<rect x="676" y="24" width="128" height="40" rx="8" fill="#ffffff"/>
+<text x="693" y="50" fill="#925400" font-size="17" font-weight="700">2  Hold</text>
+<rect x="818" y="24" width="128" height="40" rx="8" fill="#ffffff"/>
+<text x="835" y="50" fill="#ac392d" font-size="17" font-weight="700">3  Reject</text>
+<text x="32" y="124" fill="#486464" font-size="14" font-weight="700">BYTE</text>
+<text x="129" y="124" fill="#486464" font-size="14" font-weight="700">STATUS</text>
+<text x="305" y="124" fill="#486464" font-size="14" font-weight="700">SEQ</text>
+<text x="395" y="124" fill="#486464" font-size="14" font-weight="700">TEMP</text>
+<text x="545" y="124" fill="#486464" font-size="14" font-weight="700">BUS</text>
+<text x="650" y="124" fill="#486464" font-size="14" font-weight="700">INTERPRETATION</text>
+<rect x="18" y="136" width="944" height="41" rx="0" fill="#f0f6f5"/>
+<rect x="18" y="136" width="5" height="41" rx="0" fill="#08735e"/>
+<text x="32" y="163" fill="#183638" font-size="16" font-weight="400">13</text>
+<text x="129" y="163" fill="#08735e" font-size="16" font-weight="700">first</text>
+<text x="305" y="163" fill="#183638" font-size="16" font-weight="400">254</text>
+<text x="395" y="163" fill="#183638" font-size="16" font-weight="400">24.29 °C</text>
+<text x="545" y="163" fill="#183638" font-size="16" font-weight="400">3.301 V</text>
+<text x="650" y="163" fill="#183638" font-size="16" font-weight="400">Set the first trusted counter.</text>
+<rect x="18" y="179" width="944" height="41" rx="0" fill="#fafcfc"/>
+<rect x="18" y="179" width="5" height="41" rx="0" fill="#08735e"/>
+<text x="32" y="206" fill="#183638" font-size="16" font-weight="400">24</text>
+<text x="129" y="206" fill="#08735e" font-size="16" font-weight="700">ok</text>
+<text x="305" y="206" fill="#183638" font-size="16" font-weight="400">255</text>
+<text x="395" y="206" fill="#183638" font-size="16" font-weight="400">24.30 °C</text>
+<text x="545" y="206" fill="#183638" font-size="16" font-weight="400">3.299 V</text>
+<text x="650" y="206" fill="#183638" font-size="16" font-weight="400">Counter advances by one.</text>
+<rect x="18" y="222" width="944" height="41" rx="0" fill="#f0f6f5"/>
+<rect x="18" y="222" width="5" height="41" rx="0" fill="#ac392d"/>
+<text x="32" y="249" fill="#183638" font-size="16" font-weight="400">34</text>
+<text x="129" y="249" fill="#ac392d" font-size="16" font-weight="700">bad_crc</text>
+<text x="305" y="249" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="395" y="249" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="545" y="249" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="650" y="249" fill="#183638" font-size="16" font-weight="400">One bit flipped in transit.</text>
+<rect x="18" y="265" width="944" height="41" rx="0" fill="#fafcfc"/>
+<rect x="18" y="265" width="5" height="41" rx="0" fill="#08735e"/>
+<text x="32" y="292" fill="#183638" font-size="16" font-weight="400">44</text>
+<text x="129" y="292" fill="#08735e" font-size="16" font-weight="700">gap</text>
+<text x="305" y="292" fill="#183638" font-size="16" font-weight="400">1</text>
+<text x="395" y="292" fill="#183638" font-size="16" font-weight="400">24.45 °C</text>
+<text x="545" y="292" fill="#183638" font-size="16" font-weight="400">3.288 V</text>
+<text x="650" y="292" fill="#183638" font-size="16" font-weight="400">255 → 1 skips counter 0.</text>
+<rect x="18" y="308" width="944" height="41" rx="0" fill="#f0f6f5"/>
+<rect x="18" y="308" width="5" height="41" rx="0" fill="#925400"/>
+<text x="32" y="335" fill="#183638" font-size="16" font-weight="400">54</text>
+<text x="129" y="335" fill="#925400" font-size="16" font-weight="700">duplicate</text>
+<text x="305" y="335" fill="#183638" font-size="16" font-weight="400">1</text>
+<text x="395" y="335" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="545" y="335" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="650" y="335" fill="#183638" font-size="16" font-weight="400">Repeat of the last counter.</text>
+<rect x="18" y="351" width="944" height="41" rx="0" fill="#fafcfc"/>
+<rect x="18" y="351" width="5" height="41" rx="0" fill="#925400"/>
+<text x="32" y="378" fill="#183638" font-size="16" font-weight="400">64</text>
+<text x="129" y="378" fill="#925400" font-size="16" font-weight="700">uncertain</text>
+<text x="305" y="378" fill="#183638" font-size="16" font-weight="400">0</text>
+<text x="395" y="378" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="545" y="378" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="650" y="378" fill="#183638" font-size="16" font-weight="400">Older sample or a long gap?</text>
+<rect x="18" y="394" width="944" height="41" rx="0" fill="#f0f6f5"/>
+<rect x="18" y="394" width="5" height="41" rx="0" fill="#ac392d"/>
+<text x="32" y="421" fill="#183638" font-size="16" font-weight="400">70</text>
+<text x="129" y="421" fill="#ac392d" font-size="16" font-weight="700">bad_escape</text>
+<text x="305" y="421" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="395" y="421" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="545" y="421" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="650" y="421" fill="#183638" font-size="16" font-weight="400">Invalid byte after 0x7D.</text>
+<rect x="18" y="437" width="944" height="41" rx="0" fill="#fafcfc"/>
+<rect x="18" y="437" width="5" height="41" rx="0" fill="#08735e"/>
+<text x="32" y="464" fill="#183638" font-size="16" font-weight="400">80</text>
+<text x="129" y="464" fill="#08735e" font-size="16" font-weight="700">ok</text>
+<text x="305" y="464" fill="#183638" font-size="16" font-weight="400">2</text>
+<text x="395" y="464" fill="#183638" font-size="16" font-weight="400">24.50 °C</text>
+<text x="545" y="464" fill="#183638" font-size="16" font-weight="400">3.290 V</text>
+<text x="650" y="464" fill="#183638" font-size="16" font-weight="400">Counter advances by one.</text>
+<rect x="18" y="480" width="944" height="41" rx="0" fill="#f0f6f5"/>
+<rect x="18" y="480" width="5" height="41" rx="0" fill="#ac392d"/>
+<text x="32" y="507" fill="#183638" font-size="16" font-weight="400">85</text>
+<text x="129" y="507" fill="#ac392d" font-size="16" font-weight="700">truncated</text>
+<text x="305" y="507" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="395" y="507" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="545" y="507" fill="#183638" font-size="16" font-weight="400">—</text>
+<text x="650" y="507" fill="#183638" font-size="16" font-weight="400">Capture ends mid-frame.</text>
+<text x="30" y="559" fill="#486464" font-size="16" font-weight="400">Only accepted readings advance the counter. Byte positions count from 1.</text>
+</svg>

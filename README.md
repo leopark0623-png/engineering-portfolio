@@ -14,6 +14,7 @@ Extract the ZIP and open `index.html`. The browser demos run locally without pac
 | **[LoopCheck](loopcheck/)** · JavaScript, Node.js | Can a transmitter meet both endpoints and still miss a midrange tolerance? | [Paired readings](loopcheck/examples/drift.csv) · [Decision logic](loopcheck/engine.js) · [Tests](loopcheck/tests/) |
 | **[Motor Replay](motor-replay/)** · Python | Did a motor miss its deadline, or was feedback missing? | [Normal cycle](motor-replay/examples/cycle.svg) · [Late response](motor-replay/examples/late.svg) · [Gap](motor-replay/examples/gap.svg) |
 | **[Bass EQ Lab](bass-eq-lab/)** · C++17, Python | Why does an 80 Hz boost of 5 dB produce 4.87 dB with all bands active? | [6.4 s audio comparison](bass-eq-lab/examples/bass-ab.wav) · [Response plot](bass-eq-lab/examples/response.svg) · [Tests](bass-eq-lab/tests/) |
+| **[FrameTrace](frame-trace/)** · C11, Python | Can a receiver reject a corrupted sensor frame and still count a gap across counter wraparound? | [Annotated trace](frame-trace/examples/trace.svg) · [Event log](frame-trace/examples/events.csv) · [Decoder](frame-trace/src/frame.c) |
 
 ## A sensor that passes both endpoints
 
@@ -27,12 +28,13 @@ Start with the [calculated response](bass-head-revb/verification/eq_response.png
 
 ## Reproduce the checks
 
-Run from the repository root with Node.js 20+, a C++17 compiler (`g++`) and Python 3.10+ with NumPy, SciPy and Matplotlib.
+Run from the repository root with Node.js 20+, a C11 compiler (`cc`), a C++17 compiler (`g++`) and Python 3.10+ with NumPy, SciPy and Matplotlib.
 
 ```sh
 python3 verify.py
 (cd motor-replay && python3 -m unittest discover -s tests -v)
 (cd bass-eq-lab && python3 -B -m unittest discover -s tests -v)
+(cd frame-trace && python3 -B -m unittest discover -s tests -v)
 ```
 
-The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). The third command builds and tests [Bass EQ Lab](bass-eq-lab/README.md#verification-and-limits). Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
+The second command runs the [Motor Replay checks](motor-replay/README.md#verification-and-limits). The third command builds and tests [Bass EQ Lab](bass-eq-lab/README.md#verification-and-limits). The fourth checks [FrameTrace](frame-trace/README.md#verification-and-limits) against a synthetic byte stream. Add `--kicad` to the first command to export a new netlist and run KiCad electrical rules checks using KiCad CLI 10. The [verification record](VERIFICATION.md) separates software tests, numerical comparisons and schematic checks. Hardware performance and laboratory use remain unverified. All example measurements are synthetic and all pricing is illustrative.
