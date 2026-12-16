@@ -1,0 +1,16 @@
+{
+  "model": "synthetic SECDED (39,32)",
+  "total_vectors": 3605,
+  "clean_vectors": 16,
+  "single_bit_vectors": 624,
+  "double_bit_vectors": 2964,
+  "python_cpp_matches": 3605,
+  "mismatches": [],
+  "triple_bit_observation": {
+    "status": "corrected",
+    "decoded_data_hex": "0x00000001",
+    "matches_original": false,
+    "note": "outside SECDED guarantee"
+  },
+  "rtl_simulated": false
+}

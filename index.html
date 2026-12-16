@@ -111,8 +111,13 @@
 <p>Parse resistor and independent-source netlists, assemble Modified Nodal Analysis equations, and solve them with partial pivoting. Python and C++ agree on eight circuits, reject a floating network, and expose dense-solver growth through deterministic update counts.</p>
 <nav><a href="mna-bench/examples/report.svg">Inspect scaling</a><a href="mna-bench/examples/solutions.json" download>Solved circuits</a><a href="mna-bench/src/reference.cpp">C++ reference</a></nav></div>
 <a href="mna-bench/examples/report.svg"><img src="mna-bench/examples/report.svg" alt="MNA Bench dense DC circuit solver scaling report"></a></article>
+<article><div><small>28 &nbsp; RTL AND MEMORY RELIABILITY</small><h2>ECC Scrub</h2>
+<p>Encode 32-bit words with SECDED, correct any single-bit error, detect every double-bit error, and request scrub writes only for correctable words. Python and C++ agree on 3,605 injected-error vectors; SystemVerilog encoder and decoder RTL are included.</p>
+<nav><a href="ecc-scrub/examples/report.svg">Inspect coverage</a><a href="ecc-scrub/examples/summary.json" download>Verification summary</a><a href="ecc-scrub/rtl/ecc_secded.sv">SystemVerilog RTL</a></nav></div>
+<a href="ecc-scrub/examples/report.svg"><img src="ecc-scrub/examples/report.svg" alt="ECC Scrub SECDED fault-injection coverage report"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
 
 
 
