@@ -1,0 +1,251 @@
+{
+  "circuit": "Synthetic dual-guard safety interlock",
+  "inputs": [
+    "enable",
+    "guard_a",
+    "guard_b",
+    "reset_ok"
+  ],
+  "outputs": [
+    "drive",
+    "alarm"
+  ],
+  "patterns": 16,
+  "faults_total": 26,
+  "detectable_faults": 25,
+  "undetectable_faults": [
+    "contradiction/sa0"
+  ],
+  "selected_patterns": [
+    {
+      "pattern": 15,
+      "inputs": {
+        "enable": 1,
+        "guard_a": 1,
+        "guard_b": 1,
+        "reset_ok": 1
+      },
+      "new_faults": 13,
+      "cumulative_faults": 13
+    },
+    {
+      "pattern": 11,
+      "inputs": {
+        "enable": 1,
+        "guard_a": 1,
+        "guard_b": 0,
+        "reset_ok": 1
+      },
+      "new_faults": 8,
+      "cumulative_faults": 21
+    },
+    {
+      "pattern": 5,
+      "inputs": {
+        "enable": 1,
+        "guard_a": 0,
+        "guard_b": 1,
+        "reset_ok": 0
+      },
+      "new_faults": 2,
+      "cumulative_faults": 23
+    },
+    {
+      "pattern": 0,
+      "inputs": {
+        "enable": 0,
+        "guard_a": 0,
+        "guard_b": 0,
+        "reset_ok": 0
+      },
+      "new_faults": 1,
+      "cumulative_faults": 24
+    },
+    {
+      "pattern": 7,
+      "inputs": {
+        "enable": 1,
+        "guard_a": 1,
+        "guard_b": 1,
+        "reset_ok": 0
+      },
+      "new_faults": 1,
+      "cumulative_faults": 25
+    }
+  ],
+  "coverage": {
+    "alarm/sa0": [
+      1,
+      3,
+      5,
+      9,
+      11,
+      13
+    ],
+    "alarm/sa1": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      8,
+      10,
+      12,
+      14,
+      15
+    ],
+    "alarm_core/sa0": [
+      1,
+      3,
+      5,
+      9,
+      11,
+      13
+    ],
+    "alarm_core/sa1": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      8,
+      10,
+      12,
+      14,
+      15
+    ],
+    "contradiction/sa0": [],
+    "contradiction/sa1": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      8,
+      10,
+      12,
+      14,
+      15
+    ],
+    "drive/sa0": [
+      15
+    ],
+    "drive/sa1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "drive_core/sa0": [
+      15
+    ],
+    "drive_core/sa1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "enable/sa0": [
+      1,
+      3,
+      5,
+      9,
+      11,
+      13,
+      15
+    ],
+    "enable/sa1": [
+      0,
+      2,
+      4,
+      8,
+      10,
+      12,
+      14
+    ],
+    "guard_a/sa0": [
+      7,
+      15
+    ],
+    "guard_a/sa1": [
+      5,
+      13
+    ],
+    "guard_b/sa0": [
+      7,
+      15
+    ],
+    "guard_b/sa1": [
+      3,
+      11
+    ],
+    "guard_open/sa0": [
+      1,
+      3,
+      5,
+      9,
+      11,
+      13
+    ],
+    "guard_open/sa1": [
+      7,
+      15
+    ],
+    "guards_closed/sa0": [
+      15
+    ],
+    "guards_closed/sa1": [
+      9,
+      11,
+      13
+    ],
+    "n_guard_a/sa0": [
+      5,
+      13
+    ],
+    "n_guard_a/sa1": [
+      2,
+      6,
+      7,
+      10,
+      14,
+      15
+    ],
+    "n_guard_b/sa0": [
+      3,
+      11
+    ],
+    "n_guard_b/sa1": [
+      7,
+      15
+    ],
+    "reset_ok/sa0": [
+      15
+    ],
+    "reset_ok/sa1": [
+      7
+    ]
+  }
+}

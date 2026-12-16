@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500">
+<style>text{font-family:Inter,Arial,sans-serif;fill:#17324d}.title{font-size:27px;font-weight:700}.sub{font-size:15px;fill:#526779}.label{font-size:14px}.value{font-size:15px;font-weight:700}.axis{stroke:#9bb0bf;stroke-width:1}</style>
+<rect width="100%" height="100%" fill="#fbfdff"/>
+<text x="50" y="55" class="title">Greedy test-vector coverage</text>
+<text x="50" y="84" class="sub">Synthetic dual-guard safety interlock · exhaustive single stuck-at analysis</text>
+<text x="50" y="118" class="value">16 input patterns</text>
+<text x="270" y="118" class="value">26 modeled faults</text>
+<text x="500" y="118" class="value">25 detectable</text>
+<line x1="90" y1="385" x2="880" y2="385" class="axis"/>
+<line x1="90" y1="165" x2="90" y2="385" class="axis"/>
+<text x="58" y="170" class="label">25</text>
+<text x="70" y="390" class="label">0</text>
+<rect x="118.4" y="270.6" width="101.1" height="114.4" rx="5" fill="#087f73"/><text x="169.0" y="260.6" text-anchor="middle" class="value">13</text><text x="169.0" y="413.0" text-anchor="middle" class="label">vector 15</text><rect x="276.4" y="200.2" width="101.1" height="184.8" rx="5" fill="#087f73"/><text x="327.0" y="190.2" text-anchor="middle" class="value">21</text><text x="327.0" y="413.0" text-anchor="middle" class="label">vector 11</text><rect x="434.4" y="182.6" width="101.1" height="202.4" rx="5" fill="#087f73"/><text x="485.0" y="172.6" text-anchor="middle" class="value">23</text><text x="485.0" y="413.0" text-anchor="middle" class="label">vector 5</text><rect x="592.4" y="173.8" width="101.1" height="211.2" rx="5" fill="#087f73"/><text x="643.0" y="163.8" text-anchor="middle" class="value">24</text><text x="643.0" y="413.0" text-anchor="middle" class="label">vector 0</text><rect x="750.4" y="165.0" width="101.1" height="220.0" rx="5" fill="#087f73"/><text x="801.0" y="155.0" text-anchor="middle" class="value">25</text><text x="801.0" y="413.0" text-anchor="middle" class="label">vector 7</text>
+<text x="50" y="465" class="sub">Undetectable under the modeled outputs: contradiction/sa0</text>
+</svg>

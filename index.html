@@ -51,6 +51,10 @@
 <p>Sweep a synthetic radial relay chain from 500 A to 8000 A. The baseline Main–Feeder margin falls to 0.136 s; discrete TMS tuning raises it to 0.321 s against a 0.300 s target.</p>
 <nav><a href="relay-margin/examples/report.svg">Inspect curves</a><a href="relay-margin/examples/coordination.csv" download>Result CSV</a><a href="relay-margin/src/relay_margin.hpp">C++ optimizer</a></nav></div>
 <a href="relay-margin/examples/report.svg"><img src="relay-margin/examples/report.svg" alt="Synthetic relay trip-time curves before and after discrete TMS coordination"></a></article>
+<article><div><small>13 &nbsp; DIGITAL TEST AUTOMATION</small><h2>FaultVector</h2>
+<p>Exhaustively inject 26 single stuck-at faults into a synthetic safety interlock. Bit-parallel simulation finds 25 detectable faults, and a greedy selector covers them with five input vectors.</p>
+<nav><a href="fault-vector/examples/coverage.svg">Inspect coverage</a><a href="fault-vector/examples/report.json" download>Fault report</a><a href="fault-vector/fault_vector.py">Python analyzer</a></nav></div>
+<a href="fault-vector/examples/coverage.svg"><img src="fault-vector/examples/coverage.svg" alt="Five selected vectors cumulatively cover 25 detectable stuck-at faults"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
 

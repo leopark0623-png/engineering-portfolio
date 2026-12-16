@@ -1,0 +1,16 @@
+{
+  "name": "Synthetic dual-guard safety interlock",
+  "inputs": ["enable", "guard_a", "guard_b", "reset_ok"],
+  "outputs": ["drive", "alarm"],
+  "gates": [
+    {"out": "n_guard_a", "op": "NOT", "in": ["guard_a"]},
+    {"out": "n_guard_b", "op": "NOT", "in": ["guard_b"]},
+    {"out": "guards_closed", "op": "AND", "in": ["guard_a", "guard_b"]},
+    {"out": "guard_open", "op": "OR", "in": ["n_guard_a", "n_guard_b"]},
+    {"out": "drive_core", "op": "AND", "in": ["enable", "guards_closed", "reset_ok"]},
+    {"out": "alarm_core", "op": "AND", "in": ["enable", "guard_open"]},
+    {"out": "contradiction", "op": "AND", "in": ["guard_a", "n_guard_a"]},
+    {"out": "alarm", "op": "OR", "in": ["alarm_core", "contradiction"]},
+    {"out": "drive", "op": "BUF", "in": ["drive_core"]}
+  ]
+}
