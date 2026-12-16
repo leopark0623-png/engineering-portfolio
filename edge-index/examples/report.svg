@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" viewBox="0 0 940 460">
+<style>text{font-family:Inter,Arial,sans-serif;fill:#17324d}.title{font-size:28px;font-weight:700}.sub{font-size:15px;fill:#526779}.label{font-size:17px}.value{font-size:17px;font-weight:700}</style>
+<rect width="100%" height="100%" fill="#fbfdff"/><text x="55" y="58" class="title">Synthetic event-log interval queries</text>
+<text x="55" y="87" class="sub">21,391 threshold events · 1,000 exact-filter time windows · identical result sets</text>
+<text x="55" y="155" class="label">Repeated linear scan</text><rect x="245" y="130" width="650" height="38" rx="6" fill="#b16b47"/><text x="760" y="155" class="value">21,391,000 operations</text>
+<text x="55" y="230" class="label">Indexed queries</text><rect x="245" y="205" width="650" height="38" rx="6" fill="#dbe7eb"/><rect x="245" y="205" width="2.00" height="38" rx="6" fill="#087f73"/><text x="700" y="230" class="value">35,268 operations</text>
+<text x="55" y="310" class="value">606.5× fewer inspected/comparison operations</text>
+<text x="55" y="344" class="sub">The count includes both binary-search comparisons and every returned event.</text>
+<text x="55" y="390" class="sub">Complexity: repeated scan O(qn); indexed exact-key windows O(q log n + k) after O(n) construction.</text>
+<text x="55" y="425" class="sub">Synthetic signals only. Wall-clock speed depends on hardware and is not claimed.</text></svg>

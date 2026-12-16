@@ -1,0 +1,12 @@
+{
+  "model": "synthetic high-rate measurement event log",
+  "samples": 120000,
+  "events": 21391,
+  "queries": 1000,
+  "all_queries_match": true,
+  "linear_operations": 21391000,
+  "indexed_operations": 35268,
+  "operation_reduction_percent": 99.83512692253751,
+  "operation_ratio": 606.5271634342747,
+  "index_keys": 6
+}
