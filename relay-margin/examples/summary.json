@@ -1,0 +1,36 @@
+{
+  "model": "synthetic radial overcurrent coordination example",
+  "sweep": {
+    "low_a": 500,
+    "high_a": 8000,
+    "points": 161,
+    "required_margin_s": 0.3
+  },
+  "pairs": [
+    {
+      "upstream": "Feeder",
+      "downstream": "Branch",
+      "baseline_tms": "0.18",
+      "tuned_tms": "0.18",
+      "baseline_min_margin_s": "0.333109962936",
+      "baseline_at_a": "8000",
+      "tuned_min_margin_s": "0.333109962936",
+      "tuned_at_a": "8000"
+    },
+    {
+      "upstream": "Main",
+      "downstream": "Feeder",
+      "baseline_tms": "0.22",
+      "tuned_tms": "0.3",
+      "baseline_min_margin_s": "0.136042083565",
+      "baseline_at_a": "8000",
+      "tuned_min_margin_s": "0.32052457582",
+      "tuned_at_a": "8000"
+    }
+  ],
+  "limitations": [
+    "not a protection study",
+    "no CT saturation",
+    "no breaker clearing time"
+  ]
+}

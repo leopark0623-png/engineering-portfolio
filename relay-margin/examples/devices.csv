@@ -1,0 +1,5 @@
+name,downstream,curve,pickup_a,tms,tms_step,tms_max
+Branch,,very_inverse,220,0.10,0.01,1.00
+Feeder,Branch,standard_inverse,300,0.18,0.01,1.00
+Main,Feeder,standard_inverse,420,0.22,0.01,1.20
+

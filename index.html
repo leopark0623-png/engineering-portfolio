@@ -47,5 +47,10 @@
 <p>Convert every 12-bit ADC code with fixed-point C++, then follow a synthetic input through calibration, a moving average and persistent rail and step diagnostics.</p>
 <nav><a href="adc-guard/examples/report.svg">Inspect diagnostics</a><a href="adc-guard/examples/report.csv" download>Result CSV</a><a href="adc-guard/src/adc_guard.cpp">C++ pipeline</a></nav></div>
 <a href="adc-guard/examples/report.svg"><img src="adc-guard/examples/report.svg" alt="Synthetic filtered ADC voltage with step and rail diagnostic markers"></a></article>
+<article><div><small>12 &nbsp; PROTECTION SOFTWARE</small><h2>RelayMargin</h2>
+<p>Sweep a synthetic radial relay chain from 500 A to 8000 A. The baseline Main–Feeder margin falls to 0.136 s; discrete TMS tuning raises it to 0.321 s against a 0.300 s target.</p>
+<nav><a href="relay-margin/examples/report.svg">Inspect curves</a><a href="relay-margin/examples/coordination.csv" download>Result CSV</a><a href="relay-margin/src/relay_margin.hpp">C++ optimizer</a></nav></div>
+<a href="relay-margin/examples/report.svg"><img src="relay-margin/examples/report.svg" alt="Synthetic relay trip-time curves before and after discrete TMS coordination"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
