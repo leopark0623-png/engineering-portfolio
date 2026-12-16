@@ -63,6 +63,10 @@
 <p>Replay 65 periodic frames on a synthetic 250 kbit/s network. A 34.3% bus load still produces ten deadline misses when releases align; deterministic phase planning reduces them to zero.</p>
 <nav><a href="can-deadline/examples/latency.svg">Inspect latencies</a><a href="can-deadline/examples/trace.csv" download>Event trace</a><a href="can-deadline/can_deadline.py">Python scheduler</a></nav></div>
 <a href="can-deadline/examples/latency.svg"><img src="can-deadline/examples/latency.svg" alt="Worst CAN message latency before and after synthetic phase planning"></a></article>
+<article><div><small>16 &nbsp; POWER INTEGRITY</small><h2>PDN Sweep</h2>
+<p>Sweep a synthetic decoupling network from 1 kHz to 30 MHz. A 470 nF damping branch with 40 mΩ ESR reduces the nominal anti-resonance peak from 657.3 mΩ to 53.2 mΩ.</p>
+<nav><a href="pdn-sweep/examples/impedance.svg">Inspect impedance</a><a href="pdn-sweep/examples/sweep.csv" download>Sweep CSV</a><a href="pdn-sweep/pdn_sweep.py">Python analyzer</a></nav></div>
+<a href="pdn-sweep/examples/impedance.svg"><img src="pdn-sweep/examples/impedance.svg" alt="Synthetic PDN impedance before and after damping"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
 

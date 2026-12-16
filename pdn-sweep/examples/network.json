@@ -1,0 +1,25 @@
+{
+  "source_r_ohm": 0.01,
+  "source_l_h": 1e-8,
+  "plane_r_ohm": 0.0002,
+  "plane_l_h": 1e-11,
+  "frequency_start_hz": 1000,
+  "frequency_stop_hz": 30000000,
+  "points": 401,
+  "target_impedance_ohm": 0.08,
+  "tolerance_trials": 128,
+  "seed": 20261215,
+  "capacitance_tolerance": 0.2,
+  "inductance_tolerance": 0.15,
+  "resistance_tolerance": 0.3,
+  "capacitors": [
+    {"name": "bulk_22u", "capacitance_f": 0.000022, "esr_ohm": 0.004, "esl_h": 1e-9, "count": 1},
+    {"name": "hf_100n", "capacitance_f": 1e-7, "esr_ohm": 0.005, "esl_h": 3e-10, "count": 2}
+  ],
+  "damping_candidate": {
+    "name": "damping_470n",
+    "capacitance_f": 4.7e-7,
+    "esl_h": 5e-10,
+    "esr_options_ohm": [0.005, 0.01, 0.02, 0.04, 0.08, 0.12, 0.2]
+  }
+}
