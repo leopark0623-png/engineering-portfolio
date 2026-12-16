@@ -1,6 +1,6 @@
 # Verification record
 
-Local checks on 14 December 2026 used Node.js 24.24.0, g++ 14.2.0, Python 3.12, SciPy 1.17.0 and KiCad CLI 10.0.8. Run `python3 verify.py --kicad` from the repository root. A temporary working copy keeps regenerated plots and netlists separate from the archived design.
+Portfolio checks last extended on 16 December 2026 used Node.js 24.24.0, g++ 14.2.0, Python 3.12, SciPy 1.17.0 and KiCad CLI 10.0.8. Run `python3 verify.py --kicad` from the repository root. A temporary working copy keeps regenerated plots and netlists separate from the archived design.
 
 | Project | Reproducible checks | Interpretation |
 | --- | --- | --- |
@@ -32,4 +32,6 @@ These project-level suites were run from their published source directories. Tim
 | Reg Map Lint | 18 Python tests cover structure, masks, RW/RO/W1C semantics, negative cases and reproducible artifacts. A generated header also compiles as C11 with warnings treated as errors. | The four-register peripheral and all transactions are synthetic. Bus timing, HDL, side-effect registers, silicon behavior and vendor-qualified generation are outside scope. |
 | Sensor Vote | 18 Python tests compile the C++17 voter and cover median boundaries, transient and persistent faults, trip/recovery persistence, malformed CSV and reproducible artifacts. The valid fused RMSE is 0.111 versus 6.611 for the raw mean. | The 140 samples and faults are synthetic. Common-mode faults, plant dynamics, real sensor noise, bus timing and functional-safety claims are outside scope. |
 | Edge Index | 19 Python tests cover hysteresis boundaries, sorted events, binary-search endpoints, invalid windows, 1,000-query equality with linear scans and reproducible artifacts. Indexed queries use 35,268 operations versus 21,391,000 full-scan inspections. | The signals and queries are synthetic. The in-memory exact-key index excludes disk persistence, compression, wildcard queries, missing samples and wall-clock performance claims. |
+| CDC Pulse | 9 Python tests compile a C++17 model with warnings treated as errors and compare it with an independent Python model across 260 event-rate and phase scenarios. All models agree; the fastest case captures as few as 6 of 32 events. | The clocks and events are synthetic. Metastability probability, physical timing, device constraints and hardware behavior are unverified. The SystemVerilog was structurally checked but not compiled by an HDL simulator in this environment. |
+
 

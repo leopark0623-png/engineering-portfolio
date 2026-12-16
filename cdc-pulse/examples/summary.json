@@ -1,0 +1,9 @@
+{
+  "scenario_count": 260,
+  "model_mismatches": 0,
+  "events_per_scenario": 32,
+  "guaranteed_gap_cycles": 2,
+  "guaranteed_separation_ns": 24,
+  "fastest_case_min_received": 6,
+  "data_kind": "synthetic timing model"
+}
