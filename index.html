@@ -59,6 +59,10 @@
 <p>Double the load on a synthetic 12 V to 5 V buck converter. Compare fixed duty at 4.798 V final output with a sampled PI controller that returns to 5.000 V in the averaged model.</p>
 <nav><a href="buck-loop/examples/response.svg">Inspect load step</a><a href="buck-loop/examples/response.csv" download>Response CSV</a><a href="buck-loop/buck_loop.py">Python simulator</a></nav></div>
 <a href="buck-loop/examples/response.svg"><img src="buck-loop/examples/response.svg" alt="Synthetic fixed-duty and PI-controlled buck-converter load-step response"></a></article>
+<article><div><small>15 &nbsp; EMBEDDED NETWORK SCHEDULING</small><h2>CAN Deadline</h2>
+<p>Replay 65 periodic frames on a synthetic 250 kbit/s network. A 34.3% bus load still produces ten deadline misses when releases align; deterministic phase planning reduces them to zero.</p>
+<nav><a href="can-deadline/examples/latency.svg">Inspect latencies</a><a href="can-deadline/examples/trace.csv" download>Event trace</a><a href="can-deadline/can_deadline.py">Python scheduler</a></nav></div>
+<a href="can-deadline/examples/latency.svg"><img src="can-deadline/examples/latency.svg" alt="Worst CAN message latency before and after synthetic phase planning"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
 

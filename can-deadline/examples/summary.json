@@ -1,0 +1,140 @@
+{
+  "model": "synthetic periodic Classic CAN with 11-bit identifiers",
+  "bitrate_bps": 250000,
+  "horizon_us": 100000,
+  "frame_bit_model": "47 + 8*payload + floor((34 + 8*payload - 1)/4)",
+  "baseline": {
+    "bus_load_percent": 34.3,
+    "total_frames": 65,
+    "deadline_misses": 10,
+    "maximum_lateness_us": 480,
+    "maximum_deadline_ratio": 1.1846153846153846,
+    "messages": {
+      "torque_command": {
+        "can_id": "0x080",
+        "phase_us": 0,
+        "frames": 20,
+        "transmission_us": 540,
+        "worst_latency_us": 540,
+        "deadline_us": 900,
+        "deadline_misses": 0
+      },
+      "wheel_speed": {
+        "can_id": "0x100",
+        "phase_us": 0,
+        "frames": 20,
+        "transmission_us": 540,
+        "worst_latency_us": 1080,
+        "deadline_us": 1500,
+        "deadline_misses": 0
+      },
+      "steering_angle": {
+        "can_id": "0x120",
+        "phase_us": 0,
+        "frames": 10,
+        "transmission_us": 540,
+        "worst_latency_us": 1620,
+        "deadline_us": 1800,
+        "deadline_misses": 0
+      },
+      "battery_status": {
+        "can_id": "0x180",
+        "phase_us": 0,
+        "frames": 5,
+        "transmission_us": 540,
+        "worst_latency_us": 2160,
+        "deadline_us": 2200,
+        "deadline_misses": 0
+      },
+      "thermal_status": {
+        "can_id": "0x300",
+        "phase_us": 0,
+        "frames": 5,
+        "transmission_us": 380,
+        "worst_latency_us": 2540,
+        "deadline_us": 2400,
+        "deadline_misses": 5
+      },
+      "diagnostic": {
+        "can_id": "0x700",
+        "phase_us": 0,
+        "frames": 5,
+        "transmission_us": 540,
+        "worst_latency_us": 3080,
+        "deadline_us": 2600,
+        "deadline_misses": 5
+      }
+    }
+  },
+  "planned": {
+    "bus_load_percent": 34.3,
+    "total_frames": 65,
+    "deadline_misses": 0,
+    "maximum_lateness_us": 0,
+    "maximum_deadline_ratio": 0.6,
+    "messages": {
+      "torque_command": {
+        "can_id": "0x080",
+        "phase_us": 0,
+        "frames": 20,
+        "transmission_us": 540,
+        "worst_latency_us": 540,
+        "deadline_us": 900,
+        "deadline_misses": 0
+      },
+      "wheel_speed": {
+        "can_id": "0x100",
+        "phase_us": 3500,
+        "frames": 20,
+        "transmission_us": 540,
+        "worst_latency_us": 540,
+        "deadline_us": 1500,
+        "deadline_misses": 0
+      },
+      "steering_angle": {
+        "can_id": "0x120",
+        "phase_us": 1250,
+        "frames": 10,
+        "transmission_us": 540,
+        "worst_latency_us": 540,
+        "deadline_us": 1800,
+        "deadline_misses": 0
+      },
+      "battery_status": {
+        "can_id": "0x180",
+        "phase_us": 2000,
+        "frames": 5,
+        "transmission_us": 540,
+        "worst_latency_us": 540,
+        "deadline_us": 2200,
+        "deadline_misses": 0
+      },
+      "thermal_status": {
+        "can_id": "0x300",
+        "phase_us": 750,
+        "frames": 5,
+        "transmission_us": 380,
+        "worst_latency_us": 380,
+        "deadline_us": 2400,
+        "deadline_misses": 0
+      },
+      "diagnostic": {
+        "can_id": "0x700",
+        "phase_us": 2750,
+        "frames": 5,
+        "transmission_us": 540,
+        "worst_latency_us": 540,
+        "deadline_us": 2600,
+        "deadline_misses": 0
+      }
+    }
+  },
+  "planned_phases_us": {
+    "torque_command": 0,
+    "wheel_speed": 3500,
+    "steering_angle": 1250,
+    "battery_status": 2000,
+    "thermal_status": 750,
+    "diagnostic": 2750
+  }
+}

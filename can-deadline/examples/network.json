@@ -1,0 +1,13 @@
+{
+  "bitrate_bps": 250000,
+  "horizon_us": 100000,
+  "phase_grid_us": 250,
+  "messages": [
+    {"name": "torque_command", "can_id": "0x080", "payload_bytes": 8, "period_us": 5000, "deadline_us": 900, "phase_us": 0},
+    {"name": "wheel_speed", "can_id": "0x100", "payload_bytes": 8, "period_us": 5000, "deadline_us": 1500, "phase_us": 0},
+    {"name": "steering_angle", "can_id": "0x120", "payload_bytes": 8, "period_us": 10000, "deadline_us": 1800, "phase_us": 0},
+    {"name": "battery_status", "can_id": "0x180", "payload_bytes": 8, "period_us": 20000, "deadline_us": 2200, "phase_us": 0},
+    {"name": "thermal_status", "can_id": "0x300", "payload_bytes": 4, "period_us": 20000, "deadline_us": 2400, "phase_us": 0},
+    {"name": "diagnostic", "can_id": "0x700", "payload_bytes": 8, "period_us": 20000, "deadline_us": 2600, "phase_us": 0}
+  ]
+}
