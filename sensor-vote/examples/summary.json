@@ -1,0 +1,14 @@
+{
+  "model": "synthetic triple-redundant industrial sensor",
+  "samples": 140,
+  "naive_mean_rmse": 6.610627110950371,
+  "valid_fused_rmse": 0.11061952959522514,
+  "fused_valid_samples": 122,
+  "fail_silent_samples": 18,
+  "first_isolation_s": {
+    "a": 12.4,
+    "b": 4.0,
+    "c": 10.2
+  },
+  "single_spike_isolated": false
+}
