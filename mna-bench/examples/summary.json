@@ -1,0 +1,11 @@
+{
+  "data": "synthetic DC netlists",
+  "solved_cases": 8,
+  "singular_cases_rejected_by_both": 1,
+  "python_cpp_matches": 8,
+  "max_python_cpp_difference": 0.0,
+  "max_residual_inf": 1.734723475976807e-18,
+  "largest_case_variables": 82,
+  "largest_case_updates": 187083,
+  "mismatches": []
+}
