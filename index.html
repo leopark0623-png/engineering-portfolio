@@ -87,8 +87,13 @@
 <p>Replay a synthetic 400 V DC-link startup in Python and compiled C++. Normal precharge closes the main contactor at 241 ms, while four negative scenarios produce timeout, overcurrent or welded-contactor decisions.</p>
 <nav><a href="precharge-guard/examples/report.svg">Inspect fault replay</a><a href="precharge-guard/examples/summary.csv" download>Decision summary</a><a href="precharge-guard/src/precharge_guard.cpp">C++ model</a></nav></div>
 <a href="precharge-guard/examples/report.svg"><img src="precharge-guard/examples/report.svg" alt="Synthetic DC-link voltage traces for normal and faulted precharge scenarios"></a></article>
+<article><div><small>22 &nbsp; EMBEDDED CONCURRENCY</small><h2>ISR RingCheck</h2>
+<p>Move 200,000 synthetic ADC sample IDs between C11 producer and consumer threads without order errors. Exhaust 1,024 API sequences against an independent Python model and preserve an explicit overflow count.</p>
+<nav><a href="isr-ringcheck/examples/report.svg">Inspect buffer depth</a><a href="isr-ringcheck/examples/trace.csv" download>Operation trace</a><a href="isr-ringcheck/src/isr_ring.c">C11 queue</a></nav></div>
+<a href="isr-ringcheck/examples/report.svg"><img src="isr-ringcheck/examples/report.svg" alt="Ring-buffer depth, wrap-around and rejected sample trace"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
 
 
 

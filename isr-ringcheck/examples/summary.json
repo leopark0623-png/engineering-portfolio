@@ -1,0 +1,10 @@
+{
+  "api_sequences": 1024,
+  "operation_results": 10240,
+  "cross_model_mismatches": 0,
+  "threaded_transfers": 200000,
+  "thread_errors": 0,
+  "thread_final_depth": 0,
+  "demo_drops": 1,
+  "data_kind": "synthetic ADC sample identifiers"
+}
