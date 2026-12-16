@@ -115,8 +115,13 @@
 <p>Encode 32-bit words with SECDED, correct any single-bit error, detect every double-bit error, and request scrub writes only for correctable words. Python and C++ agree on 3,605 injected-error vectors; SystemVerilog encoder and decoder RTL are included.</p>
 <nav><a href="ecc-scrub/examples/report.svg">Inspect coverage</a><a href="ecc-scrub/examples/summary.json" download>Verification summary</a><a href="ecc-scrub/rtl/ecc_secded.sv">SystemVerilog RTL</a></nav></div>
 <a href="ecc-scrub/examples/report.svg"><img src="ecc-scrub/examples/report.svg" alt="ECC Scrub SECDED fault-injection coverage report"></a></article>
+<article><div><small>29 &nbsp; INDUSTRIAL INSTRUMENTATION</small><h2>RTD Cal</h2>
+<p>Model a three-wire PT100 front end from Callendar–Van Dusen resistance through a 16-bit ADC. Python and C++ agree on 325 synthetic nominal and error-corner cases while exposing lead-mismatch and analog-chain tradeoffs.</p>
+<nav><a href="rtd-cal/examples/report.svg">Inspect error report</a><a href="rtd-cal/examples/results.csv" download>325 cases</a><a href="rtd-cal/src/reference.cpp">C++ reference</a></nav></div>
+<a href="rtd-cal/examples/report.svg"><img src="rtd-cal/examples/report.svg" alt="RTD Cal three-wire PT100 compensation error report"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
 
 
 

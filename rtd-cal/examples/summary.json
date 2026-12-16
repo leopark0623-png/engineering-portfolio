@@ -1,0 +1,10 @@
+{
+  "model": "synthetic PT100 three-wire and 16-bit ADC",
+  "vector_count": 325,
+  "python_cpp_matches": 325,
+  "max_nominal_compensated_error_c": 0.01171845704612906,
+  "max_nominal_uncompensated_error_c": 6.230849684535997,
+  "max_corner_compensated_error_c": 1.8346589810548721,
+  "mismatches": [],
+  "data": "synthetic model, no physical measurements"
+}
