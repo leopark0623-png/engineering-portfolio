@@ -99,8 +99,13 @@
 <p>Estimate six synthetic shaft speeds with a Python FFT and compiled C++ direct DFT. Maximum error is 0.0131 Hz, and harmonic scoring avoids doubling the reported speed when the second harmonic dominates.</p>
 <nav><a href="spin-sense/examples/report.svg">Inspect estimation error</a><a href="spin-sense/examples/estimates.csv" download>Estimate table</a><a href="spin-sense/examples/noncoherent.csv" download>Synthetic vibration log</a></nav></div>
 <a href="spin-sense/examples/report.svg"><img src="spin-sense/examples/report.svg" alt="Synthetic vibration shaft-speed frequency estimation error by scenario"></a></article>
+<article><div><small>25 &nbsp; MANUFACTURING TEST</small><h2>Harness Check</h2>
+<p>Diagnose 65 synthetic eight-wire harness states using four current-limited/high-impedance stimulus patterns. Distinct nonzero conductor codes make four patterns minimal under the model, and Python matches an independent C++ reference for every class.</p>
+<nav><a href="harness-check/examples/verification.svg">Inspect verification</a><a href="harness-check/examples/fault_signatures.csv" download>65 signatures</a><a href="harness-check/src/reference.cpp">C++ reference</a></nav></div>
+<a href="harness-check/examples/verification.svg"><img src="harness-check/examples/verification.svg" alt="Harness Check synthetic fault-class verification summary"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
 
 
 

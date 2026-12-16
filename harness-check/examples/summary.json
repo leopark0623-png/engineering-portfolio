@@ -1,0 +1,10 @@
+{
+  "model": "synthetic single-fault",
+  "wire_count": 8,
+  "test_patterns": 4,
+  "minimum_patterns_proved": 4,
+  "fault_classes": 65,
+  "unique_signatures": 65,
+  "python_cpp_matches": 65,
+  "mismatches": []
+}
