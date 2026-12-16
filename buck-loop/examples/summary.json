@@ -1,0 +1,44 @@
+{
+  "model": "synthetic averaged continuous-conduction buck converter",
+  "config": {
+    "vin_v": 12.0,
+    "vref_v": 5.0,
+    "inductance_h": 0.0001,
+    "capacitance_f": 0.00047,
+    "series_resistance_ohm": 0.22,
+    "load_before_ohm": 5.0,
+    "load_after_ohm": 2.5,
+    "step_time_s": 0.01,
+    "duration_s": 0.03,
+    "dt_s": 2e-06,
+    "control_period_s": 2e-05,
+    "kp": 0.085,
+    "ki_per_s": 180.0,
+    "duty_min": 0.02,
+    "duty_max": 0.95
+  },
+  "fixed_duty": {
+    "minimum_voltage_v": 4.559043265048281,
+    "maximum_voltage_v": 5.0,
+    "peak_deviation_v": 0.44095673495171894,
+    "final_voltage_v": 4.797794117647004,
+    "maximum_current_a": 2.240654401549171,
+    "settling_time_s_1pct": null,
+    "saturation_fraction": 0.0,
+    "reference_reachable_after_step": true
+  },
+  "closed_loop_pi": {
+    "minimum_voltage_v": 4.689931000279446,
+    "maximum_voltage_v": 5.147865119217468,
+    "peak_deviation_v": 0.3100689997205537,
+    "final_voltage_v": 5.000000002666378,
+    "maximum_current_a": 2.660017167442987,
+    "settling_time_s_1pct": 0.0022459999999999997,
+    "saturation_fraction": 0.0,
+    "reference_reachable_after_step": true
+  },
+  "improvement": {
+    "final_error_reduction_percent": 99.99999868135477,
+    "peak_deviation_reduction_percent": 29.682670624249873
+  }
+}

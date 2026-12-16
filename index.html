@@ -55,6 +55,10 @@
 <p>Exhaustively inject 26 single stuck-at faults into a synthetic safety interlock. Bit-parallel simulation finds 25 detectable faults, and a greedy selector covers them with five input vectors.</p>
 <nav><a href="fault-vector/examples/coverage.svg">Inspect coverage</a><a href="fault-vector/examples/report.json" download>Fault report</a><a href="fault-vector/fault_vector.py">Python analyzer</a></nav></div>
 <a href="fault-vector/examples/coverage.svg"><img src="fault-vector/examples/coverage.svg" alt="Five selected vectors cumulatively cover 25 detectable stuck-at faults"></a></article>
+<article><div><small>14 &nbsp; POWER ELECTRONICS CONTROL</small><h2>BuckLoop</h2>
+<p>Double the load on a synthetic 12 V to 5 V buck converter. Compare fixed duty at 4.798 V final output with a sampled PI controller that returns to 5.000 V in the averaged model.</p>
+<nav><a href="buck-loop/examples/response.svg">Inspect load step</a><a href="buck-loop/examples/response.csv" download>Response CSV</a><a href="buck-loop/buck_loop.py">Python simulator</a></nav></div>
+<a href="buck-loop/examples/response.svg"><img src="buck-loop/examples/response.svg" alt="Synthetic fixed-duty and PI-controlled buck-converter load-step response"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
 
