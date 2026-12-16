@@ -83,7 +83,12 @@
 <p>Cross-check a toggle pulse synchronizer over 260 synthetic clock-phase and event-rate scenarios. Python and compiled C++ agree exactly; the fastest bursts deliberately expose cancelled events.</p>
 <nav><a href="cdc-pulse/examples/report.svg">Inspect capture sweep</a><a href="cdc-pulse/examples/sweep.csv" download>Scenario CSV</a><a href="cdc-pulse/rtl/cdc_pulse_toggle.sv">SystemVerilog RTL</a></nav></div>
 <a href="cdc-pulse/examples/report.svg"><img src="cdc-pulse/examples/report.svg" alt="Worst-case asynchronous event capture ratio across clock phase and source gap"></a></article>
+<article><div><small>21 &nbsp; DC-LINK CONTROL</small><h2>Precharge Guard</h2>
+<p>Replay a synthetic 400 V DC-link startup in Python and compiled C++. Normal precharge closes the main contactor at 241 ms, while four negative scenarios produce timeout, overcurrent or welded-contactor decisions.</p>
+<nav><a href="precharge-guard/examples/report.svg">Inspect fault replay</a><a href="precharge-guard/examples/summary.csv" download>Decision summary</a><a href="precharge-guard/src/precharge_guard.cpp">C++ model</a></nav></div>
+<a href="precharge-guard/examples/report.svg"><img src="precharge-guard/examples/report.svg" alt="Synthetic DC-link voltage traces for normal and faulted precharge scenarios"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
 
 

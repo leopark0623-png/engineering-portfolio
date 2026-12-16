@@ -1,0 +1,8 @@
+{
+  "scenarios": 5,
+  "cross_model_mismatches": 0,
+  "normal_main_close_ms": 241,
+  "normal_peak_current_a": 7.920399,
+  "faults_detected": 4,
+  "data_kind": "synthetic RC and controller model"
+}
