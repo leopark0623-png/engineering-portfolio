@@ -91,8 +91,13 @@
 <p>Move 200,000 synthetic ADC sample IDs between C11 producer and consumer threads without order errors. Exhaust 1,024 API sequences against an independent Python model and preserve an explicit overflow count.</p>
 <nav><a href="isr-ringcheck/examples/report.svg">Inspect buffer depth</a><a href="isr-ringcheck/examples/trace.csv" download>Operation trace</a><a href="isr-ringcheck/src/isr_ring.c">C11 queue</a></nav></div>
 <a href="isr-ringcheck/examples/report.svg"><img src="isr-ringcheck/examples/report.svg" alt="Ring-buffer depth, wrap-around and rejected sample trace"></a></article>
+<article><div><small>23 &nbsp; ANALOG STABILITY</small><h2>Op-Amp Margin</h2>
+<p>Sweep 42 analytical loop-gain cases with two numerical solvers. A synthetic 100 nF load reduces phase margin to 33.23°; 22 Ω raises it to 60.61° while exposing the load-side bandwidth trade.</p>
+<nav><a href="opamp-margin/examples/report.svg">Inspect margin sweep</a><a href="opamp-margin/examples/sweep.csv" download>Case table</a><a href="opamp-margin/src/reference.cpp">C++ reference</a></nav></div>
+<a href="opamp-margin/examples/report.svg"><img src="opamp-margin/examples/report.svg" alt="Op-amp capacitive-load phase margin versus output isolation resistance"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
 
 
 

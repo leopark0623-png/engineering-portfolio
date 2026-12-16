@@ -1,0 +1,13 @@
+{
+  "cases": 42,
+  "solver_mismatches": 0,
+  "max_frequency_relative_error": 4.5465472439502324e-10,
+  "max_phase_error_deg": 1.283826378539743e-08,
+  "heavy_load_nf": 100,
+  "baseline_phase_margin_deg": 33.23,
+  "selected_isolation_ohm": 22,
+  "selected_phase_margin_deg": 60.608,
+  "selected_crossover_hz": 53694.9,
+  "selected_load_side_pole_hz": 72343.2,
+  "data_kind": "analytical small-signal model"
+}
