@@ -1,0 +1,8 @@
+scenario,safe,min_deadtime_ns,min_pulse_ns,estop_latency_ns,violations
+normal,1,100,300,,
+boundary,1,100,200,,
+short_deadtime,0,50,300,,DEADTIME_LOW
+overlap,0,100,350,,OVERLAP
+runt_pulse,0,100,150,,PULSE_HIGH
+estop_pass,1,100,350,100,
+estop_late,0,100,450,200,ESTOP_RESPONSE

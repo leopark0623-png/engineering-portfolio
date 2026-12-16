@@ -103,8 +103,13 @@
 <p>Diagnose 65 synthetic eight-wire harness states using four current-limited/high-impedance stimulus patterns. Distinct nonzero conductor codes make four patterns minimal under the model, and Python matches an independent C++ reference for every class.</p>
 <nav><a href="harness-check/examples/verification.svg">Inspect verification</a><a href="harness-check/examples/fault_signatures.csv" download>65 signatures</a><a href="harness-check/src/reference.cpp">C++ reference</a></nav></div>
 <a href="harness-check/examples/verification.svg"><img src="harness-check/examples/verification.svg" alt="Harness Check synthetic fault-class verification summary"></a></article>
+<article><div><small>26 &nbsp; POWER ELECTRONICS VERIFICATION</small><h2>PWM Interlock</h2>
+<p>Audit complementary high-side and low-side command logs for overlap, deadtime, minimum pulse width and emergency-stop response. Seven synthetic scenarios produce identical metrics and violation codes in Python and an independent C++17 analyzer.</p>
+<nav><a href="pwm-interlock/examples/report.svg">Inspect scenario audit</a><a href="pwm-interlock/examples/results.csv" download>Result table</a><a href="pwm-interlock/src/reference.cpp">C++ reference</a></nav></div>
+<a href="pwm-interlock/examples/report.svg"><img src="pwm-interlock/examples/report.svg" alt="PWM Interlock synthetic gate-command scenario audit"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
 
 
 

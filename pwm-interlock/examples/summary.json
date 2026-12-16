@@ -1,0 +1,13 @@
+{
+  "data": "synthetic command logs",
+  "scenario_count": 7,
+  "safe_scenarios": 3,
+  "unsafe_scenarios": 4,
+  "python_cpp_matches": 7,
+  "mismatches": [],
+  "limits_ns": {
+    "deadtime_ns": 100,
+    "min_pulse_ns": 200,
+    "estop_limit_ns": 150
+  }
+}
