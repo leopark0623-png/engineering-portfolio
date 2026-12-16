@@ -95,8 +95,13 @@
 <p>Sweep 42 analytical loop-gain cases with two numerical solvers. A synthetic 100 nF load reduces phase margin to 33.23°; 22 Ω raises it to 60.61° while exposing the load-side bandwidth trade.</p>
 <nav><a href="opamp-margin/examples/report.svg">Inspect margin sweep</a><a href="opamp-margin/examples/sweep.csv" download>Case table</a><a href="opamp-margin/src/reference.cpp">C++ reference</a></nav></div>
 <a href="opamp-margin/examples/report.svg"><img src="opamp-margin/examples/report.svg" alt="Op-amp capacitive-load phase margin versus output isolation resistance"></a></article>
+<article><div><small>24 &nbsp; VIBRATION DSP</small><h2>Spin Sense</h2>
+<p>Estimate six synthetic shaft speeds with a Python FFT and compiled C++ direct DFT. Maximum error is 0.0131 Hz, and harmonic scoring avoids doubling the reported speed when the second harmonic dominates.</p>
+<nav><a href="spin-sense/examples/report.svg">Inspect estimation error</a><a href="spin-sense/examples/estimates.csv" download>Estimate table</a><a href="spin-sense/examples/noncoherent.csv" download>Synthetic vibration log</a></nav></div>
+<a href="spin-sense/examples/report.svg"><img src="spin-sense/examples/report.svg" alt="Synthetic vibration shaft-speed frequency estimation error by scenario"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
+
 
 
 

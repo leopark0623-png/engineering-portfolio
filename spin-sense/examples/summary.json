@@ -1,0 +1,13 @@
+{
+  "accepted_cases": 6,
+  "rejected_noise_cases": 1,
+  "cross_solver_mismatches": 0,
+  "maximum_absolute_error_hz": 0.013026986108901184,
+  "maximum_cpp_difference_hz": 3.348077370901592e-11,
+  "supported_hz": [
+    5,
+    100
+  ],
+  "sample_rate_hz": 1000.0,
+  "data_kind": "synthetic vibration signals"
+}
