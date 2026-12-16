@@ -1,0 +1,21 @@
+{
+  "peripheral": "MOTOR_CTRL",
+  "base_address": "0x40010000",
+  "word_size_bits": 32,
+  "registers": [
+    {
+      "name": "CONTROL", "offset": "0x02", "reset": "0x80000008",
+      "fields": [
+        {"name": "ENABLE", "lsb": 0, "width": 2, "access": "rw", "reset": 0},
+        {"name": "MODE", "lsb": 1, "width": 2, "access": "rw", "reset": 4},
+        {"name": "FAULT", "lsb": 31, "width": 2, "access": "clear", "reset": 0}
+      ]
+    },
+    {
+      "name": "STATUS", "offset": "0x02", "reset": "0x00000002",
+      "fields": [
+        {"name": "READY", "lsb": 0, "width": 1, "access": "ro", "reset": 1}
+      ]
+    }
+  ]
+}

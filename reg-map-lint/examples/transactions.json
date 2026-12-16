@@ -1,0 +1,10 @@
+[
+  {"op": "write", "register": "CONTROL", "value": "0x00000005", "expected": "0x00000005"},
+  {"op": "read", "register": "CONTROL", "expected": "0x00000005"},
+  {"op": "inject", "register": "CONTROL", "value": "0x00000100", "expected": "0x00000105"},
+  {"op": "write", "register": "CONTROL", "value": "0x00000105", "expected": "0x00000005"},
+  {"op": "write", "register": "STATUS", "value": "0xFFFFFFFF", "expected": "0x00000001"},
+  {"op": "write", "register": "SETPOINT", "value": "0x00000ABC", "expected": "0x00000ABC"},
+  {"op": "read", "register": "SETPOINT", "expected": "0x00000ABC"},
+  {"op": "write", "register": "IDENTITY", "value": "0x00000000", "expected": "0x000000A5"}
+]

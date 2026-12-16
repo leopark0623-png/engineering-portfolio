@@ -1,0 +1,20 @@
+{
+  "model": "synthetic memory-mapped peripheral",
+  "peripheral": "MOTOR_CTRL",
+  "registers": 4,
+  "fields": 8,
+  "valid_spec_errors": 0,
+  "broken_spec_errors": 10,
+  "broken_issue_codes": [
+    "access",
+    "duplicate_offset",
+    "field_overlap",
+    "field_range",
+    "field_reset_range",
+    "register_alignment",
+    "reserved_reset",
+    "reset_mismatch"
+  ],
+  "transactions": 8,
+  "transaction_matches": 8
+}

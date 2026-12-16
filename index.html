@@ -67,6 +67,10 @@
 <p>Sweep a synthetic decoupling network from 1 kHz to 30 MHz. A 470 nF damping branch with 40 mΩ ESR reduces the nominal anti-resonance peak from 657.3 mΩ to 53.2 mΩ.</p>
 <nav><a href="pdn-sweep/examples/impedance.svg">Inspect impedance</a><a href="pdn-sweep/examples/sweep.csv" download>Sweep CSV</a><a href="pdn-sweep/pdn_sweep.py">Python analyzer</a></nav></div>
 <a href="pdn-sweep/examples/impedance.svg"><img src="pdn-sweep/examples/impedance.svg" alt="Synthetic PDN impedance before and after damping"></a></article>
+<article><div><small>17 &nbsp; HARDWARE–SOFTWARE INTERFACE</small><h2>Reg Map Lint</h2>
+<p>Check a synthetic four-register peripheral, replay RW/RO/W1C behavior and compile the generated C11 header. The valid map has zero errors while the negative control exposes ten.</p>
+<nav><a href="reg-map-lint/generated/report.svg">Inspect verification</a><a href="reg-map-lint/generated/trace.csv" download>Transaction trace</a><a href="reg-map-lint/generated/registers.h">Generated C header</a></nav></div>
+<a href="reg-map-lint/generated/report.svg"><img src="reg-map-lint/generated/report.svg" alt="Synthetic register-map verification summary"></a></article>
 <footer>Modelled and synthetic results only. The examples run locally. For source, assumptions and verification commands, see the README in each project folder.</footer>
 </main></body></html>
 
