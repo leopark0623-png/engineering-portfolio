@@ -1,0 +1,5 @@
+scenario,method,tn,fp,fn,tp,f1
+holdout,one_ratio,317,19,18,246,0.9301
+holdout,logistic,326,10,10,254,0.9621
+high_noise,one_ratio,260,52,52,236,0.8194
+high_noise,logistic,283,29,34,254,0.8897
