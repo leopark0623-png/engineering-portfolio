@@ -2,7 +2,7 @@
 
 Edge Index converts a high-rate synthetic measurement stream into hysteretic threshold events, then answers exact signal/type/time-window queries with a sorted in-memory index. Every indexed result is checked against a full linear scan.
 
-**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download the portfolio ZIP](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)**
+**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download this project ZIP](https://github.com/leopark0623-png/edge-index/archive/refs/heads/main.zip)**
 
 ![Synthetic event-log query operation comparison](examples/report.svg)
 
@@ -32,7 +32,7 @@ python3 -B edge_index.py --output examples
 python3 -B verify.py
 ```
 
-The first command regenerates the [event table](examples/events.csv), [query audit](examples/queries.csv), [summary](examples/summary.json) and [operation chart](examples/report.svg). The second regenerates the artifacts and runs the complete test suite.
+The first command regenerates the [event table](examples/events.csv), [query audit](examples/queries.csv), [summary](examples/summary.json) and [operation chart](examples/report.svg). Use the second command first on a fresh checkout. It compares the saved files byte for byte with outputs generated in a temporary directory before running the test suite. Only use the first command to refresh the files intentionally.
 
 ## Results
 

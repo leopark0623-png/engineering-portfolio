@@ -2,7 +2,7 @@
 
 CAN Deadline is an offline Classic CAN schedule replay and phase-planning tool. It models periodic frame releases, non-preemptive transmission and 11-bit identifier arbitration, then checks every completion against its deadline.
 
-**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download the portfolio ZIP](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)**
+**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download the CAN Deadline ZIP](https://github.com/leopark0623-png/can-deadline/archive/refs/heads/main.zip)**
 
 ![Worst latency before and after synthetic phase planning](examples/latency.svg)
 
@@ -31,7 +31,7 @@ python3 -B can_deadline.py examples/network.json --output examples
 python3 -B verify.py
 \`\`\`
 
-The first command regenerates the [event trace](examples/trace.csv), [summary](examples/summary.json) and [latency chart](examples/latency.svg). The second command regenerates all artifacts and runs the test suite.
+The first command regenerates the [event trace](examples/trace.csv), [summary](examples/summary.json) and [latency chart](examples/latency.svg). Run the second command on a clean checkout to compare all three saved artifacts with a fresh replay in a temporary directory and run the test suite. It leaves the saved files untouched. Use the first command only to refresh them intentionally.
 
 ## Results
 

@@ -2,7 +2,7 @@
 
 FaultVector is a small combinational-circuit test generator. It reads a JSON gate netlist, models every single stuck-at-0 and stuck-at-1 signal fault, exhaustively applies all input patterns and selects a compact set of vectors that detects every observable fault.
 
-**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download the portfolio ZIP](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)**
+**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download this project ZIP](https://github.com/leopark0623-png/fault-vector/archive/refs/heads/main.zip)**
 
 ![Cumulative stuck-at fault coverage for the synthetic interlock](examples/coverage.svg)
 

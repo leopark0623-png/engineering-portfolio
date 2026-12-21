@@ -1,6 +1,6 @@
 # ADC Guard
 
-[Engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio) · [Download the current portfolio](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)
+[Engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio) · [Download this project ZIP](https://github.com/leopark0623-png/adc-guard/archive/refs/heads/main.zip)
 
 ADC Guard is a small C++20 acquisition pipeline for a 12-bit ADC. It converts raw codes to millivolts with integer arithmetic, applies Q15 gain and offset calibration, filters samples with a fixed-size moving average and flags sustained rail readings or implausible steps. A Python reference generates synthetic input, checks the conversion independently and creates a reproducible report.
 

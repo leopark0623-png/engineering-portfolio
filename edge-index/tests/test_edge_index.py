@@ -78,7 +78,10 @@ class EdgeIndexTests(unittest.TestCase):
         self.assertGreater(summary["operation_ratio"], 20)
 
     def test_saved_summary_matches_regeneration(self):
-        expected = write_artifacts(ROOT / "examples")
+        with tempfile.TemporaryDirectory() as tmp:
+            expected = write_artifacts(Path(tmp))
+            for name in ("events.csv", "queries.csv", "summary.json", "report.svg"):
+                self.assertEqual((ROOT / "examples" / name).read_bytes(), (Path(tmp) / name).read_bytes(), name)
         saved = json.loads((ROOT / "examples" / "summary.json").read_text())
         self.assertEqual(saved, expected)
 

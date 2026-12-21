@@ -2,7 +2,7 @@
 
 Reg Map Lint checks a memory-mapped peripheral specification before firmware and RTL teams depend on it. It validates addresses, bit fields and reset values, models RW/RO/W1C writes, replays a deterministic transaction sequence and generates a C11 header.
 
-**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download the portfolio ZIP](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)**
+**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download this project ZIP](https://github.com/leopark0623-png/reg-map-lint/archive/refs/heads/main.zip)**
 
 ![Synthetic register-map verification report](generated/report.svg)
 

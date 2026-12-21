@@ -2,7 +2,7 @@
 
 PDN Sweep is an offline power-distribution-network impedance analyzer. It sweeps a synthetic lumped RLC decoupling model, identifies anti-resonance peaks, searches a discrete damping-capacitor ESR set and repeats the comparison under seeded component tolerances.
 
-**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download the portfolio ZIP](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)**
+**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download this project ZIP](https://github.com/leopark0623-png/pdn-sweep/archive/refs/heads/main.zip)**
 
 ![Synthetic PDN impedance before and after damping](examples/impedance.svg)
 

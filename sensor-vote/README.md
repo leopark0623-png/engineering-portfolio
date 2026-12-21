@@ -2,7 +2,7 @@
 
 Sensor Vote is an offline C++17 fault-tolerant acquisition pipeline for three redundant industrial sensors. It uses median fusion, persistent disagreement counters, channel recovery and a fail-silent output rule when fewer than two healthy measurements remain.
 
-**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download the portfolio ZIP](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)**
+**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download this project ZIP](https://github.com/leopark0623-png/sensor-vote/archive/refs/heads/main.zip)**
 
 ![Synthetic redundant-sensor fault isolation](examples/report.svg)
 

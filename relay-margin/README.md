@@ -1,5 +1,7 @@
 # RelayMargin
 
+[Download this project ZIP](https://github.com/leopark0623-png/relay-margin/archive/refs/heads/main.zip)
+
 An offline C++17 tool that checks and tunes inverse-time overcurrent relay coordination across a configurable fault-current sweep. A separate Python implementation exhaustively searches the allowed time-multiplier settings (TMS) to verify the optimized C++ result.
 
 [Integrated engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)

@@ -2,7 +2,7 @@
 
 BuckLoop is an offline load-step simulator for a voltage-mode buck converter. It compares a fixed initial duty cycle with a sampled PI controller on the same averaged continuous-conduction plant.
 
-**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download the portfolio ZIP](https://github.com/leopark0623-png/engineering-portfolio/archive/refs/heads/main.zip)**
+**[Open the full engineering portfolio](https://github.com/leopark0623-png/engineering-portfolio)** · **[Download this project ZIP](https://github.com/leopark0623-png/buck-loop/archive/refs/heads/main.zip)**
 
 ![Fixed-duty and PI-controlled synthetic load-step response](examples/response.svg)
 

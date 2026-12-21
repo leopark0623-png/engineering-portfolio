@@ -49,43 +49,43 @@
 <a href="timing-graph/examples/report.svg"><img src="timing-graph/examples/report.svg" alt="Synthetic setup and hold slack at two digital timing endpoints"></a></article>
 <article><div><small>11 &nbsp; EMBEDDED MEASUREMENT</small><h2>ADC Guard</h2>
 <p>Convert every 12-bit ADC code with fixed-point C++, then follow a synthetic input through calibration, a moving average and persistent rail and step diagnostics.</p>
-<nav><a href="adc-guard/examples/report.svg">Inspect diagnostics</a><a href="adc-guard/examples/report.csv" download>Result CSV</a><a href="adc-guard/src/adc_guard.cpp">C++ pipeline</a></nav></div>
+<nav><a href="adc-guard/examples/report.svg">Inspect diagnostics</a><a href="adc-guard/examples/report.csv" download>Result CSV</a><a href="adc-guard/src/adc_guard.cpp">C++ pipeline</a><a href="https://github.com/leopark0623-png/adc-guard">Repository</a></nav></div>
 <a href="adc-guard/examples/report.svg"><img src="adc-guard/examples/report.svg" alt="Synthetic filtered ADC voltage with step and rail diagnostic markers"></a></article>
 <article><div><small>12 &nbsp; PROTECTION SOFTWARE</small><h2>RelayMargin</h2>
 <p>Sweep a synthetic radial relay chain from 500 A to 8000 A. The baseline Main–Feeder margin falls to 0.136 s; discrete TMS tuning raises it to 0.321 s against a 0.300 s target.</p>
-<nav><a href="relay-margin/examples/report.svg">Inspect curves</a><a href="relay-margin/examples/coordination.csv" download>Result CSV</a><a href="relay-margin/src/relay_margin.hpp">C++ optimizer</a></nav></div>
+<nav><a href="relay-margin/examples/report.svg">Inspect curves</a><a href="relay-margin/examples/coordination.csv" download>Result CSV</a><a href="relay-margin/src/relay_margin.hpp">C++ optimizer</a><a href="https://github.com/leopark0623-png/relay-margin">Repository</a></nav></div>
 <a href="relay-margin/examples/report.svg"><img src="relay-margin/examples/report.svg" alt="Synthetic relay trip-time curves before and after discrete TMS coordination"></a></article>
 <article><div><small>13 &nbsp; DIGITAL TEST AUTOMATION</small><h2>FaultVector</h2>
 <p>Exhaustively inject 26 single stuck-at faults into a synthetic safety interlock. Bit-parallel simulation finds 25 detectable faults, and a greedy selector covers them with five input vectors.</p>
-<nav><a href="fault-vector/examples/coverage.svg">Inspect coverage</a><a href="fault-vector/examples/report.json" download>Fault report</a><a href="fault-vector/fault_vector.py">Python analyzer</a></nav></div>
+<nav><a href="fault-vector/examples/coverage.svg">Inspect coverage</a><a href="fault-vector/examples/report.json" download>Fault report</a><a href="fault-vector/fault_vector.py">Python analyzer</a><a href="https://github.com/leopark0623-png/fault-vector">Repository</a></nav></div>
 <a href="fault-vector/examples/coverage.svg"><img src="fault-vector/examples/coverage.svg" alt="Five selected vectors cumulatively cover 25 detectable stuck-at faults"></a></article>
 <article><div><small>14 &nbsp; POWER ELECTRONICS CONTROL</small><h2>BuckLoop</h2>
 <p>Double the load on a synthetic 12 V to 5 V buck converter. Compare fixed duty at 4.798 V final output with a sampled PI controller that returns to 5.000 V in the averaged model.</p>
-<nav><a href="buck-loop/examples/response.svg">Inspect load step</a><a href="buck-loop/examples/response.csv" download>Response CSV</a><a href="buck-loop/buck_loop.py">Python simulator</a></nav></div>
+<nav><a href="buck-loop/examples/response.svg">Inspect load step</a><a href="buck-loop/examples/response.csv" download>Response CSV</a><a href="buck-loop/buck_loop.py">Python simulator</a><a href="https://github.com/leopark0623-png/buck-loop">Repository</a></nav></div>
 <a href="buck-loop/examples/response.svg"><img src="buck-loop/examples/response.svg" alt="Synthetic fixed-duty and PI-controlled buck-converter load-step response"></a></article>
 <article><div><small>15 &nbsp; EMBEDDED NETWORK SCHEDULING</small><h2>CAN Deadline</h2>
 <p>Replay 65 periodic frames on a synthetic 250 kbit/s network. A 34.3% bus load still produces ten deadline misses when releases align; deterministic phase planning reduces them to zero.</p>
-<nav><a href="can-deadline/examples/latency.svg">Inspect latencies</a><a href="can-deadline/examples/trace.csv" download>Event trace</a><a href="can-deadline/can_deadline.py">Python scheduler</a></nav></div>
+<nav><a href="can-deadline/examples/latency.svg">Inspect latencies</a><a href="can-deadline/examples/trace.csv" download>Event trace</a><a href="can-deadline/can_deadline.py">Python scheduler</a><a href="https://github.com/leopark0623-png/can-deadline">Repository</a></nav></div>
 <a href="can-deadline/examples/latency.svg"><img src="can-deadline/examples/latency.svg" alt="Worst CAN message latency before and after synthetic phase planning"></a></article>
 <article><div><small>16 &nbsp; POWER INTEGRITY</small><h2>PDN Sweep</h2>
 <p>Sweep a synthetic decoupling network from 1 kHz to 30 MHz. A 470 nF damping branch with 40 mΩ ESR reduces the nominal anti-resonance peak from 657.3 mΩ to 53.2 mΩ.</p>
-<nav><a href="pdn-sweep/examples/impedance.svg">Inspect impedance</a><a href="pdn-sweep/examples/sweep.csv" download>Sweep CSV</a><a href="pdn-sweep/pdn_sweep.py">Python analyzer</a></nav></div>
+<nav><a href="pdn-sweep/examples/impedance.svg">Inspect impedance</a><a href="pdn-sweep/examples/sweep.csv" download>Sweep CSV</a><a href="pdn-sweep/pdn_sweep.py">Python analyzer</a><a href="https://github.com/leopark0623-png/pdn-sweep">Repository</a></nav></div>
 <a href="pdn-sweep/examples/impedance.svg"><img src="pdn-sweep/examples/impedance.svg" alt="Synthetic PDN impedance before and after damping"></a></article>
 <article><div><small>17 &nbsp; HARDWARE–SOFTWARE INTERFACE</small><h2>Reg Map Lint</h2>
 <p>Check a synthetic four-register peripheral, replay RW/RO/W1C behavior and compile the generated C11 header. The valid map has zero errors while the negative control exposes ten.</p>
-<nav><a href="reg-map-lint/generated/report.svg">Inspect verification</a><a href="reg-map-lint/generated/trace.csv" download>Transaction trace</a><a href="reg-map-lint/generated/registers.h">Generated C header</a></nav></div>
+<nav><a href="reg-map-lint/generated/report.svg">Inspect verification</a><a href="reg-map-lint/generated/trace.csv" download>Transaction trace</a><a href="reg-map-lint/generated/registers.h">Generated C header</a><a href="https://github.com/leopark0623-png/reg-map-lint">Repository</a></nav></div>
 <a href="reg-map-lint/generated/report.svg"><img src="reg-map-lint/generated/report.svg" alt="Synthetic register-map verification summary"></a></article>
 <article><div><small>18 &nbsp; INDUSTRIAL INSTRUMENTATION</small><h2>Sensor Vote</h2>
 <p>Fuse three synthetic sensors in C++17, ignore one transient spike, isolate persistent drift and withhold output after redundancy is lost. Valid-output RMSE falls from 6.611 to 0.111.</p>
-<nav><a href="sensor-vote/examples/report.svg">Inspect isolation</a><a href="sensor-vote/examples/result.csv" download>Decision trace</a><a href="sensor-vote/src/sensor_vote.cpp">C++ voter</a></nav></div>
+<nav><a href="sensor-vote/examples/report.svg">Inspect isolation</a><a href="sensor-vote/examples/result.csv" download>Decision trace</a><a href="sensor-vote/src/sensor_vote.cpp">C++ voter</a><a href="https://github.com/leopark0623-png/sensor-vote">Repository</a></nav></div>
 <a href="sensor-vote/examples/report.svg"><img src="sensor-vote/examples/report.svg" alt="Synthetic redundant sensor fault isolation and fused output"></a></article>
 <article><div><small>19 &nbsp; ALGORITHMS &amp; PERFORMANCE</small><h2>Edge Index</h2>
 <p>Index 21,391 synthetic threshold events and verify 1,000 exact-key time windows against full scans. The same results require 606.5× fewer deterministic comparison and return operations.</p>
-<nav><a href="edge-index/examples/report.svg">Inspect operations</a><a href="edge-index/examples/queries.csv" download>Query audit</a><a href="edge-index/edge_index.py">Python index</a></nav></div>
+<nav><a href="edge-index/examples/report.svg">Inspect operations</a><a href="edge-index/examples/queries.csv" download>Query audit</a><a href="edge-index/edge_index.py">Python index</a><a href="https://github.com/leopark0623-png/edge-index">Repository</a></nav></div>
 <a href="edge-index/examples/report.svg"><img src="edge-index/examples/report.svg" alt="Indexed and linear event log query operation comparison"></a></article>
 <article><div><small>20 &nbsp; CLOCK-DOMAIN CROSSING</small><h2>CDC Pulse</h2>
 <p>Cross-check a toggle pulse synchronizer over 260 synthetic clock-phase and event-rate scenarios. Python and compiled C++ agree exactly; the fastest bursts deliberately expose cancelled events.</p>
-<nav><a href="cdc-pulse/examples/report.svg">Inspect capture sweep</a><a href="cdc-pulse/examples/sweep.csv" download>Scenario CSV</a><a href="cdc-pulse/rtl/cdc_pulse_toggle.sv">SystemVerilog RTL</a></nav></div>
+<nav><a href="cdc-pulse/examples/report.svg">Inspect capture sweep</a><a href="cdc-pulse/examples/sweep.csv" download>Scenario CSV</a><a href="cdc-pulse/rtl/cdc_pulse_toggle.sv">SystemVerilog RTL</a><a href="https://github.com/leopark0623-png/cdc-pulse">Repository</a></nav></div>
 <a href="cdc-pulse/examples/report.svg"><img src="cdc-pulse/examples/report.svg" alt="Worst-case asynchronous event capture ratio across clock phase and source gap"></a></article>
 <article><div><small>21 &nbsp; DC-LINK CONTROL</small><h2>Precharge Guard</h2>
 <p>Replay a synthetic 400 V DC-link startup in Python and compiled C++. Normal precharge closes the main contactor at 241 ms, while four negative scenarios produce timeout, overcurrent or welded-contactor decisions.</p>
