@@ -127,8 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (101)</summary>
+<summary>ArrayScope · Technical notes (102)</summary>
 
+- [Separate two identical traces with one reset bit](array-scope/docs/DIAGNOSE.md)
 - [Inspect a width-aware replacement and a false speedup](array-scope/docs/WIDE.md)
 - [Separate response order from skipped read delays](array-scope/docs/TAIL_ORDER.md)
 - [Track partial-sum reuse and eviction](array-scope/docs/CLEAN_PAIR.md)
