@@ -127,8 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (104)</summary>
+<summary>ArrayScope · Technical notes (105)</summary>
 
+- [Check every receiver clock and replay a two-clock failure](array-scope/docs/RECEIVER.md)
 - [Trace a cancelled descriptor reply across tag reuse](array-scope/docs/SHADOW.md)
 - [Check which matrix actually reaches the consumer](array-scope/docs/HANDOFF.md)
 - [Separate two identical traces with one reset bit](array-scope/docs/DIAGNOSE.md)
