@@ -127,8 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (88)</summary>
+<summary>ArrayScope · Technical notes (89)</summary>
 
+- [Compare setup arbitration](array-scope/docs/SETUP_PORT.md)
 - [Find a missed deadline](array-scope/docs/ADVERSARY.md)
 - [Change the return phase](array-scope/docs/FORECAST.md)
 - [Replay a second reset](array-scope/docs/DEFER.md)
