@@ -127,8 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (108)</summary>
+<summary>ArrayScope · Technical notes (109)</summary>
 
+- [Reserve response slots and trace a reply after the end marker](array-scope/docs/TRACE_READER.md)
 - [Size a trace FIFO and compare drop versus hold](array-scope/docs/CAPTURE.md)
 - [Recover a missing job and distinguish ambiguous wiring faults](array-scope/docs/LOST_ROW.md)
 - [Find a hidden data error and diagnose descriptor wiring with six jobs](array-scope/docs/PAYLOAD.md)
