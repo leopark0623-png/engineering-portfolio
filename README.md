@@ -127,7 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (91)</summary>
+<summary>ArrayScope · Technical notes (92)</summary>
+
+- [Check reset timing at publication](array-scope/docs/COMMIT_WINDOW.md)
 
 - [Find the shortest reset burst that breaks a budget](array-scope/docs/RESET_GRAPH.md)
 - [Check a paired recovery budget](array-scope/docs/ISSUE_GUARD.md)
