@@ -129,6 +129,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 <details>
 <summary>ArrayScope · Technical notes (94)</summary>
 
+- [Track partial-sum reuse and eviction](array-scope/docs/CLEAN_PAIR.md)
 - [Compare two fair round-robin policies](array-scope/docs/TURNS.md)
 - [Catch a stale grant after reset](array-scope/docs/LANE_RESET.md)
 - [Predict the reset edge that changes the faster layout](array-scope/docs/READ_BOUNDARY.md)
