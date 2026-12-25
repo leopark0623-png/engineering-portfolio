@@ -129,6 +129,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 <details>
 <summary>ArrayScope · Technical notes (94)</summary>
 
+- [Compare two fair round-robin policies](array-scope/docs/TURNS.md)
 - [Catch a stale grant after reset](array-scope/docs/LANE_RESET.md)
 - [Predict the reset edge that changes the faster layout](array-scope/docs/READ_BOUNDARY.md)
 - [Compare queue depth and local partial sums at 28 bytes](array-scope/docs/PAIR_REPLAY.md)
