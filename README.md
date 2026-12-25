@@ -127,8 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (102)</summary>
+<summary>ArrayScope · Technical notes (103)</summary>
 
+- [Check which matrix actually reaches the consumer](array-scope/docs/HANDOFF.md)
 - [Separate two identical traces with one reset bit](array-scope/docs/DIAGNOSE.md)
 - [Inspect a width-aware replacement and a false speedup](array-scope/docs/WIDE.md)
 - [Separate response order from skipped read delays](array-scope/docs/TAIL_ORDER.md)
