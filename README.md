@@ -127,8 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (94)</summary>
+<summary>ArrayScope · Technical notes (100)</summary>
 
+- [Separate response order from skipped read delays](array-scope/docs/TAIL_ORDER.md)
 - [Track partial-sum reuse and eviction](array-scope/docs/CLEAN_PAIR.md)
 - [Compare two fair round-robin policies](array-scope/docs/TURNS.md)
 - [Catch a stale grant after reset](array-scope/docs/LANE_RESET.md)
