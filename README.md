@@ -129,6 +129,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 <details>
 <summary>ArrayScope · Technical notes (94)</summary>
 
+- [Compare queue depth and local partial sums at 28 bytes](array-scope/docs/PAIR_REPLAY.md)
 - [Isolate the cost of a cancelled write](array-scope/docs/JOB_LATENCY.md)
 
 - [Compare spill banks and reproduce a stale write](array-scope/docs/SPILL_BANKS.md)
