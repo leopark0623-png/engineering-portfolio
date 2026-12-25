@@ -127,8 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (105)</summary>
+<summary>ArrayScope · Technical notes (106)</summary>
 
+- [Find a hidden data error and diagnose descriptor wiring with six jobs](array-scope/docs/PAYLOAD.md)
 - [Check every receiver clock and replay a two-clock failure](array-scope/docs/RECEIVER.md)
 - [Trace a cancelled descriptor reply across tag reuse](array-scope/docs/SHADOW.md)
 - [Check which matrix actually reaches the consumer](array-scope/docs/HANDOFF.md)
