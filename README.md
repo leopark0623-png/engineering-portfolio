@@ -127,7 +127,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (92)</summary>
+<summary>ArrayScope · Technical notes (93)</summary>
+
+- [Compare spill banks and reproduce a stale write](array-scope/docs/SPILL_BANKS.md)
 
 - [Check reset timing at publication](array-scope/docs/COMMIT_WINDOW.md)
 
