@@ -54,8 +54,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (67)</summary>
+<summary>ArrayScope · Offline demos (68)</summary>
 
+- [Trace reader and ring buffer](array-scope/trace-reader.html#ring)
 - [Step through the capture](array-scope/holds.html)
 - [Replay a cancelled read](array-scope/operands.html)
 - [Collection timing](array-scope/collection.html)
@@ -127,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (109)</summary>
+<summary>ArrayScope · Technical notes (110)</summary>
 
+- [Reuse a trace address while a cancelled read is outstanding](array-scope/docs/RING.md)
 - [Reserve response slots and trace a reply after the end marker](array-scope/docs/TRACE_READER.md)
 - [Size a trace FIFO and compare drop versus hold](array-scope/docs/CAPTURE.md)
 - [Recover a missing job and distinguish ambiguous wiring faults](array-scope/docs/LOST_ROW.md)
