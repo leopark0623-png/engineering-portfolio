@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (123)</summary>
+<summary>ArrayScope · Technical notes (124)</summary>
 
+- [Protect accepted trace bytes across a reader reset](array-scope/docs/KEEP_HEAD.md)
 - [Replay a partial trace word and compare three link widths](array-scope/docs/TRACE_LINK.md)
 - [Compare short and long waits after cancellation](array-scope/docs/COOLDOWN.md)
 - [Isolate the timing effect of one retry decision](array-scope/docs/RETRY_PATH.md)
