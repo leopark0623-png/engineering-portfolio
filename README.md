@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (119)</summary>
+<summary>ArrayScope · Technical notes (120)</summary>
 
+- [Minimize a reader reset counterexample](array-scope/docs/RESET_SUBSET.md)
 - [Trace useful reads through repeated cancellations](array-scope/docs/RETRY_GUARD.md)
 - [Compare trace storage and cancelled read IDs](array-scope/docs/TRACE_BUDGET.md)
 - [Share one reply port and check grant bounds](array-scope/docs/REPLY_BURST.md)
