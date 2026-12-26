@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (117)</summary>
+<summary>ArrayScope · Technical notes (118)</summary>
 
+- [Compare trace storage and cancelled read IDs](array-scope/docs/TRACE_BUDGET.md)
 - [Share one reply port and check grant bounds](array-scope/docs/REPLY_BURST.md)
 - [Separate descriptor replies and test address reuse](array-scope/docs/DESCRIPTOR_LANE.md)
 - [When read priority delays publication](array-scope/docs/BOUNDED_REPLY.md)
