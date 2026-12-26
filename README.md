@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (127)</summary>
+<summary>ArrayScope · Technical notes (128)</summary>
 
+- [Compare read concurrency and sink backpressure across 930 phase pairs](array-scope/docs/PEER_WINDOW.md)
 - [Compare fixed slots and round robin with two competing readers](array-scope/docs/TWO_CLIENTS.md)
 - [Shift a memory grant by one clock and compare both readers](array-scope/docs/PORT_PHASE.md)
 - [Keep out-of-order trace replies and test when fewer reads cost more clocks](array-scope/docs/KEEP_SLOTS.md)
