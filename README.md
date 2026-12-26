@@ -54,8 +54,12 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (68)</summary>
+<summary>ArrayScope · Offline demos (72)</summary>
 
+- [Return order and head-of-line blocking](array-scope/peer-order.html)
+- [Read window and sink backpressure](array-scope/peer-window.html)
+- [Two competing readers](array-scope/two-clients.html)
+- [Shared port timing](array-scope/port-phase.html)
 - [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled)
 - [Step through the capture](array-scope/holds.html)
 - [Replay a cancelled read](array-scope/operands.html)
@@ -128,8 +132,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (128)</summary>
+<summary>ArrayScope · Technical notes (129)</summary>
 
+- [Compare variable-latency return policies with four slots](array-scope/docs/PEER_ORDER.md)
 - [Compare read concurrency and sink backpressure across 930 phase pairs](array-scope/docs/PEER_WINDOW.md)
 - [Compare fixed slots and round robin with two competing readers](array-scope/docs/TWO_CLIENTS.md)
 - [Shift a memory grant by one clock and compare both readers](array-scope/docs/PORT_PHASE.md)
