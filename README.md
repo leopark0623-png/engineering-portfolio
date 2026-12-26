@@ -56,7 +56,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 <details>
 <summary>ArrayScope · Offline demos (73)</summary>
 
-- [Find the first mismatch in a read-port capture](array-scope/peer-audit.html)
+- [Find the first read-port mismatch or missing retry](array-scope/peer-audit.html)
 - [Return order and head-of-line blocking](array-scope/peer-order.html)
 - [Read window and sink backpressure](array-scope/peer-window.html)
 - [Two competing readers](array-scope/two-clients.html)
@@ -133,8 +133,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (130)</summary>
+<summary>ArrayScope · Technical notes (131)</summary>
 
+- [Predict retries and compare reset visibility across 96 positions](array-scope/docs/ISSUE_PLAN.md)
 - [Replay a stalled response fault in four edges](array-scope/docs/PEER_AUDIT.md)
 - [Compare variable-latency return policies with four slots](array-scope/docs/PEER_ORDER.md)
 - [Compare read concurrency and sink backpressure across 930 phase pairs](array-scope/docs/PEER_WINDOW.md)
