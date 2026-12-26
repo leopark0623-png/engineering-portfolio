@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (113)</summary>
+<summary>ArrayScope · Technical notes (114)</summary>
 
+- [Separate read data from write acknowledgements](array-scope/docs/SPLIT_REPLY.md)
 - [Reserve spill replies and compare two delay assignments](array-scope/docs/SPILL_CREDITS.md)
 - [Size the response buffer while the producer is stopped](array-scope/docs/SPILL_ARRIVALS.md)
 - [Compare equal trace storage budgets on a live matrix job](array-scope/docs/COUPLED.md)
