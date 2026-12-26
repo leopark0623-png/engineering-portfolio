@@ -56,7 +56,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 <details>
 <summary>ArrayScope · Offline demos (68)</summary>
 
-- [Trace reader and ring buffer](array-scope/trace-reader.html#ring)
+- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled)
 - [Step through the capture](array-scope/holds.html)
 - [Replay a cancelled read](array-scope/operands.html)
 - [Collection timing](array-scope/collection.html)
@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (110)</summary>
+<summary>ArrayScope · Technical notes (111)</summary>
 
+- [Compare equal trace storage budgets on a live matrix job](array-scope/docs/COUPLED.md)
 - [Reuse a trace address while a cancelled read is outstanding](array-scope/docs/RING.md)
 - [Reserve response slots and trace a reply after the end marker](array-scope/docs/TRACE_READER.md)
 - [Size a trace FIFO and compare drop versus hold](array-scope/docs/CAPTURE.md)
