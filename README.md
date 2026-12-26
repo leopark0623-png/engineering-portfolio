@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (115)</summary>
+<summary>ArrayScope · Technical notes (116)</summary>
 
+- [Separate descriptor replies and test address reuse](array-scope/docs/DESCRIPTOR_LANE.md)
 - [When read priority delays publication](array-scope/docs/BOUNDED_REPLY.md)
 - [Separate read data from write acknowledgements](array-scope/docs/SPLIT_REPLY.md)
 - [Reserve spill replies and compare two delay assignments](array-scope/docs/SPILL_CREDITS.md)
