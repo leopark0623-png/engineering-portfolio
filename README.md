@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (125)</summary>
+<summary>ArrayScope · Technical notes (126)</summary>
 
+- [Shift a memory grant by one clock and compare both readers](array-scope/docs/PORT_PHASE.md)
 - [Keep out-of-order trace replies and test when fewer reads cost more clocks](array-scope/docs/KEEP_SLOTS.md)
 - [Protect accepted trace bytes across a reader reset](array-scope/docs/KEEP_HEAD.md)
 - [Replay a partial trace word and compare three link widths](array-scope/docs/TRACE_LINK.md)
