@@ -128,8 +128,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (111)</summary>
+<summary>ArrayScope · Technical notes (112)</summary>
 
+- [Size the response buffer while the producer is stopped](array-scope/docs/SPILL_ARRIVALS.md)
 - [Compare equal trace storage budgets on a live matrix job](array-scope/docs/COUPLED.md)
 - [Reuse a trace address while a cancelled read is outstanding](array-scope/docs/RING.md)
 - [Reserve response slots and trace a reply after the end marker](array-scope/docs/TRACE_READER.md)
