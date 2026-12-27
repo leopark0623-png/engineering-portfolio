@@ -65,7 +65,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 - [Read window and sink backpressure](array-scope/peer-window.html)
 - [Two competing readers](array-scope/two-clients.html)
 - [Shared port timing](array-scope/port-phase.html)
-- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare) · [Explain read waits](array-scope/trace-reader.html#reloadWait) · [Reads across reset](array-scope/trace-reader.html#readState) · [Compare finish times](array-scope/trace-reader.html#bufferedRead) · [Size the ring](array-scope/trace-reader.html#ringSize) · [Test a deadline](array-scope/trace-reader.html#resetDepth)
+- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare) · [Explain read waits](array-scope/trace-reader.html#reloadWait) · [Reads across reset](array-scope/trace-reader.html#readState) · [Compare finish times](array-scope/trace-reader.html#bufferedRead) · [Size the ring](array-scope/trace-reader.html#ringSize) · [Test a deadline](array-scope/trace-reader.html#resetDepth) · [Check late resets](array-scope/trace-reader.html#recoveryGrid)
 - [Step through the capture](array-scope/holds.html)
 - [Replay a cancelled read](array-scope/operands.html)
 - [Collection timing](array-scope/collection.html)
@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (145)</summary>
+<summary>ArrayScope · Technical notes (146)</summary>
 
+- [Test reader resets through trace delivery](array-scope/docs/RECOVERY_GRID.md)
 - [When a larger ring misses a deadline](array-scope/docs/RESET_DEPTH.md)
 - [Size a trace ring across sink phases](array-scope/docs/RING_SIZE.md)
 - [Compare matrix publication and trace completion](array-scope/docs/BUFFERED_READ.md)
