@@ -65,7 +65,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 - [Read window and sink backpressure](array-scope/peer-window.html)
 - [Two competing readers](array-scope/two-clients.html)
 - [Shared port timing](array-scope/port-phase.html)
-- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource)
+- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare)
 - [Step through the capture](array-scope/holds.html)
 - [Replay a cancelled read](array-scope/operands.html)
 - [Collection timing](array-scope/collection.html)
@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (139)</summary>
+<summary>ArrayScope · Technical notes (140)</summary>
 
+- [Reuse idle slots for partial sums](array-scope/docs/SPARE.md)
 - [Trace a partial sum across a change in matrix shape](array-scope/docs/SPILL_SOURCE.md)
 - [Catch a stale output even when its value is correct](array-scope/docs/GENERATIONS.md)
 - [Separate a wrong matrix entry from a lost descriptor](array-scope/docs/CELL_TRACE.md)
