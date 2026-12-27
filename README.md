@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (155)</summary>
+<summary>ArrayScope · Technical notes (156)</summary>
 
+- [Test when a scheduling decision must precede its evidence](array-scope/docs/PHASE_SLIP.md)
 - [Meet both deadlines with one ready sample](array-scope/docs/PHASE_ADMISSION.md)
 - [Compare one extra word under sustained backpressure](array-scope/docs/OUTPUT_BUFFER.md)
 - [Track a stalled receiver and slot reuse](array-scope/docs/SINK_STALL.md)
