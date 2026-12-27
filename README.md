@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (154)</summary>
+<summary>ArrayScope · Technical notes (155)</summary>
 
+- [Meet both deadlines with one ready sample](array-scope/docs/PHASE_ADMISSION.md)
 - [Compare one extra word under sustained backpressure](array-scope/docs/OUTPUT_BUFFER.md)
 - [Track a stalled receiver and slot reuse](array-scope/docs/SINK_STALL.md)
 - [Protect deadlines against variable read latency](array-scope/docs/LATENCY_JITTER.md)
