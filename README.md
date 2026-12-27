@@ -54,8 +54,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (76)</summary>
+<summary>ArrayScope · Offline demos (77)</summary>
 
+- [Flip reset bits and replay a false timeout](array-scope/retry-hints.html)
 - [Compare two resets with each reset alone](array-scope/reset-origin.html) · [Adjust capture duration](array-scope/reset-origin.html#visibility)
 - [Freeze a mismatch and trade recent history for reset context](array-scope/sink-trigger.html)
 - [Choose trace sink probes and find a missed byte](array-scope/sink-probes.html)
@@ -136,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (135)</summary>
+<summary>ArrayScope · Technical notes (136)</summary>
 
+- [Compare retry deadlines and observation costs](array-scope/docs/RETRY_HINTS.md)
 - [Catch a late byte error after matrix publication](array-scope/docs/VISIBILITY.md)
 - [Trace a skipped byte offset clear across two resets](array-scope/docs/RESET_ORIGIN.md)
 - [Predict stalled bytes and compare equal capture budgets](array-scope/docs/SINK_TRIGGER.md)
