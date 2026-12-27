@@ -65,7 +65,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 - [Read window and sink backpressure](array-scope/peer-window.html)
 - [Two competing readers](array-scope/two-clients.html)
 - [Shared port timing](array-scope/port-phase.html)
-- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare) · [Explain read waits](array-scope/trace-reader.html#reloadWait)
+- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare) · [Explain read waits](array-scope/trace-reader.html#reloadWait) · [Reads across reset](array-scope/trace-reader.html#readState)
 - [Step through the capture](array-scope/holds.html)
 - [Replay a cancelled read](array-scope/operands.html)
 - [Collection timing](array-scope/collection.html)
@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (141)</summary>
+<summary>ArrayScope · Technical notes (142)</summary>
 
+- [Detect a stale response with an unchanged matrix](array-scope/docs/READ_STATE.md)
 - [Explain opposite outcomes at equal bandwidth](array-scope/docs/RELOAD_WAIT.md)
 - [Reuse idle slots for partial sums](array-scope/docs/SPARE.md)
 - [Trace a partial sum across a change in matrix shape](array-scope/docs/SPILL_SOURCE.md)
