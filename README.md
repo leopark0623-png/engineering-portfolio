@@ -65,7 +65,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 - [Read window and sink backpressure](array-scope/peer-window.html)
 - [Two competing readers](array-scope/two-clients.html)
 - [Shared port timing](array-scope/port-phase.html)
-- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare) · [Explain read waits](array-scope/trace-reader.html#reloadWait) · [Reads across reset](array-scope/trace-reader.html#readState) · [Compare finish times](array-scope/trace-reader.html#bufferedRead) · [Size the ring](array-scope/trace-reader.html#ringSize) · [Test a deadline](array-scope/trace-reader.html#resetDepth) · [Check late resets](array-scope/trace-reader.html#recoveryGrid) · [Choose port timing](array-scope/trace-reader.html#serviceSearch) · [Share the port](array-scope/trace-reader.html#sharedDeadline)
+- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare) · [Explain read waits](array-scope/trace-reader.html#reloadWait) · [Reads across reset](array-scope/trace-reader.html#readState) · [Compare finish times](array-scope/trace-reader.html#bufferedRead) · [Size the ring](array-scope/trace-reader.html#ringSize) · [Test a deadline](array-scope/trace-reader.html#resetDepth) · [Check late resets](array-scope/trace-reader.html#recoveryGrid) · [Choose port timing](array-scope/trace-reader.html#serviceSearch) · [Share the port](array-scope/trace-reader.html#sharedDeadline) · [Check both deadlines](array-scope/trace-reader.html#dualDeadline)
 - [Step through the capture](array-scope/holds.html)
 - [Replay a cancelled read](array-scope/operands.html)
 - [Collection timing](array-scope/collection.html)
@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (148)</summary>
+<summary>ArrayScope · Technical notes (149)</summary>
 
+- [Meet two deadlines with overlapping reads](array-scope/docs/DUAL_DEADLINE.md)
 - [Share the port while meeting a joint deadline](array-scope/docs/SHARED_DEADLINE.md)
 - [Meet a 147-clock deadline at fixed port bandwidth](array-scope/docs/SERVICE_SEARCH.md)
 - [Test reader resets through trace delivery](array-scope/docs/RECOVERY_GRID.md)
