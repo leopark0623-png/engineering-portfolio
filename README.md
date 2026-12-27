@@ -60,7 +60,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 - [Compare two resets with each reset alone](array-scope/reset-origin.html) · [Adjust capture duration](array-scope/reset-origin.html#visibility)
 - [Freeze a mismatch and trade recent history for reset context](array-scope/sink-trigger.html)
 - [Choose trace sink probes and find a missed byte](array-scope/sink-probes.html)
-- [Find the first read-port mismatch or missing retry](array-scope/peer-audit.html)
+- [Find the first read-port mismatch or missing retry](array-scope/peer-audit.html) · [Inspect a stale refill](array-scope/peer-audit.html#refillFault)
 - [Return order and head-of-line blocking](array-scope/peer-order.html)
 - [Read window and sink backpressure](array-scope/peer-window.html)
 - [Two competing readers](array-scope/two-clients.html)
@@ -137,7 +137,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (152)</summary>
+<summary>ArrayScope · Technical notes (153)</summary>
 
 - [Compare one extra word under sustained backpressure](array-scope/docs/OUTPUT_BUFFER.md)
 - [Track a stalled receiver and slot reuse](array-scope/docs/SINK_STALL.md)
@@ -161,6 +161,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 - [Predict stalled bytes and compare equal capture budgets](array-scope/docs/SINK_TRIGGER.md)
 - [Select a minimum set of probes and test it on unseen inputs](array-scope/docs/SINK_PROBES.md)
 - [Predict retries and compare reset visibility across 96 positions](array-scope/docs/ISSUE_PLAN.md)
+- [Catch stale data on an output register refill](array-scope/docs/STORAGE_AUDIT.md)
 - [Replay a stalled response fault in four edges](array-scope/docs/PEER_AUDIT.md)
 - [Compare variable-latency return policies with four slots](array-scope/docs/PEER_ORDER.md)
 - [Compare read concurrency and sink backpressure across 930 phase pairs](array-scope/docs/PEER_WINDOW.md)
