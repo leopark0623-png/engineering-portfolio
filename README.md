@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (157)</summary>
+<summary>ArrayScope · Technical notes (158)</summary>
 
+- [Find the one sample that cuts worst peer turnaround from 54 to 52 clocks](array-scope/docs/SAMPLE38.md)
 - [Bound peer turnaround when any one ready pulse can slip](array-scope/docs/UNKNOWN_SLIP.md)
 - [Test when a scheduling decision must precede its evidence](array-scope/docs/PHASE_SLIP.md)
 - [Meet both deadlines with one ready sample](array-scope/docs/PHASE_ADMISSION.md)
