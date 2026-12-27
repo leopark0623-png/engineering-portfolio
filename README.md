@@ -65,7 +65,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 - [Read window and sink backpressure](array-scope/peer-window.html)
 - [Two competing readers](array-scope/two-clients.html)
 - [Shared port timing](array-scope/port-phase.html)
-- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare) · [Explain read waits](array-scope/trace-reader.html#reloadWait) · [Reads across reset](array-scope/trace-reader.html#readState) · [Compare finish times](array-scope/trace-reader.html#bufferedRead) · [Size the ring](array-scope/trace-reader.html#ringSize) · [Test a deadline](array-scope/trace-reader.html#resetDepth) · [Check late resets](array-scope/trace-reader.html#recoveryGrid) · [Choose port timing](array-scope/trace-reader.html#serviceSearch) · [Share the port](array-scope/trace-reader.html#sharedDeadline) · [Check both deadlines](array-scope/trace-reader.html#dualDeadline) · [Vary read latency](array-scope/trace-reader.html#latencyJitter) · [Hold one reply](array-scope/trace-reader.html#sinkStall) · [Compare output storage](array-scope/trace-reader.html#outputBuffer)
+- [Trace reader, ring storage and matrix stalls](array-scope/trace-reader.html#coupled) · [Diagnose one output](array-scope/trace-reader.html#cell) · [Check a cancelled job](array-scope/trace-reader.html#generations) · [Compare restart timing](array-scope/trace-reader.html#spillSource) · [Reuse idle slots](array-scope/trace-reader.html#spare) · [Explain read waits](array-scope/trace-reader.html#reloadWait) · [Reads across reset](array-scope/trace-reader.html#readState) · [Compare finish times](array-scope/trace-reader.html#bufferedRead) · [Size the ring](array-scope/trace-reader.html#ringSize) · [Test a deadline](array-scope/trace-reader.html#resetDepth) · [Check late resets](array-scope/trace-reader.html#recoveryGrid) · [Choose port timing](array-scope/trace-reader.html#serviceSearch) · [Share the port](array-scope/trace-reader.html#sharedDeadline) · [Check both deadlines](array-scope/trace-reader.html#dualDeadline) · [Vary read latency](array-scope/trace-reader.html#latencyJitter) · [Hold one reply](array-scope/trace-reader.html#sinkStall) · [Compare output storage](array-scope/trace-reader.html#outputBuffer) · [Split a stall](array-scope/trace-reader.html#splitStall)
 - [Step through the capture](array-scope/holds.html)
 - [Replay a cancelled read](array-scope/operands.html)
 - [Collection timing](array-scope/collection.html)
@@ -137,7 +137,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (153)</summary>
+<summary>ArrayScope · Technical notes (154)</summary>
 
 - [Compare one extra word under sustained backpressure](array-scope/docs/OUTPUT_BUFFER.md)
 - [Track a stalled receiver and slot reuse](array-scope/docs/SINK_STALL.md)
@@ -161,6 +161,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 - [Predict stalled bytes and compare equal capture budgets](array-scope/docs/SINK_TRIGGER.md)
 - [Select a minimum set of probes and test it on unseen inputs](array-scope/docs/SINK_PROBES.md)
 - [Predict retries and compare reset visibility across 96 positions](array-scope/docs/ISSUE_PLAN.md)
+- [Split three blocked clocks across two replies](array-scope/docs/SPLIT_STALL.md)
 - [Catch stale data on an output register refill](array-scope/docs/STORAGE_AUDIT.md)
 - [Replay a stalled response fault in four edges](array-scope/docs/PEER_AUDIT.md)
 - [Compare variable-latency return policies with four slots](array-scope/docs/PEER_ORDER.md)
