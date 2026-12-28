@@ -54,8 +54,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (91)</summary>
+<summary>ArrayScope · Offline demos (92)</summary>
 
+- [Explore simultaneous accumulator errors](array-scope/mac-loss.html#moments)
 - [Replay a missing multiply-accumulate event](array-scope/mac-loss.html)
 - [Edit a product tap layout](array-scope/tap-plan.html)
 - [Did the mesh move or did a recorded bit flip?](array-scope/masked.html#witness)
@@ -151,8 +152,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (178)</summary>
+<summary>ArrayScope · Technical notes (179)</summary>
 
+- [Check arithmetic with two accumulator sums](array-scope/docs/SUM_MOMENTS.md)
 - [Locate a missing product from nine recorded bits](array-scope/docs/MAC_LOSS.md)
 - [Cover every advance with minimum product taps](array-scope/docs/TAP_PLAN.md)
 - [Separate timing errors from capture damage](array-scope/docs/PHASE_EVIDENCE.md)
