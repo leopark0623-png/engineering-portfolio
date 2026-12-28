@@ -54,8 +54,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (94)</summary>
+<summary>ArrayScope · Offline demos (95)</summary>
 
+- [Catch a one-clock error across tiles](array-scope/flight.html)
 - [Switch faults between executions](array-scope/compact.html)
 - [Distinguish pairs of missing additions](array-scope/pair-faults.html)
 - [Explore simultaneous accumulator errors](array-scope/mac-loss.html#moments)
@@ -154,8 +155,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (181)</summary>
+<summary>ArrayScope · Technical notes (182)</summary>
 
+- [Measure a triggered register window](array-scope/docs/FLIGHT.md)
 - [Diagnose the original edge with 36 bits](array-scope/docs/COMPACT.md)
 - [Diagnose ambiguous pairs with three readings](array-scope/docs/PAIR_FAULTS.md)
 - [Check arithmetic with two accumulator sums](array-scope/docs/SUM_MOMENTS.md)
