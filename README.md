@@ -54,8 +54,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (89)</summary>
+<summary>ArrayScope · Offline demos (90)</summary>
 
+- [Edit a product tap layout](array-scope/tap-plan.html)
 - [Did the mesh move or did a recorded bit flip?](array-scope/masked.html#witness)
 - [Compare identical traces under different schedules](array-scope/masked.html#phase)
 - [Catch a register changing during a hold](array-scope/masked.html#holds)
@@ -149,8 +150,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (176)</summary>
+<summary>ArrayScope · Technical notes (177)</summary>
 
+- [Cover every advance with minimum product taps](array-scope/docs/TAP_PLAN.md)
 - [Separate timing errors from capture damage](array-scope/docs/PHASE_EVIDENCE.md)
 - [Recover mesh advances from one bit per clock](array-scope/docs/MESH_PHASE.md)
 - [Find timing errors when every sum is zero](array-scope/docs/HOLD_TIMING.md)
