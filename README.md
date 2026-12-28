@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (162)</summary>
+<summary>ArrayScope · Technical notes (163)</summary>
 
+- [Identify late writes and separate recorder errors with one byte per clock](array-scope/docs/WRITE_CAPTURE.md)
 - [Distinguish one late accumulator write from two with five trace bits](array-scope/docs/LOCAL_WRITE.md)
 - [Find a one-clock mesh delay even when every final sum is right](array-scope/docs/ADVANCE.md)
 - [Distinguish burst losses with 24 independent recorder counts](array-scope/docs/BURST_CAPTURE.md)
