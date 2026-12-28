@@ -137,8 +137,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (160)</summary>
+<summary>ArrayScope · Technical notes (161)</summary>
 
+- [Find a one-clock mesh delay even when every final sum is right](array-scope/docs/ADVANCE.md)
 - [Distinguish burst losses with 24 independent recorder counts](array-scope/docs/BURST_CAPTURE.md)
 - [Locate a dropped and repeated sample during a stalled read](array-scope/docs/SAMPLE_GAP.md)
 - [Find the one sample that cuts worst peer turnaround from 54 to 52 clocks](array-scope/docs/SAMPLE38.md)
