@@ -54,8 +54,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (79)</summary>
+<summary>ArrayScope · Offline demos (80)</summary>
 
+- [Replay a stable wrong byte across reset](array-scope/tile-origin.html#storeReference)
 - [Toggle faults during a held write](array-scope/tile-origin.html#storeWatch)
 - [Step through a wider port and a delayed tile](array-scope/tile-origin.html#port)
 - [Flip reset bits and replay a false timeout](array-scope/retry-hints.html)
@@ -139,8 +140,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (166)</summary>
+<summary>ArrayScope · Technical notes (167)</summary>
 
+- [Check accepted bytes and count reference dot products](array-scope/docs/STORE_REFERENCE.md)
 - [Compare exact and indexed store checks without a clock log](array-scope/docs/STORE_WATCH.md)
 - [Audit port backpressure and replay timed mesh samples](array-scope/docs/PORT_CAPTURE.md)
 - [Recover a missing tile number across resets and retries](array-scope/docs/TILE_ORIGIN.md)
