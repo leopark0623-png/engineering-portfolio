@@ -54,8 +54,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (99)</summary>
+<summary>ArrayScope · Offline demos (100)</summary>
 
+- [Compare waiting and tagging after reset](array-scope/link-watch.html)
 - [Replay a missed bank refill](array-scope/bank-watch.html)
 - [Inspect a lost cache hit](array-scope/cache-boundary.html) · [Flip the write phase](array-scope/cache-boundary.html#stage)
 - [Step through a shifted hold](array-scope/cadence.html)
@@ -159,8 +160,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (187)</summary>
+<summary>ArrayScope · Technical notes (188)</summary>
 
+- [Verify response ownership after reset](array-scope/docs/LINK_WATCH.md)
 - [Detect missing bank grants despite identical mesh samples](array-scope/docs/BANK_WATCH.md)
 - [Explain a two-clock prefetch reversal](array-scope/docs/STAGING_WATCH.md)
 - [Find a redundant read in the same 202 clocks](array-scope/docs/CACHE_BOUNDARY.md)
