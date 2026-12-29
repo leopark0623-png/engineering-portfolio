@@ -56,6 +56,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 <details>
 <summary>ArrayScope · Offline demos (100)</summary>
 
+- [Trace an obsolete operand through a correct bus transfer](array-scope/input-watch.html) · [Experiment](array-scope/docs/INPUT_WATCH.md)
 - [Compare waiting and tagging after reset](array-scope/link-watch.html)
 - [Replay a missed bank refill](array-scope/bank-watch.html)
 - [Inspect a lost cache hit](array-scope/cache-boundary.html) · [Flip the write phase](array-scope/cache-boundary.html#stage)
