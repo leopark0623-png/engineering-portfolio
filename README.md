@@ -54,8 +54,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 | **[RTD Cal](rtd-cal/)** · Python, C++17, instrumentation | How much do three-wire compensation, ADC quantization and analog-chain corners change a PT100 estimate? | [Error report](rtd-cal/examples/report.svg) · [325 cases](rtd-cal/examples/results.csv) · [C++ reference](rtd-cal/src/reference.cpp) | [Repository](https://github.com/leopark0623-png/rtd-cal) · [Project ZIP](rtd-cal/rtd-cal.zip) |
 
 <details>
-<summary>ArrayScope · Offline demos (96)</summary>
+<summary>ArrayScope · Offline demos (97)</summary>
 
+- [Step through a shifted hold](array-scope/cadence.html)
 - [Explore which errors cancel](array-scope/sum-guard.html)
 - [Catch a one-clock error across tiles](array-scope/flight.html)
 - [Switch faults between executions](array-scope/compact.html)
@@ -156,8 +157,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (183)</summary>
+<summary>ArrayScope · Technical notes (184)</summary>
 
+- [Check advance timing from accepted transfers](array-scope/docs/CADENCE.md)
 - [Fit a second check in 36 bits](array-scope/docs/SUM_GUARD.md)
 - [Measure a triggered register window](array-scope/docs/FLIGHT.md)
 - [Diagnose the original edge with 36 bits](array-scope/docs/COMPACT.md)
