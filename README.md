@@ -56,7 +56,7 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 <details>
 <summary>ArrayScope · Offline demos (98)</summary>
 
-- [Inspect a lost cache hit](array-scope/cache-boundary.html)
+- [Inspect a lost cache hit](array-scope/cache-boundary.html) · [Flip the write phase](array-scope/cache-boundary.html#stage)
 - [Step through a shifted hold](array-scope/cadence.html)
 - [Explore which errors cancel](array-scope/sum-guard.html)
 - [Catch a one-clock error across tiles](array-scope/flight.html)
@@ -158,8 +158,9 @@ Select a project name to browse its folder in this portfolio. Use the **Reposito
 </details>
 
 <details>
-<summary>ArrayScope · Technical notes (185)</summary>
+<summary>ArrayScope · Technical notes (186)</summary>
 
+- [Explain a two-clock prefetch reversal](array-scope/docs/STAGING_WATCH.md)
 - [Find a redundant read in the same 202 clocks](array-scope/docs/CACHE_BOUNDARY.md)
 - [Check advance timing from accepted transfers](array-scope/docs/CADENCE.md)
 - [Fit a second check in 36 bits](array-scope/docs/SUM_GUARD.md)
